@@ -1,0 +1,21 @@
+﻿Manuscript output,Archive,Relative path inside archive,Selection / interpretation
+Table 1,S1_Verification.zip,python/results/verification/closed_exact_time.csv,Original verified results; unchanged
+Table 2,S1_Verification.zip,python/results/verification/manufactured_time.csv,Original verified results; unchanged
+Table 3,S1_Verification.zip,python/results/verification/manufactured_space.csv,Original verified results; unchanged
+Table 4,S1_Verification.zip,python/results/verification/kernel_quadrature.csv,Original verified results; unchanged
+Table 5,S2_Sensitivity_Study.zip,python/run_sensitivity.py,"Original BASE, ORDERS and design settings; per-case configurations are saved with results"
+Table 6,S2_Sensitivity_Study.zip,python/results/sensitivity/analysis.json,refinement and publication_checks; underlying cases and all_case_metrics.csv
+Table 7,S2_Sensitivity_Study.zip,python/results/sensitivity/analysis.json,order_comparison; N=800 pulse peaks independently reproduced in S3
+Table 8,S2_Sensitivity_Study.zip,python/results/sensitivity/analysis.json,stress; underlying saved cases
+Table 9,S3_Linear_Pulse_Controls_and_Peak_Refinement.zip,python/results/pulse_comparison.csv,N=1536 rows; interaction is repeated minus superposed inventory in percentage points
+Table 10,S3_Linear_Pulse_Controls_and_Peak_Refinement.zip,python/results/pairwise_peaks.csv,"N=400, 800, 1600; last column is absolute change from 800 to 1600"
+Figure 1,S1_Verification.zip,python/figures/verification_convergence.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 2,S2_Sensitivity_Study.zip,python/figures/Figure_2_Baseline_and_protocols.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 3,S2_Sensitivity_Study.zip,python/figures/Figure_3_Order_and_equilibrium_controls.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 4,S2_Sensitivity_Study.zip,python/figures/Figure_4_Capacity_attachment.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 5,S2_Sensitivity_Study.zip,python/figures/Figure_5_Dispersion_release.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 6,S2_Sensitivity_Study.zip,python/figures/Figure_6_Velocity_controls.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 7,S2_Sensitivity_Study.zip,python/figures/Figure_7_Long_time_and_kernel.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Figure 8,S3_Linear_Pulse_Controls_and_Peak_Refinement.zip,python/figures/Figure_8_Linear_Pulse_Comparison.png,600 dpi PNG; source mappings in figure_sources.json for Figures 2-8
+Corollary 3.7 checks,S3_Linear_Pulse_Controls_and_Peak_Refinement.zip,python/results/verification.json,tail_checks: analytic tail versus independent quadrature at 12 parameter combinations
+Linear independent verification,S3_Linear_Pulse_Controls_and_Peak_Refinement.zip,python/results/verification.json,linear_radau_errors and observed_orders
