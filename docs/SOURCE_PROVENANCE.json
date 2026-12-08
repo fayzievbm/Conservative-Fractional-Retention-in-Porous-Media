@@ -1,0 +1,492 @@
+[
+  {
+    "path": "S1_Verification/python/benchmarks.py",
+    "sha256": "95ef035b06cc4b3af499a04d32c85478c6684a11bc800d2523db86a2a3e8d7bb",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/benchmarks.py",
+    "size": 1835
+  },
+  {
+    "path": "S1_Verification/python/configs/loading.json",
+    "sha256": "3461d760c7f19113139cafb9e40c4e0b3d1387d287b7def478f3ec4d82315c79",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/configs/loading.json",
+    "size": 240
+  },
+  {
+    "path": "S1_Verification/python/configs/pulse.json",
+    "sha256": "ef9c1dfa7584cacb19b463fbd47237c7e68c138b8f522f3e7f9e75d55a236926",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/configs/pulse.json",
+    "size": 237
+  },
+  {
+    "path": "S1_Verification/python/configs/repeated.json",
+    "sha256": "3bcfb0337d08347fe36b3dd39a71307cdb6265672f1ddd659581c95f87d62556",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/configs/repeated.json",
+    "size": 318
+  },
+  {
+    "path": "S1_Verification/python/plot_results.py",
+    "sha256": "a60374b14815fc999e36743d6f7409155ff082f61a5ce5fd222aea78c5f716b7",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/plot_results.py",
+    "size": 3425
+  },
+  {
+    "path": "S1_Verification/python/README.txt",
+    "sha256": "70a528abc565a4ca85fa5f2da806b8abf9630bc1365877f7e3c5d7e7ad435a72",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/README.txt",
+    "size": 6109
+  },
+  {
+    "path": "S1_Verification/python/requirements-verified.txt",
+    "sha256": "185fa589f1bfcd3b517548ceb24d8f80ba8d941ab9ed381b8ed3cbe8c3b94fac",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/requirements-verified.txt",
+    "size": 111
+  },
+  {
+    "path": "S1_Verification/python/requirements.txt",
+    "sha256": "4ff86467ed9d6940841a6615f921a69f75fcfa15da4afbbcbee70a5009d9f4ad",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/requirements.txt",
+    "size": 49
+  },
+  {
+    "path": "S1_Verification/python/results/verification/closed_exact_time.csv",
+    "sha256": "c06730e2a4cf2dd414cc8cec88bd57ea593cc892fa8a5a46f390cfd55ed8e213",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/closed_exact_time.csv",
+    "size": 289
+  },
+  {
+    "path": "S1_Verification/python/results/verification/coupled_rate_refinement.csv",
+    "sha256": "a57fc366e3ffc1bb2aaae7411ed43a0d245d9f6b4003fe8b0289910033f63444",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/coupled_rate_refinement.csv",
+    "size": 441
+  },
+  {
+    "path": "S1_Verification/python/results/verification/equilibrium_general_orders.csv",
+    "sha256": "e444aa747f90c189215cecc0d2bc4ba235484944d011924ec2dff4be20e07192",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/equilibrium_general_orders.csv",
+    "size": 125
+  },
+  {
+    "path": "S1_Verification/python/results/verification/independent_mol.csv",
+    "sha256": "4e295a19621bb0aa5ee3ce99db1f1033227e40c8368a87fd5f871c789ba18026",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/independent_mol.csv",
+    "size": 184
+  },
+  {
+    "path": "S1_Verification/python/results/verification/kernel_quadrature.csv",
+    "sha256": "00cd185f3134641bcef359960b7e9d303f552f0e7e214799633f11824c118e84",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/kernel_quadrature.csv",
+    "size": 331
+  },
+  {
+    "path": "S1_Verification/python/results/verification/manufactured_space.csv",
+    "sha256": "18d7121a08ce5ee73149f9026331c7d5ae42329b51b006603e5da8a09951418c",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/manufactured_space.csv",
+    "size": 337
+  },
+  {
+    "path": "S1_Verification/python/results/verification/manufactured_time.csv",
+    "sha256": "385ed12ceb4df29f33e092a452dd892daca930df6831afd8d075755ec9879e1f",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/manufactured_time.csv",
+    "size": 286
+  },
+  {
+    "path": "S1_Verification/python/results/verification/physical_bounds.csv",
+    "sha256": "8e8a4a96c55a91abe6c20803fa83315f85f7738b2be1069f0423fad9624818c5",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/physical_bounds.csv",
+    "size": 638
+  },
+  {
+    "path": "S1_Verification/python/results/verification/prescribed_loading.csv",
+    "sha256": "9832a34cd602b1c2fd76d56101c717f0d99c6be0464f8d467318df87d2f523ae",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/prescribed_loading.csv",
+    "size": 516
+  },
+  {
+    "path": "S1_Verification/python/results/verification/verification.json",
+    "sha256": "6e5125f3c820876de19c0978f6984a0f66358aeb610827f176cbcdf911c715e6",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/results/verification/verification.json",
+    "size": 11860
+  },
+  {
+    "path": "S1_Verification/python/retention_model.py",
+    "sha256": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/retention_model.py",
+    "size": 5097
+  },
+  {
+    "path": "S1_Verification/python/run_simulation.py",
+    "sha256": "54e62d886f25d090093dea1d76df05df32c5b778680521bb3e2cf8d646264e00",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/run_simulation.py",
+    "size": 944
+  },
+  {
+    "path": "S1_Verification/python/solver.py",
+    "sha256": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/solver.py",
+    "size": 8938
+  },
+  {
+    "path": "S1_Verification/python/VERIFICATION_SUMMARY.txt",
+    "sha256": "2a4e52d8fd72f18b55e7c04ababaffb171e07c7087f581597951f89bc8e56c8e",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/VERIFICATION_SUMMARY.txt",
+    "size": 1689
+  },
+  {
+    "path": "S1_Verification/python/verify.py",
+    "sha256": "26ede0bc10ec667ad6f11b8dddc303e97138221cf6d53096a7812d167ff162a2",
+    "source_archive": "S1_Verification.zip",
+    "source_path": "python/verify.py",
+    "size": 12459
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/analyze_sensitivity.py",
+    "sha256": "2e10a16d8b5b243e3b3f57bde235daf15ed39f1c15e848dd6d21cac381a04ad3",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/analyze_sensitivity.py",
+    "size": 11048
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/benchmarks.py",
+    "sha256": "95ef035b06cc4b3af499a04d32c85478c6684a11bc800d2523db86a2a3e8d7bb",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/benchmarks.py",
+    "size": 1835
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/plot_sensitivity.py",
+    "sha256": "bb163056159768e892585722316ee1ea3c28085ada3c20b5759aeb3813b22d61",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/plot_sensitivity.py",
+    "size": 8405
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/README.txt",
+    "sha256": "97eda2e390eeaae77f7d5d51e4c45225c3b37c25524f81cd2f5721437d88d5a7",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/README.txt",
+    "size": 5539
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/requirements-verified.txt",
+    "sha256": "185fa589f1bfcd3b517548ceb24d8f80ba8d941ab9ed381b8ed3cbe8c3b94fac",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/requirements-verified.txt",
+    "size": 111
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/requirements.txt",
+    "sha256": "4ff86467ed9d6940841a6615f921a69f75fcfa15da4afbbcbee70a5009d9f4ad",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/requirements.txt",
+    "size": 49
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/closed_exact_time.csv",
+    "sha256": "c06730e2a4cf2dd414cc8cec88bd57ea593cc892fa8a5a46f390cfd55ed8e213",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/closed_exact_time.csv",
+    "size": 289
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/coupled_rate_refinement.csv",
+    "sha256": "a57fc366e3ffc1bb2aaae7411ed43a0d245d9f6b4003fe8b0289910033f63444",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/coupled_rate_refinement.csv",
+    "size": 441
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/equilibrium_general_orders.csv",
+    "sha256": "e444aa747f90c189215cecc0d2bc4ba235484944d011924ec2dff4be20e07192",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/equilibrium_general_orders.csv",
+    "size": 125
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/independent_mol.csv",
+    "sha256": "4e295a19621bb0aa5ee3ce99db1f1033227e40c8368a87fd5f871c789ba18026",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/independent_mol.csv",
+    "size": 184
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/kernel_quadrature.csv",
+    "sha256": "00cd185f3134641bcef359960b7e9d303f552f0e7e214799633f11824c118e84",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/kernel_quadrature.csv",
+    "size": 331
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/manufactured_space.csv",
+    "sha256": "18d7121a08ce5ee73149f9026331c7d5ae42329b51b006603e5da8a09951418c",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/manufactured_space.csv",
+    "size": 337
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/manufactured_time.csv",
+    "sha256": "385ed12ceb4df29f33e092a452dd892daca930df6831afd8d075755ec9879e1f",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/manufactured_time.csv",
+    "size": 286
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/physical_bounds.csv",
+    "sha256": "8e8a4a96c55a91abe6c20803fa83315f85f7738b2be1069f0423fad9624818c5",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/physical_bounds.csv",
+    "size": 638
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/prescribed_loading.csv",
+    "sha256": "9832a34cd602b1c2fd76d56101c717f0d99c6be0464f8d467318df87d2f523ae",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/prescribed_loading.csv",
+    "size": 516
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/base_verification/verification.json",
+    "sha256": "37d2c0df3bf702bc6cf8f337765536f2e213a3abe14858244e03cb1460bd51ea",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/base_verification/verification.json",
+    "size": 11860
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/all_case_metrics.csv",
+    "sha256": "9b64bd596d211e9cbe64b8cfa9a7b78be2d9b6bfca52f766d6f4d4f65e54462c",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/all_case_metrics.csv",
+    "size": 133268
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/analysis.json",
+    "sha256": "c2ce7b319145f1395b4b011f151bc78a4aa1e057eccaf72c10c5a0938f97c80e",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/analysis.json",
+    "size": 130185
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/controls.json",
+    "sha256": "7066c3ad5b945e51d45cdebe2d19c705050a50292bdfba7737310ae38c262cfd",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/controls.json",
+    "size": 2067
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/exploratory.json",
+    "sha256": "8f60328b13b06c7f9ea14bc06367a08ff07eab39f77599341e8f8c2cb64a495d",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/exploratory.json",
+    "size": 25469
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/long_refined.json",
+    "sha256": "e013601b7bdbd1d34a1d61ff2af01297bf026618069e88f73919063d68c6820f",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/long_refined.json",
+    "size": 448
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/long_time.json",
+    "sha256": "0896bde2419de0023cfabdd938265d84107135dc6383b1b499bbf2a2bfb9bdd5",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/long_time.json",
+    "size": 760
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/publication.json",
+    "sha256": "aa0a42e0ca3c91ca8e814220335e90ecc63ed3597f9c4adfbfe1228250564933",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/publication.json",
+    "size": 3320
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/refinement.json",
+    "sha256": "8fb4cbde1913df8c7a6fe8f614a96a20b4a664fe8192b71b19bfe6f3baebedf6",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/refinement.json",
+    "size": 8294
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/screen_refined.json",
+    "sha256": "b6d7f171ccec4e14f320cfa35105de8b62f47d6e23bf2aad5e70ff659050a526",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/screen_refined.json",
+    "size": 26094
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/results/sensitivity/stress.json",
+    "sha256": "1d9f6f4793ee5e972c3fd76a8a7ed9e25b0199966b7c739742c5a8a5fbb6e68c",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/results/sensitivity/stress.json",
+    "size": 793
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/retention_model.py",
+    "sha256": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/retention_model.py",
+    "size": 5097
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/run_sensitivity.py",
+    "sha256": "1c1168d16a31c103c2f0032288c3afcc12befa8ba71a4a029d75163c60406f4e",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/run_sensitivity.py",
+    "size": 11016
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/solver.py",
+    "sha256": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/solver.py",
+    "size": 8938
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/verify.py",
+    "sha256": "26ede0bc10ec667ad6f11b8dddc303e97138221cf6d53096a7812d167ff162a2",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/verify.py",
+    "size": 12459
+  },
+  {
+    "path": "S2_Sensitivity_Study/python/VERIFICATION_SUMMARY.json",
+    "sha256": "70ac8b60691c541f1302445b4da48dc9a5f7a67ec7777c013a95d92fe7e166dc",
+    "source_archive": "S2_Sensitivity_Study.zip",
+    "source_path": "python/VERIFICATION_SUMMARY.json",
+    "size": 1793
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/README.txt",
+    "sha256": "09e85fe044c39a45c82a775a2e0353ccb924d5a552f29b75ffa1d5cd3fabd081",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "README.txt",
+    "size": 4047
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/OUTPUT_INDEX.csv",
+    "sha256": "4627014533f12946e0b32714d934664e50fdb853274f06ff7f04e090e9a64be4",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "OUTPUT_INDEX.csv",
+    "size": 3027
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/analyze_controls.py",
+    "sha256": "5dd78c599a79c5ae95849f37c7d2e69f7bce0b08f8ed717ca1d32722ac3f8084",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/analyze_controls.py",
+    "size": 7149
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/environment.json",
+    "sha256": "03fe9975a93bfd012933ee8432db41c06b81ab4de253d22fcf190119d92c8c16",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/environment.json",
+    "size": 256
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/pulse_controls.py",
+    "sha256": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/pulse_controls.py",
+    "size": 7424
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/requirements-verified.txt",
+    "sha256": "185fa589f1bfcd3b517548ceb24d8f80ba8d941ab9ed381b8ed3cbe8c3b94fac",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/requirements-verified.txt",
+    "size": 111
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/requirements.txt",
+    "sha256": "4ff86467ed9d6940841a6615f921a69f75fcfa15da4afbbcbee70a5009d9f4ad",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/requirements.txt",
+    "size": 49
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/analysis.json",
+    "sha256": "c20cca1f4fd22066ea9623aa389e94ba90df2e91013d28baffc4c04351fec9f5",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/analysis.json",
+    "size": 7879
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/case_index.json",
+    "sha256": "c03ad889ddb4904f70c1399766e3a8b55f75e1fc1aac33f83d2f4313592f6f8b",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/case_index.json",
+    "size": 50290
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/design.json",
+    "sha256": "7e1d5bc6aefd4dcf259fa766e248fa8df3b4050bf92aba8578c00269dbef586a",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/design.json",
+    "size": 15134
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/individual_peaks.csv",
+    "sha256": "fd07f5abdc5c36439d080c72b751a4edf6356894420a39378472493a6d9f53d3",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/individual_peaks.csv",
+    "size": 703
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/pairwise_peaks.csv",
+    "sha256": "e08f34f4d6196963129711d4e47ee730771a4731b846637a12cb9e9f31eb5fb7",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/pairwise_peaks.csv",
+    "size": 454
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/pulse_comparison.csv",
+    "sha256": "9925f0fd3b66a1719b57d37d0ff5d0b8e864ac755b553adc4389ffa70faaf2df",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/pulse_comparison.csv",
+    "size": 1244
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/results/verification.json",
+    "sha256": "b7a837611fdbb7ce54e564dfb2d31891b95685a3c9c63c026f471d32bb99d9e4",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/results/verification.json",
+    "size": 2566
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/retention_model.py",
+    "sha256": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/retention_model.py",
+    "size": 5097
+  },
+  {
+    "path": "S3_Linear_Pulse_Controls_and_Peak_Refinement/python/solver.py",
+    "sha256": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+    "source_archive": "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip",
+    "source_path": "python/solver.py",
+    "size": 8938
+  }
+]

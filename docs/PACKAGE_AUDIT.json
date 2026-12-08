@@ -1,0 +1,43 @@
+{
+  "Figures - 600 dpi.zip": {
+    "bytes": 3525194,
+    "sha256": "bcf048cdfd892f4e15fa4a83e1a4b23f8f5e8b550bcf4a098ea606e17aa3b69c",
+    "unchanged": true,
+    "zip_crc_passed": true,
+    "manifest_files_checked": 0,
+    "manifest_mismatches": [],
+    "python_sources_syntax_checked": 0
+  },
+  "S1_Verification.zip": {
+    "bytes": 2588890,
+    "sha256": "cb801c453cc6de6a46eb3a2f50003cd857c2b586f5eb00a9bd880cd89ddfc95e",
+    "unchanged": true,
+    "zip_crc_passed": true,
+    "manifest_files_checked": 41,
+    "manifest_mismatches": [],
+    "python_sources_syntax_checked": 6,
+    "complete_saved_cases": 3
+  },
+  "S2_Sensitivity_Study.zip": {
+    "bytes": 482143704,
+    "sha256": "c1d1659df3a2773f9e477138ace7da1d87e00bf6bd8e63defe5f802391a6ea76",
+    "unchanged": true,
+    "zip_crc_passed": true,
+    "manifest_files_checked": 3140,
+    "manifest_mismatches": [],
+    "python_sources_syntax_checked": 7,
+    "complete_saved_cases": 516
+  },
+  "S3_Linear_Pulse_Controls_and_Peak_Refinement.zip": {
+    "bytes": 85709210,
+    "sha256": "2c1dc456944244652662dcd6fd8ba44819ff93508cd73f090b5e80b4a04faef8",
+    "unchanged": true,
+    "zip_crc_passed": true,
+    "manifest_files_checked": 190,
+    "manifest_mismatches": [],
+    "python_sources_syntax_checked": 4,
+    "complete_saved_cases": 33
+  },
+  "output_index_entries_verified": 20,
+  "all_checks_passed": true
+}
