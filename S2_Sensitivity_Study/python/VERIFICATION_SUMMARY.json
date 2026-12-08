@@ -1,0 +1,82 @@
+{
+  "unique_simulations": 516,
+  "exploratory_runs": 207,
+  "maximum_mass_defect": 1.638245095136881e-09,
+  "maximum_relative_budget": 3.2675384620262093e-10,
+  "maximum_budget_identity_error": 3.7219850755610974e-12,
+  "minimum_mobile": 0.0,
+  "minimum_retained": 0.0,
+  "maximum_site_occupancy": 0.9999999999999957,
+  "maximum_newton_iterations": 7,
+  "screening_pairs": 207,
+  "screening_max_principal_change": 0.0016372277994467395,
+  "screening_pass_1pp": 207,
+  "screening_max_peak_change": 0.10830151279455957,
+  "screening_max_outlet_linf": 0.10850555641363324,
+  "adaptive_integral_half_order_error": 7.771561172376096e-16,
+  "native_word_equations": 106,
+  "pages": 10,
+  "figures": {
+    "Figure_2_Baseline_and_protocols.png": {
+      "pixels": [
+        3870,
+        2700
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_3_Order_and_equilibrium_controls.png": {
+      "pixels": [
+        3870,
+        2700
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_4_Capacity_attachment.png": {
+      "pixels": [
+        3870,
+        1410
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_5_Dispersion_release.png": {
+      "pixels": [
+        3870,
+        1410
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_6_Velocity_controls.png": {
+      "pixels": [
+        3870,
+        1740
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    },
+    "Figure_7_Long_time_and_kernel.png": {
+      "pixels": [
+        3870,
+        1740
+      ],
+      "dpi": [
+        599.9988,
+        599.9988
+      ]
+    }
+  },
+  "source_solver_unchanged": true
+}
