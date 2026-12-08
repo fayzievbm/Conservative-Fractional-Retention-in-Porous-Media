@@ -1,0 +1,1631 @@
+[
+  {
+    "case_id": "023e57ed53e821c2",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 400,
+        "beta": 0.8,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7122112379793467,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6302306193536812,
+      "max_mass_defect": 4.850564394587309e-13,
+      "max_nonlinear_residual": 1.2434497875801753e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 5.752515098402775e-13,
+      "final_budget_residual": -4.848343948538059e-13,
+      "sum_signed_nonlinear_residual": -4.840486557488944e-13,
+      "steps": 1600,
+      "elapsed_seconds": 3.3592525001149625
+    },
+    "budget_residual_identity_error": 9.839833037466208e-16
+  },
+  {
+    "case_id": "086f3ddf04c698f3",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 400,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7181976704416907,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6307172809954125,
+      "max_mass_defect": 4.79061235125755e-13,
+      "max_nonlinear_residual": 1.1657341758564144e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 5.683487071421235e-13,
+      "final_budget_residual": -4.773959005888173e-13,
+      "sum_signed_nonlinear_residual": -4.79124984104085e-13,
+      "steps": 1600,
+      "elapsed_seconds": 3.2357034001033753
+    },
+    "budget_residual_identity_error": 2.17072676501672e-15
+  },
+  {
+    "case_id": "135a3166a567945d",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "short",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.3687323621701258,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.33290378034781243,
+      "max_mass_defect": 1.0930700788946979e-12,
+      "max_nonlinear_residual": 2.9531932455029164e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 1.6384244235476196e-12,
+      "final_budget_residual": 1.0928480342897728e-12,
+      "sum_signed_nonlinear_residual": 1.0921771905582357e-12,
+      "steps": 18688,
+      "elapsed_seconds": 45.50393690005876
+    },
+    "budget_residual_identity_error": 1.26113308683814e-15,
+    "remaining_age20": 0.04889029127878516
+  },
+  {
+    "case_id": "1c2ba368c2d27b1c",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7251563803347979,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6311712712215253,
+      "max_mass_defect": 2.5202062658991053e-14,
+      "max_nonlinear_residual": 1.0658141036401503e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.0115682363816899e-12,
+      "final_budget_residual": -2.3425705819590803e-14,
+      "sum_signed_nonlinear_residual": -1.7286848548838622e-14,
+      "steps": 9344,
+      "elapsed_seconds": 22.829718899913132
+    },
+    "budget_residual_identity_error": 7.9106288384646e-15,
+    "remaining_age20": 0.031082378830689684
+  },
+  {
+    "case_id": "1ddad3e31d6ba728",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1600,
+        "beta": 0.6,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.00125,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7338555983117527,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6315127072877622,
+      "max_mass_defect": 4.218847493575595e-15,
+      "max_nonlinear_residual": 2.042810365310288e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.921364840250123e-12,
+      "final_budget_residual": -4.218847493575595e-15,
+      "sum_signed_nonlinear_residual": -1.0505081166179463e-15,
+      "steps": 6400,
+      "elapsed_seconds": 70.2101260998752
+    },
+    "budget_residual_identity_error": 3.2516553671980143e-15
+  },
+  {
+    "case_id": "229d409b56e68d13",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7176095667654191,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.630678082631687,
+      "max_mass_defect": 5.8519855627992e-13,
+      "max_nonlinear_residual": 1.3766765505351941e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 6.727201249642512e-13,
+      "final_budget_residual": -5.837552663479073e-13,
+      "sum_signed_nonlinear_residual": -5.827900345463298e-13,
+      "steps": 4672,
+      "elapsed_seconds": 10.52444070018828
+    },
+    "budget_residual_identity_error": 2.414855281279175e-15,
+    "remaining_age20": 0.031076013490239127
+  },
+  {
+    "case_id": "26f99b8f6f293f5d",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 400,
+        "beta": 0.4,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.730556486968893,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6304947144386382,
+      "max_mass_defect": 3.5638159090467525e-13,
+      "max_nonlinear_residual": 9.547918011776346e-15,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 4.528744993507181e-13,
+      "final_budget_residual": -3.560485239972877e-13,
+      "sum_signed_nonlinear_residual": -3.556439806760751e-13,
+      "steps": 1600,
+      "elapsed_seconds": 3.534201700007543
+    },
+    "budget_residual_identity_error": 1.0053705311224283e-15
+  },
+  {
+    "case_id": "39cdebb73bef7e7b",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.4642038079291882,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6314191417903128,
+      "max_mass_defect": 5.995204332975845e-15,
+      "max_nonlinear_residual": 2.142730437526552e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.868003991774826e-12,
+      "final_budget_residual": -2.9976021664879227e-15,
+      "sum_signed_nonlinear_residual": -5.265399710400992e-15,
+      "steps": 18688,
+      "elapsed_seconds": 160.45417699986137
+    },
+    "budget_residual_identity_error": 4.0466909646460075e-15,
+    "remaining_age20": 0.029633212059576693
+  },
+  {
+    "case_id": "3b07de0a02616bf2",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "single",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.5929690974271892,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.9985832008350289,
+      "max_mass_defect": 7.438494264988549e-14,
+      "max_nonlinear_residual": 5.995204332975845e-15,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 3.0908895665882125e-13,
+      "final_budget_residual": -7.294165271787278e-14,
+      "sum_signed_nonlinear_residual": -6.718161270338323e-14,
+      "steps": 4672,
+      "elapsed_seconds": 3.1215458000078797
+    },
+    "budget_residual_identity_error": 7.204125028095646e-15,
+    "remaining_age20": 0.04824909402225814
+  },
+  {
+    "case_id": "4d7b4183ab973f44",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.5999272540009217,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.998711070285053,
+      "max_mass_defect": 3.650302282665052e-12,
+      "max_nonlinear_residual": 2.9531932455029164e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 4.968901229802642e-12,
+      "final_budget_residual": 3.650302282665052e-12,
+      "sum_signed_nonlinear_residual": 3.65385114661556e-12,
+      "steps": 18688,
+      "elapsed_seconds": 31.633940699975938
+    },
+    "budget_residual_identity_error": 4.995587189397271e-15,
+    "remaining_age20": 0.0482376920559888
+  },
+  {
+    "case_id": "5424f4f1f0df54ef",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 800,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0025,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7254722606852098,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6311911090888941,
+      "max_mass_defect": 1.765254609153999e-14,
+      "max_nonlinear_residual": 1.0547118733938987e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.023024417515776e-12,
+      "final_budget_residual": -1.4210854715202004e-14,
+      "sum_signed_nonlinear_residual": -1.718969802702536e-14,
+      "steps": 3200,
+      "elapsed_seconds": 15.04562779981643
+    },
+    "budget_residual_identity_error": 3.0890329470174036e-15
+  },
+  {
+    "case_id": "54a1cc8926622359",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1600,
+        "beta": 0.8,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.00125,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7237726870778167,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6309767542312505,
+      "max_mass_defect": 3.9968028886505635e-15,
+      "max_nonlinear_residual": 2.1316282072803006e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 4.040117184418902e-12,
+      "final_budget_residual": -3.6637359812630166e-15,
+      "sum_signed_nonlinear_residual": -8.118678169548514e-16,
+      "steps": 6400,
+      "elapsed_seconds": 66.1595093999058
+    },
+    "budget_residual_identity_error": 3.1849090508435724e-15
+  },
+  {
+    "case_id": "57875f7f35feecbd",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 800,
+        "beta": 0.8,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0025,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7197600068786598,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6307263546303032,
+      "max_mass_defect": 1.787459069646502e-14,
+      "max_nonlinear_residual": 1.0547118733938987e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.0385408064161383e-12,
+      "final_budget_residual": -1.709743457922741e-14,
+      "sum_signed_nonlinear_residual": -1.8452369110699102e-14,
+      "steps": 3200,
+      "elapsed_seconds": 17.133649999974295
+    },
+    "budget_residual_identity_error": 2.2733838758276287e-15
+  },
+  {
+    "case_id": "5fbfa2f26e1236da",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.4538709825878066,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6311796891231585,
+      "max_mass_defect": 1.3655743202889425e-14,
+      "max_nonlinear_residual": 9.880984919163893e-15,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.0146896183497082e-12,
+      "final_budget_residual": -9.658940314238862e-15,
+      "sum_signed_nonlinear_residual": -1.2511166352677208e-14,
+      "steps": 9344,
+      "elapsed_seconds": 21.09331789985299
+    },
+    "budget_residual_identity_error": 4.1853203721450365e-15,
+    "remaining_age20": 0.02963170392167896
+  },
+  {
+    "case_id": "617f8539966f2262",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.37767286854461213,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.9985746482799266,
+      "max_mass_defect": 1.341149413747189e-13,
+      "max_nonlinear_residual": 6.439293542825908e-15,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 3.179425758522724e-13,
+      "final_budget_residual": -1.3089529460330596e-13,
+      "sum_signed_nonlinear_residual": -1.3438880451318773e-13,
+      "steps": 4672,
+      "elapsed_seconds": 3.222737899981439
+    },
+    "budget_residual_identity_error": 4.257511040760051e-15,
+    "remaining_age20": 0.045425190111075535
+  },
+  {
+    "case_id": "62f674bbc447e460",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 400,
+        "beta": 0.6,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7232042365239031,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.630780484399758,
+      "max_mass_defect": 4.598543767997398e-13,
+      "max_nonlinear_residual": 1.1213252548714081e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 5.470563209189779e-13,
+      "final_budget_residual": -4.588551760775772e-13,
+      "sum_signed_nonlinear_residual": -4.586875735119039e-13,
+      "steps": 1600,
+      "elapsed_seconds": 3.3331261998973787
+    },
+    "budget_residual_identity_error": 1.1847403285775366e-15
+  },
+  {
+    "case_id": "771ffe33a1e631b0",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1600,
+        "beta": 1.0,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.00125,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7094962142418767,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.4296227424890325,
+      "max_mass_defect": 3.3306690738754696e-15,
+      "max_nonlinear_residual": 2.0872192862952943e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 4.1394938710723655e-12,
+      "final_budget_residual": -2.4424906541753444e-15,
+      "sum_signed_nonlinear_residual": 6.060271574634842e-16,
+      "steps": 6400,
+      "elapsed_seconds": 5.889586600009352
+    },
+    "budget_residual_identity_error": 3.948734229704014e-15
+  },
+  {
+    "case_id": "7b9a340de1c8785f",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.4353742191610086,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6307077436674202,
+      "max_mass_defect": 3.618216837253385e-13,
+      "max_nonlinear_residual": 1.3766765505351941e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 5.138260482431256e-13,
+      "final_budget_residual": -3.6004532688593827e-13,
+      "sum_signed_nonlinear_residual": -3.6388035196628254e-13,
+      "steps": 4672,
+      "elapsed_seconds": 8.992944200057536
+    },
+    "budget_residual_identity_error": 4.717502403621035e-15,
+    "remaining_age20": 0.02962906858552923
+  },
+  {
+    "case_id": "82e0089ad2f66451",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1600,
+        "beta": 0.4,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.00125,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7401624946639939,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6312740379741331,
+      "max_mass_defect": 5.218048215738236e-15,
+      "max_nonlinear_residual": 2.0650148258027912e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.78901473289523e-12,
+      "final_budget_residual": 4.551914400963142e-15,
+      "sum_signed_nonlinear_residual": 3.1716270573722716e-15,
+      "steps": 6400,
+      "elapsed_seconds": 67.8941386998631
+    },
+    "budget_residual_identity_error": 2.0684694937456275e-15
+  },
+  {
+    "case_id": "89552273574e77d9",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "short",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.34493061493520866,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.33286114922104826,
+      "max_mass_defect": 1.5376588891058418e-14,
+      "max_nonlinear_residual": 5.440092820663267e-15,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 9.877069107349546e-14,
+      "final_budget_residual": -3.885780586188048e-15,
+      "sum_signed_nonlinear_residual": -2.9135972728741764e-15,
+      "steps": 4672,
+      "elapsed_seconds": 3.1642208001576364
+    },
+    "budget_residual_identity_error": 1.3640952936130676e-15,
+    "remaining_age20": 0.048902015697232876
+  },
+  {
+    "case_id": "971bb6628fd409f0",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.3929097210382962,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.9986583417147292,
+      "max_mass_defect": 1.460831455801781e-12,
+      "max_nonlinear_residual": 1.6653345369377348e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 1.6794173161249296e-12,
+      "final_budget_residual": 1.4446221996422537e-12,
+      "sum_signed_nonlinear_residual": 1.4433574785609873e-12,
+      "steps": 9344,
+      "elapsed_seconds": 8.136557899881154
+    },
+    "budget_residual_identity_error": 2.5539007094772682e-15,
+    "remaining_age20": 0.04541846551822277
+  },
+  {
+    "case_id": "ba3a70e6534ac26b",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "short",
+      "parameters": {
+        "cells": 384,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005208333333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.37055310878528425,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.2825582659116476,
+      "max_mass_defect": 1.372790769949006e-13,
+      "max_nonlinear_residual": 1.3766765505351941e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.8831762467849671e-13,
+      "final_budget_residual": -1.3605783166781293e-13,
+      "sum_signed_nonlinear_residual": -1.3528913103587697e-13,
+      "steps": 4672,
+      "elapsed_seconds": 9.642489700112492
+    },
+    "budget_residual_identity_error": 1.9960220086988142e-15,
+    "remaining_age20": 0.041875052841762905
+  },
+  {
+    "case_id": "c70f6c885eecc280",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "short",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.3602089230495152,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.3328892245098148,
+      "max_mass_defect": 5.129230373768223e-13,
+      "max_nonlinear_residual": 1.6653345369377348e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 5.85633904480884e-13,
+      "final_budget_residual": 5.067057884389214e-13,
+      "sum_signed_nonlinear_residual": 5.088054460840786e-13,
+      "steps": 9344,
+      "elapsed_seconds": 4.897188999922946
+    },
+    "budget_residual_identity_error": 2.3323974527626574e-15,
+    "remaining_age20": 0.04889419874418153
+  },
+  {
+    "case_id": "ccaa0dc62e79e6ce",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "short",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.3873106436270402,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.2828638851163047,
+      "max_mass_defect": 7.382983113757291e-15,
+      "max_nonlinear_residual": 9.769962616701378e-15,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.414049007121376e-13,
+      "final_budget_residual": -6.161737786669619e-15,
+      "sum_signed_nonlinear_residual": -5.192451581448499e-15,
+      "steps": 9344,
+      "elapsed_seconds": 23.29230839991942
+    },
+    "budget_residual_identity_error": 2.1936192497458563e-15,
+    "remaining_age20": 0.041884099592498766
+  },
+  {
+    "case_id": "d0a390aae1f1e464",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "short",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.3966582852907754,
+    "dose": 0.3333333333333333,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.2830190925693761,
+      "max_mass_defect": 1.8378248922701346e-10,
+      "max_nonlinear_residual": 3.999404973864529e-13,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.8507191818128583e-10,
+      "final_budget_residual": -1.8378248922701346e-10,
+      "sum_signed_nonlinear_residual": -1.8378365054880659e-10,
+      "steps": 18688,
+      "elapsed_seconds": 162.41020349995233
+    },
+    "budget_residual_identity_error": 3.031205751728081e-15,
+    "remaining_age20": 0.04188898533908434
+  },
+  {
+    "case_id": "d1a7e6ac21fa03f8",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 800,
+        "beta": 1.0,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0025,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.705237208691622,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.4292996104216308,
+      "max_mass_defect": 1.9095836023552692e-14,
+      "max_nonlinear_residual": 1.0436096431476471e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.0632892823572453e-12,
+      "final_budget_residual": -1.8096635301390052e-14,
+      "sum_signed_nonlinear_residual": -1.7910101902618567e-14,
+      "steps": 3200,
+      "elapsed_seconds": 2.605665200157091
+    },
+    "budget_residual_identity_error": 1.2170847076657791e-15
+  },
+  {
+    "case_id": "dc6a2ac9e5f26baa",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "repeated",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          0.3333333333333333,
+          1
+        ],
+        [
+          2,
+          2.3333333333333335,
+          1
+        ],
+        [
+          4,
+          4.333333333333333,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.40140503333567845,
+    "dose": 0.9999999999999998,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.9987017079090456,
+      "max_mass_defect": 1.8153256675645935e-12,
+      "max_nonlinear_residual": 2.9531932455029164e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 4.122142327247007e-12,
+      "final_budget_residual": 1.8153256675645935e-12,
+      "sum_signed_nonlinear_residual": 1.820674620355936e-12,
+      "steps": 18688,
+      "elapsed_seconds": 35.16648370004259
+    },
+    "budget_residual_identity_error": 6.8856106004391724e-15,
+    "remaining_age20": 0.04541510406520543
+  },
+  {
+    "case_id": "efd86cb602845cc7",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "linear",
+      "protocol": "single",
+      "parameters": {
+        "cells": 768,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0026041666666666665,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.597518446352213,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.9986674114339845,
+      "max_mass_defect": 1.2646550473505158e-12,
+      "max_nonlinear_residual": 1.6653345369377348e-14,
+      "max_iterations": 1,
+      "accumulated_residual_bound": 1.536204833147391e-12,
+      "final_budget_residual": 1.2539969063141143e-12,
+      "sum_signed_nonlinear_residual": 1.2511867010845658e-12,
+      "steps": 9344,
+      "elapsed_seconds": 4.35657549998723
+    },
+    "budget_residual_identity_error": 2.918616411778878e-15,
+    "remaining_age20": 0.048241492059116375
+  },
+  {
+    "case_id": "f4af9ed9749414e8",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1600,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.00125,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7293291871691011,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6314298460456526,
+      "max_mass_defect": 5.662137425588298e-15,
+      "max_nonlinear_residual": 2.0761170560490427e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.978456047810993e-12,
+      "final_budget_residual": -3.6637359812630166e-15,
+      "sum_signed_nonlinear_residual": -2.1689605597723027e-15,
+      "steps": 6400,
+      "elapsed_seconds": 61.78551089996472
+    },
+    "budget_residual_identity_error": 3.48264275750813e-15
+  },
+  {
+    "case_id": "f7d7a4bd675c1d7b",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 400,
+        "beta": 1.0,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.005,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.6972888917474469,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.428652245342701,
+      "max_mass_defect": 4.659606034351782e-13,
+      "max_nonlinear_residual": 1.199040866595169e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 5.653085255182082e-13,
+      "final_budget_residual": -4.628519789662278e-13,
+      "sum_signed_nonlinear_residual": -4.657472552135557e-13,
+      "steps": 1600,
+      "elapsed_seconds": 0.9540103001054376
+    },
+    "budget_residual_identity_error": 2.895276247327897e-15
+  },
+  {
+    "case_id": "f8b0f22278f552b6",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 800,
+        "beta": 0.6,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0025,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7301687888559031,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6312677799266323,
+      "max_mass_defect": 1.5765166949677223e-14,
+      "max_nonlinear_residual": 9.992007221626409e-15,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 1.0111962359017017e-12,
+      "final_budget_residual": -1.3655743202889425e-14,
+      "sum_signed_nonlinear_residual": -1.510984739564479e-14,
+      "steps": 3200,
+      "elapsed_seconds": 16.12465519993566
+    },
+    "budget_residual_identity_error": 2.560059797629627e-15
+  },
+  {
+    "case_id": "fe19bf53d3d7d1c0",
+    "configuration": {
+      "group": "pulse_control",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 1536,
+        "beta": 0.7,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0013020833333333333,
+      "final_time": 24.333333333333332,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7291657490381342,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.631419873225004,
+      "max_mass_defect": 5.10702591327572e-15,
+      "max_nonlinear_residual": 2.2870594307278225e-14,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 3.8783001646856126e-12,
+      "final_budget_residual": -3.9968028886505635e-15,
+      "sum_signed_nonlinear_residual": -4.147309969870675e-15,
+      "steps": 18688,
+      "elapsed_seconds": 155.58451309986413
+    },
+    "budget_residual_identity_error": 5.406850221192395e-15,
+    "remaining_age20": 0.03108566362343482
+  },
+  {
+    "case_id": "ffeb3303797eb080",
+    "configuration": {
+      "group": "pairwise_peak",
+      "model": "finite",
+      "protocol": "single",
+      "parameters": {
+        "cells": 800,
+        "beta": 0.4,
+        "capacity": 1.0,
+        "attachment": 1.0,
+        "release_time": 1.0,
+        "dispersion": 0.01,
+        "modes": 64
+      },
+      "dt": 0.0025,
+      "final_time": 8.0,
+      "injection": [
+        [
+          0,
+          1,
+          1
+        ]
+      ]
+    },
+    "source_hashes": {
+      "solver.py": "132a22411e15b7e9f9d5690fa3eb34b0ff4d026d6385fb33b16ea479db45b0be",
+      "retention_model.py": "c15213ee7df7868ebebfc1604b07f96bb9970a6060f05fcefa3d9b0cd699bf36",
+      "pulse_controls.py": "ed6566c75113870abd3238a7cc60d75bb365a0cab889b373ba26d85422600b8f"
+    },
+    "peak": 0.7368427965113916,
+    "dose": 1.0,
+    "diagnostics": {
+      "min_c": 0.0,
+      "min_q": 0.0,
+      "max_occupancy": 0.6310134262883392,
+      "max_mass_defect": 1.4099832412739488e-14,
+      "max_nonlinear_residual": 9.880984919163893e-15,
+      "max_iterations": 3,
+      "accumulated_residual_bound": 9.828804587853508e-13,
+      "final_budget_residual": -1.3877787807814457e-14,
+      "sum_signed_nonlinear_residual": -1.3221323865467986e-14,
+      "steps": 3200,
+      "elapsed_seconds": 14.940176700009033
+    },
+    "budget_residual_identity_error": 1.9086022726413925e-15
+  }
+]

@@ -1,0 +1,821 @@
+[
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "short",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "single",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "short",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 384,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005208333333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "short",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "single",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "short",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 768,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0026041666666666665,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "short",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "finite",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "short",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pulse_control",
+    "model": "linear",
+    "protocol": "repeated",
+    "parameters": {
+      "cells": 1536,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0013020833333333333,
+    "final_time": 24.333333333333332,
+    "injection": [
+      [
+        0,
+        0.3333333333333333,
+        1
+      ],
+      [
+        2,
+        2.3333333333333335,
+        1
+      ],
+      [
+        4,
+        4.333333333333333,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 400,
+      "beta": 0.4,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 400,
+      "beta": 0.6,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 400,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 400,
+      "beta": 0.8,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 400,
+      "beta": 1.0,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.005,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 800,
+      "beta": 0.4,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0025,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 800,
+      "beta": 0.6,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0025,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 800,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0025,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 800,
+      "beta": 0.8,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0025,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 800,
+      "beta": 1.0,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.0025,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1600,
+      "beta": 0.4,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.00125,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1600,
+      "beta": 0.6,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.00125,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1600,
+      "beta": 0.7,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.00125,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1600,
+      "beta": 0.8,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.00125,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  },
+  {
+    "group": "pairwise_peak",
+    "model": "finite",
+    "protocol": "single",
+    "parameters": {
+      "cells": 1600,
+      "beta": 1.0,
+      "capacity": 1.0,
+      "attachment": 1.0,
+      "release_time": 1.0,
+      "dispersion": 0.01,
+      "modes": 64
+    },
+    "dt": 0.00125,
+    "final_time": 8.0,
+    "injection": [
+      [
+        0,
+        1,
+        1
+      ]
+    ]
+  }
+]
