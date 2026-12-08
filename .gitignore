@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+results_fresh/
+figures_fresh/
+*.zip
