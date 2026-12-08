@@ -2,7 +2,7 @@
 
 Computational materials for **Conservative Fractional Retention in Porous Media: Mathematical Analysis and Numerical Simulations**.
 
-Authors: Tulkin Begmatov, etc.
+Authors: Tulkin Begmatov, Shokhrukh Umarzoda, Rakhmon Safarov, Shamsiddin Yuldashev, Bakhodir Khusanov, Manzura Irisbayeva, Akmal Diyarov, Manzura Burkhanova, and Bekzodjon Fayziev.
 
 This repository accompanies the manuscript version corrected on 9 December 2026. It contains the numerical programs and saved results for a conservative transport model with finite-capacity retention and a positive distribution of release rates. These are mathematical and numerical investigations; the model has not been calibrated or validated against experimental retention data.
 
@@ -15,9 +15,9 @@ This repository accompanies the manuscript version corrected on 9 December 2026.
 | `S1_Verification.zip` | Solver, analytical and numerical verification, three example configurations, saved outputs, and plots | 2.59 MB |
 | `S2_Sensitivity_Study.zip` | Complete 516-case sensitivity study, input configurations, histories, states, diagnostics, and Figures 2–7 | 482.14 MB |
 | `S3_Linear_Pulse_Controls_and_Peak_Refinement.zip` | 33 additional simulations, linear reference, pulse-superposition controls, peak refinement, cutoff checks, and Figure 8 | 85.71 MB |
-| `Figures - 600 dpi.zip` | All eight manuscript figures as 600 dpi PNG files | 3.53 MB |
+| `Figures.-.600.dpi.zip` | All eight manuscript figures as 600 dpi PNG files | 3.53 MB |
 
-The release also supplies running instructions, `OUTPUT_INDEX.csv`, `PACKAGE_AUDIT.json`, and `SHA256SUMS.txt`. The original archives are retained byte for byte. Each scientific archive includes its own integrity manifest and dependency records.
+The release also supplies running instructions, `OUTPUT_INDEX.csv`, `PACKAGE_AUDIT.json`, and `SHA256SUMS.txt`. The original archives are retained byte for byte. Each scientific archive includes its own integrity manifest and dependency records. GitHub replaces spaces in release asset names with dots; `RELEASE_SHA256SUMS.txt` lists the actual download names, while the original `SHA256SUMS.txt` retains the local package names.
 
 **GitHub's automatic “Source code” ZIP/TAR downloads do not contain the complete simulation histories and states. Download the named S1–S3 release assets for those data.**
 
@@ -91,6 +91,6 @@ For the finest finite-capacity pulse comparison, the remaining doses are 3.10856
 
 ## Integrity and reuse
 
-To check a downloaded archive in PowerShell, run `Get-FileHash -Algorithm SHA256 .\S2_Sensitivity_Study.zip` and compare the value with the release's `SHA256SUMS.txt`. Do the same for the other downloads. Internal manifests identify the files within each archive.
+To check a downloaded archive in PowerShell, run `Get-FileHash -Algorithm SHA256 .\S2_Sensitivity_Study.zip` and compare the value with the release's `RELEASE_SHA256SUMS.txt`. Do the same for the other downloads. Internal manifests identify the files within each archive.
 
 No software license has been specified for this repository. Publication here does not itself grant a separate software license. Please cite the manuscript by its title and authors and identify release `v1.0.0` when referring to this computational package. This repository does not assign a journal DOI to the unpublished manuscript.
