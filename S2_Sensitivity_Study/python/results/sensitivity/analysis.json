@@ -1,0 +1,3583 @@
+{
+  "audit": {
+    "unique_simulations": 516,
+    "exploratory_runs": 207,
+    "maximum_mass_defect": 1.638245095136881e-09,
+    "maximum_relative_budget": 3.2675384620262093e-10,
+    "maximum_budget_identity_error": 3.7219850755610974e-12,
+    "minimum_mobile": 0.0,
+    "minimum_retained": 0.0,
+    "maximum_site_occupancy": 0.9999999999999957,
+    "maximum_newton_iterations": 7,
+    "screening_pairs": 207,
+    "screening_max_principal_change": 0.0016372277994467395,
+    "screening_pass_1pp": 207,
+    "screening_max_peak_change": 0.10830151279455957,
+    "screening_max_outlet_linf": 0.10850555641363324,
+    "adaptive_integral_half_order_error": 7.771561172376096e-16
+  },
+  "refinement": [
+    {
+      "name": "baseline",
+      "protocol": "pulse",
+      "fine_case": "f76f347fec4af013",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.023625715360024335,
+          "curve_l1_per_dose": 0.033382326273363,
+          "outlet_linf": 0.034269552828963934,
+          "final_occupancy_abs": 2.3830564738969856e-05,
+          "remaining_age20_abs": 2.0742998972023835e-05,
+          "t50_abs": 0.019232345665685546
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.013241579809647241,
+          "curve_l1_per_dose": 0.019156437382577194,
+          "outlet_linf": 0.022151429421019664,
+          "final_occupancy_abs": 1.2786120522682853e-05,
+          "remaining_age20_abs": 1.1563054192538502e-05,
+          "t50_abs": 0.011911062775843861
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.0072745902435190635,
+          "curve_l1_per_dose": 0.010457277107820831,
+          "outlet_linf": 0.013199894856531835,
+          "final_occupancy_abs": 6.644888025451878e-06,
+          "remaining_age20_abs": 6.125908575585481e-06,
+          "t50_abs": 0.006808909705850352
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.00489870193615094,
+        "curve_l1_per_dose": 0.0070088714989800975,
+        "outlet_linf": 0.008091241184589482,
+        "final_occupancy_abs": 8.715449124556407e-06,
+        "remaining_age20_abs": 1.0781544619194866e-05,
+        "t50_abs": 0.005092568006985765
+      },
+      "space_refinement": {
+        "peak_abs": 0.0022823968685556917,
+        "curve_l1_per_dose": 0.003579529515879089,
+        "outlet_linf": 0.004923956873645108,
+        "final_occupancy_abs": 2.102343755715219e-06,
+        "remaining_age20_abs": 4.69891787183499e-06,
+        "t50_abs": 0.0015680752752180727
+      },
+      "rate_refinement": {
+        "peak_abs": 8.359934966506444e-11,
+        "curve_l1_per_dose": 9.486654431900809e-09,
+        "outlet_linf": 9.316051263752456e-10,
+        "final_occupancy_abs": 9.002202334268405e-09,
+        "remaining_age20_abs": 5.901751240489084e-09,
+        "t50_abs": 5.146760795327054e-10
+      }
+    },
+    {
+      "name": "broad",
+      "protocol": "pulse",
+      "fine_case": "2339593d7e66cd31",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.021702426630485938,
+          "curve_l1_per_dose": 0.0367297417992871,
+          "outlet_linf": 0.035791673750201425,
+          "final_occupancy_abs": 0.0001662422406620706,
+          "remaining_age20_abs": 0.00018281504852041275,
+          "t50_abs": 0.02067230890248606
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.011643836889296821,
+          "curve_l1_per_dose": 0.021205239530311653,
+          "outlet_linf": 0.0234041838715503,
+          "final_occupancy_abs": 8.740641482589406e-05,
+          "remaining_age20_abs": 9.632955690255796e-05,
+          "t50_abs": 0.012959694121762677
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.006286309542498647,
+          "curve_l1_per_dose": 0.011619512467512711,
+          "outlet_linf": 0.014050802089909942,
+          "final_occupancy_abs": 4.4950788278624865e-05,
+          "remaining_age20_abs": 4.959830052965464e-05,
+          "t50_abs": 0.007458754517341015
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.004275600993265738,
+        "curve_l1_per_dose": 0.007826041168244232,
+        "outlet_linf": 0.00865362488345367,
+        "final_occupancy_abs": 4.496363248795987e-05,
+        "remaining_age20_abs": 5.077663858854553e-05,
+        "t50_abs": 0.005686745695673068
+      },
+      "space_refinement": {
+        "peak_abs": 0.0019379357270320474,
+        "curve_l1_per_dose": 0.00388676814459602,
+        "outlet_linf": 0.005170164912976727,
+        "final_occupancy_abs": 1.6593871111914016e-07,
+        "remaining_age20_abs": 1.3537748054376353e-06,
+        "t50_abs": 0.0015885332832090704
+      },
+      "rate_refinement": {
+        "peak_abs": 1.2656542480726785e-14,
+        "curve_l1_per_dose": 1.1730344737643786e-12,
+        "outlet_linf": 1.3594680936535042e-13,
+        "final_occupancy_abs": 1.1080442119393297e-12,
+        "remaining_age20_abs": 7.309153282619718e-13,
+        "t50_abs": 6.727951529228449e-14
+      }
+    },
+    {
+      "name": "classical",
+      "protocol": "pulse",
+      "fine_case": "dc9a84eab95812ce",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.02436402426713702,
+          "curve_l1_per_dose": 0.029928866752971142,
+          "outlet_linf": 0.03265150938788097,
+          "final_occupancy_abs": 2.9608860301550246e-11,
+          "remaining_age20_abs": 3.3400292059723044e-08,
+          "t50_abs": 0.017122198961164514
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.014272767341913739,
+          "curve_l1_per_dose": 0.017181428307797997,
+          "outlet_linf": 0.02117472573447743,
+          "final_occupancy_abs": 1.3182343696190606e-11,
+          "remaining_age20_abs": 1.551851462833966e-08,
+          "t50_abs": 0.010293242501388189
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.007948316944175082,
+          "curve_l1_per_dose": 0.009391461767056542,
+          "outlet_linf": 0.012630166420822597,
+          "final_occupancy_abs": 6.217654960075846e-12,
+          "remaining_age20_abs": 7.477610745716025e-09,
+          "t50_abs": 0.005685991330687479
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.005298962889185854,
+        "curve_l1_per_dose": 0.006293936486778642,
+        "outlet_linf": 0.007719035049116196,
+        "final_occupancy_abs": 3.6116631942742605e-12,
+        "remaining_age20_abs": 4.2159432793879095e-09,
+        "t50_abs": 0.00418100502707075
+      },
+      "space_refinement": {
+        "peak_abs": 0.00252054035121152,
+        "curve_l1_per_dose": 0.0032566315668865445,
+        "outlet_linf": 0.004745012155410566,
+        "final_occupancy_abs": 2.664007934863928e-12,
+        "remaining_age20_abs": 3.306304311289036e-09,
+        "t50_abs": 0.0014083113866951713
+      },
+      "rate_refinement": {
+        "peak_abs": 0.0,
+        "curve_l1_per_dose": 0.0,
+        "outlet_linf": 0.0,
+        "final_occupancy_abs": 0.0,
+        "remaining_age20_abs": 0.0,
+        "t50_abs": 0.0
+      }
+    },
+    {
+      "name": "high_Pe",
+      "protocol": "pulse",
+      "fine_case": "7e128c25f37d51f6",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.024800676004001376,
+          "curve_l1_per_dose": 0.049263305629326154,
+          "outlet_linf": 0.05690612020899366,
+          "final_occupancy_abs": 0.0001723197709639912,
+          "remaining_age20_abs": 0.0001896635194990337,
+          "t50_abs": 0.03223444128950881
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.016536878222134788,
+          "curve_l1_per_dose": 0.03263892393310035,
+          "outlet_linf": 0.05021388766051571,
+          "final_occupancy_abs": 9.13495462284003e-05,
+          "remaining_age20_abs": 0.00010079040795624161,
+          "t50_abs": 0.02502216898200449
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.010949464850260271,
+          "curve_l1_per_dose": 0.02094468056150031,
+          "outlet_linf": 0.04206579924076104,
+          "final_occupancy_abs": 4.737400274282266e-05,
+          "remaining_age20_abs": 5.234696966317787e-05,
+          "t50_abs": 0.018217175234799043
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.006972876589850796,
+        "curve_l1_per_dose": 0.013371043811092545,
+        "outlet_linf": 0.0245359664880771,
+        "final_occupancy_abs": 4.752716470202145e-05,
+        "remaining_age20_abs": 5.371410259527587e-05,
+        "t50_abs": 0.012051592843101533
+      },
+      "space_refinement": {
+        "peak_abs": 0.0033658150843240975,
+        "curve_l1_per_dose": 0.006646410818605149,
+        "outlet_linf": 0.01334779530424024,
+        "final_occupancy_abs": 3.70823577192092e-07,
+        "remaining_age20_abs": 1.6163955953579778e-06,
+        "t50_abs": 0.004803000590241746
+      },
+      "rate_refinement": {
+        "peak_abs": 1.709743457922741e-14,
+        "curve_l1_per_dose": 1.179445784772893e-12,
+        "outlet_linf": 2.142730437526552e-13,
+        "final_occupancy_abs": 1.1109585473789707e-12,
+        "remaining_age20_abs": 7.335104745820331e-13,
+        "t50_abs": 7.061018436615996e-14
+      }
+    },
+    {
+      "name": "high_capacity",
+      "protocol": "pulse",
+      "fine_case": "2148e7a2fcfdd656",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 6.883054037218838e-09,
+          "curve_l1_per_dose": 3.856602272744658e-08,
+          "outlet_linf": 6.883054037218838e-09,
+          "final_occupancy_abs": 8.646577127069399e-07,
+          "remaining_age20_abs": 5.54400736429983e-09
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 2.1164534773277697e-09,
+          "curve_l1_per_dose": 1.1160807130962472e-08,
+          "outlet_linf": 2.1164534773277697e-09,
+          "final_occupancy_abs": 4.246979777994264e-07,
+          "remaining_age20_abs": 1.3523450137498116e-09
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 8.174826798875211e-10,
+          "curve_l1_per_dose": 4.18265056360387e-09,
+          "outlet_linf": 8.174826798875211e-10,
+          "final_occupancy_abs": 2.1025232457838605e-07,
+          "remaining_age20_abs": 5.236209243975054e-10
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 2.375919861976817e-12,
+        "curve_l1_per_dose": 1.5362305898304414e-11,
+        "outlet_linf": 2.375919861976817e-12,
+        "final_occupancy_abs": 1.378997807610638e-08,
+        "remaining_age20_abs": 3.0416336116445564e-11
+      },
+      "space_refinement": {
+        "peak_abs": 8.154412122633697e-10,
+        "curve_l1_per_dose": 4.16976847286618e-09,
+        "outlet_linf": 8.154412122633697e-10,
+        "final_occupancy_abs": 2.2424531825882e-07,
+        "remaining_age20_abs": 4.939455511276947e-10
+      },
+      "rate_refinement": {
+        "peak_abs": 8.557100718799816e-20,
+        "curve_l1_per_dose": 3.3633010729211293e-19,
+        "outlet_linf": 8.557100718799816e-20,
+        "final_occupancy_abs": 2.609024107869118e-15,
+        "remaining_age20_abs": 4.440892098500626e-16
+      }
+    },
+    {
+      "name": "loading",
+      "protocol": "loading",
+      "fine_case": "84db2fa4faee8354",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 1.4618306565239436e-12,
+          "curve_l1_per_dose": 0.0005719774297469582,
+          "outlet_linf": 0.024355040261200167,
+          "final_occupancy_abs": 5.917488721252084e-14,
+          "t50_abs": 0.006014004142407714
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 1.4602763442894684e-12,
+          "curve_l1_per_dose": 0.0002791437672924492,
+          "outlet_linf": 0.012668495744470154,
+          "final_occupancy_abs": 5.88418203051333e-14,
+          "t50_abs": 0.0029327811620021293
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 4.440892098500626e-15,
+          "curve_l1_per_dose": 0.000137242990784056,
+          "outlet_linf": 0.006440555598342668,
+          "final_occupancy_abs": 4.440892098500626e-16,
+          "t50_abs": 0.0014429545165270952
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 2.6645352591003757e-15,
+        "curve_l1_per_dose": 4.553555354929232e-05,
+        "outlet_linf": 0.002776949086780167,
+        "final_occupancy_abs": 4.440892098500626e-16,
+        "t50_abs": 0.0008557993006270692
+      },
+      "space_refinement": {
+        "peak_abs": 2.220446049250313e-15,
+        "curve_l1_per_dose": 9.581305146913546e-05,
+        "outlet_linf": 0.0036288497331676828,
+        "final_occupancy_abs": 0.0,
+        "t50_abs": 0.0005837158973847068
+      },
+      "rate_refinement": {
+        "peak_abs": 9.547918011776346e-15,
+        "curve_l1_per_dose": 2.362120839266182e-13,
+        "outlet_linf": 1.1958323220540024e-11,
+        "final_occupancy_abs": 6.87894186057747e-13,
+        "t50_abs": 6.892264536872972e-12
+      }
+    },
+    {
+      "name": "repeated",
+      "protocol": "repeated",
+      "fine_case": "9988d2f4ab343553",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.04213833311945914,
+          "curve_l1_per_dose": 0.0678935586343712,
+          "outlet_linf": 0.04253079069270704,
+          "final_occupancy_abs": 9.212485472944593e-06,
+          "remaining_age20_abs": 3.5216979838471885e-06
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.02948190269767692,
+          "curve_l1_per_dose": 0.0424333438012481,
+          "outlet_linf": 0.02953873037848681,
+          "final_occupancy_abs": 6.1834124586990225e-06,
+          "remaining_age20_abs": 3.721211314134526e-06
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.017895150192491716,
+          "curve_l1_per_dose": 0.024262080482256684,
+          "outlet_linf": 0.017953340183289812,
+          "final_occupancy_abs": 3.6102415362469775e-06,
+          "remaining_age20_abs": 2.503958144401547e-06
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.01190225446985832,
+        "curve_l1_per_dose": 0.016213129192424996,
+        "outlet_linf": 0.011963460638758971,
+        "final_occupancy_abs": 5.876630489020512e-06,
+        "remaining_age20_abs": 6.625638928815791e-06
+      },
+      "space_refinement": {
+        "peak_abs": 0.005450445879478849,
+        "curve_l1_per_dose": 0.00817121734631003,
+        "outlet_linf": 0.0058244285780134075,
+        "final_occupancy_abs": 2.3262835267198745e-06,
+        "remaining_age20_abs": 4.195592716634694e-06
+      },
+      "rate_refinement": {
+        "peak_abs": 9.35552191272393e-11,
+        "curve_l1_per_dose": 9.160010665393219e-09,
+        "outlet_linf": 6.27842167144621e-10,
+        "final_occupancy_abs": 8.34237979044361e-09,
+        "remaining_age20_abs": 6.328338266609057e-09
+      }
+    },
+    {
+      "name": "slow_release",
+      "protocol": "pulse",
+      "fine_case": "c9c723e872e2ea2d",
+      "pairs": [
+        {
+          "cells_a": 100,
+          "cells_b": 200,
+          "peak_abs": 0.019585926613006732,
+          "curve_l1_per_dose": 0.03156634913938125,
+          "outlet_linf": 0.03269981463711058,
+          "final_occupancy_abs": 0.00035480504178242445,
+          "remaining_age20_abs": 0.00039238532160285056,
+          "t50_abs": 0.02487071501356386
+        },
+        {
+          "cells_a": 200,
+          "cells_b": 400,
+          "peak_abs": 0.011044161154980636,
+          "curve_l1_per_dose": 0.018332699255202495,
+          "outlet_linf": 0.021666243697043397,
+          "final_occupancy_abs": 0.00018540461493188332,
+          "remaining_age20_abs": 0.00020510830478318032,
+          "t50_abs": 0.01498237740415198
+        },
+        {
+          "cells_a": 400,
+          "cells_b": 800,
+          "peak_abs": 0.006114192299057186,
+          "curve_l1_per_dose": 0.010087213102833411,
+          "outlet_linf": 0.01309225957686655,
+          "final_occupancy_abs": 9.504203239818487e-05,
+          "remaining_age20_abs": 0.0001051620752350324,
+          "t50_abs": 0.008322178630914445
+        }
+      ],
+      "time_refinement": {
+        "peak_abs": 0.004161439439221648,
+        "curve_l1_per_dose": 0.006871850042269702,
+        "outlet_linf": 0.008028755117113762,
+        "final_occupancy_abs": 8.485824557546984e-05,
+        "remaining_age20_abs": 9.355138534478113e-05,
+        "t50_abs": 0.005985692088610994
+      },
+      "space_refinement": {
+        "peak_abs": 0.0018564775349991791,
+        "curve_l1_per_dose": 0.003339017614525551,
+        "outlet_linf": 0.004859044827406289,
+        "final_occupancy_abs": 9.888278168140863e-06,
+        "remaining_age20_abs": 1.1281927633527422e-05,
+        "t50_abs": 0.0021851583264114183
+      },
+      "rate_refinement": {
+        "peak_abs": 5.1181281435219717e-14,
+        "curve_l1_per_dose": 9.654443071981607e-13,
+        "outlet_linf": 1.0016987239680475e-12,
+        "final_occupancy_abs": 9.872658246479205e-14,
+        "remaining_age20_abs": 6.386557949156213e-14,
+        "t50_abs": 7.596145934485321e-13
+      }
+    }
+  ],
+  "screening": [
+    {
+      "coarse": "5490100e79b11d55",
+      "fine": "aff3b247662e5875",
+      "protocol": "loading",
+      "principal_absolute_change": 1.5750209108655877e-05,
+      "peak_abs": 2.1851906983894054e-07,
+      "curve_l1_per_dose": 0.0009585972024841274,
+      "outlet_linf": 0.042776906150484725,
+      "final_occupancy_abs": 1.5750209108655877e-05,
+      "t50_abs": 0.002189106589473022
+    },
+    {
+      "coarse": "b786ee13d4d1d85c",
+      "fine": "2473d7ffe5d8437c",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.254113727850898e-07,
+      "peak_abs": 0.016305302105897534,
+      "curve_l1_per_dose": 0.0573766461357981,
+      "outlet_linf": 0.044175057745512114,
+      "final_occupancy_abs": 4.822850974561463e-06,
+      "remaining_age20_abs": 4.254113727850898e-07,
+      "t50_abs": 0.002189106589473022
+    },
+    {
+      "coarse": "5ccb3fc2fb4ca447",
+      "fine": "2fb74b8f1868007b",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.7564267700128852e-07,
+      "peak_abs": 0.08175349597183135,
+      "curve_l1_per_dose": 0.13525733732271916,
+      "outlet_linf": 0.08275331530742913,
+      "final_occupancy_abs": 2.5505339443666203e-06,
+      "remaining_age20_abs": 1.7564267700128852e-07,
+      "t50_abs": 0.030656575116054352
+    },
+    {
+      "coarse": "c8777f5d27e28d1c",
+      "fine": "b7586622b6df5b66",
+      "protocol": "loading",
+      "principal_absolute_change": 8.715250743307479e-15,
+      "peak_abs": 7.482903185973555e-14,
+      "curve_l1_per_dose": 0.0009277566183701622,
+      "outlet_linf": 0.040843297672793405,
+      "final_occupancy_abs": 8.715250743307479e-15,
+      "t50_abs": 0.0038669394743844343
+    },
+    {
+      "coarse": "d7fba08208db58c8",
+      "fine": "f36511d22d466d65",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.3051818745912708e-05,
+      "peak_abs": 0.01697793948165982,
+      "curve_l1_per_dose": 0.05537667791727919,
+      "outlet_linf": 0.04370885801268287,
+      "final_occupancy_abs": 0.00021091341586880474,
+      "remaining_age20_abs": 2.3051818745912708e-05,
+      "t50_abs": 0.0038669394743857666
+    },
+    {
+      "coarse": "84c30ee7f8ed273d",
+      "fine": "0c473e52506f5cbb",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.2988725783126542e-05,
+      "peak_abs": 0.07864565952128943,
+      "curve_l1_per_dose": 0.12936187595554546,
+      "outlet_linf": 0.07948729206886607,
+      "final_occupancy_abs": 0.00012613090958144002,
+      "remaining_age20_abs": 1.2988725783126542e-05,
+      "t50_abs": 0.04343040905264317
+    },
+    {
+      "coarse": "41a6d0b3b3773258",
+      "fine": "0baad7f877bdd61f",
+      "protocol": "loading",
+      "principal_absolute_change": 3.3306690738754696e-16,
+      "peak_abs": 3.552713678800501e-15,
+      "curve_l1_per_dose": 0.0008399950383474433,
+      "outlet_linf": 0.035985807865853925,
+      "final_occupancy_abs": 3.3306690738754696e-16,
+      "t50_abs": 0.0038215825749809973
+    },
+    {
+      "coarse": "b4c3a7958eb529ea",
+      "fine": "871ce39f0019b9c7",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.450866052852065e-05,
+      "peak_abs": 0.02234703764003687,
+      "curve_l1_per_dose": 0.053555516927112044,
+      "outlet_linf": 0.044721317120029025,
+      "final_occupancy_abs": 8.496775332592077e-05,
+      "remaining_age20_abs": 1.450866052852065e-05,
+      "t50_abs": 0.003821582578180882
+    },
+    {
+      "coarse": "2b7169a50165d487",
+      "fine": "e2f184a0884b168c",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.1567068713452117e-05,
+      "peak_abs": 0.07505253992156147,
+      "curve_l1_per_dose": 0.11860018096592227,
+      "outlet_linf": 0.07572924141804294,
+      "final_occupancy_abs": 7.816691731904468e-05,
+      "remaining_age20_abs": 1.1567068713452117e-05,
+      "t50_abs": 1.9853633229045227
+    },
+    {
+      "coarse": "9408549642e85132",
+      "fine": "4e5b59e874aabb9c",
+      "protocol": "loading",
+      "principal_absolute_change": 1.6784717635665025e-05,
+      "peak_abs": 2.3032306507575484e-06,
+      "curve_l1_per_dose": 0.0009227377743821424,
+      "outlet_linf": 0.04069294166485819,
+      "final_occupancy_abs": 1.6784717635665025e-05,
+      "t50_abs": 0.004300532606460683
+    },
+    {
+      "coarse": "34cf44ad44eb96e8",
+      "fine": "65c2a7db4e555011",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.447403772093322e-06,
+      "peak_abs": 0.016161884756779044,
+      "curve_l1_per_dose": 0.05433133082277311,
+      "outlet_linf": 0.042436276918753624,
+      "final_occupancy_abs": 4.905227133422674e-06,
+      "remaining_age20_abs": 4.447403772093322e-06,
+      "t50_abs": 0.004300532606462237
+    },
+    {
+      "coarse": "6d3e0384aabf1925",
+      "fine": "4db203f58622779e",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.0534382658629613e-06,
+      "peak_abs": 0.07699444229564545,
+      "curve_l1_per_dose": 0.12742525010744035,
+      "outlet_linf": 0.07789364210154126,
+      "final_occupancy_abs": 2.7617251883039345e-06,
+      "remaining_age20_abs": 2.0534382658629613e-06,
+      "t50_abs": 0.04629929596223192
+    },
+    {
+      "coarse": "7b3aef240598cc9b",
+      "fine": "59472e3eaf9d8c2b",
+      "protocol": "loading",
+      "principal_absolute_change": 1.5448753387659053e-13,
+      "peak_abs": 3.209987831098715e-12,
+      "curve_l1_per_dose": 0.0006767861204525393,
+      "outlet_linf": 0.025775406772947068,
+      "final_occupancy_abs": 1.5448753387659053e-13,
+      "t50_abs": 0.020672197822141136
+    },
+    {
+      "coarse": "a72182d863e409ec",
+      "fine": "a3da2f86d4af2938",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00018281504852041275,
+      "peak_abs": 0.021702426630485938,
+      "curve_l1_per_dose": 0.0367297417992871,
+      "outlet_linf": 0.035791673750201425,
+      "final_occupancy_abs": 0.0001662422406620706,
+      "remaining_age20_abs": 0.00018281504852041275,
+      "t50_abs": 0.02067230890248606
+    },
+    {
+      "coarse": "f2f4017803f12a41",
+      "fine": "1488cfdcff2f3b9f",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00010493657211445295,
+      "peak_abs": 0.050823076758531316,
+      "curve_l1_per_dose": 0.07984841293395391,
+      "outlet_linf": 0.05122247324994028,
+      "final_occupancy_abs": 0.0001013330646366245,
+      "remaining_age20_abs": 0.00010493657211445295
+    },
+    {
+      "coarse": "40d0a722644f5cd2",
+      "fine": "e796ddf0160b07c3",
+      "protocol": "loading",
+      "principal_absolute_change": 2.220446049250313e-16,
+      "peak_abs": 2.220446049250313e-15,
+      "curve_l1_per_dose": 0.0005528082726469276,
+      "outlet_linf": 0.025608794323676576,
+      "final_occupancy_abs": 2.220446049250313e-16,
+      "t50_abs": 0.004035130517627605
+    },
+    {
+      "coarse": "dd08cbde875a182e",
+      "fine": "27365681f79114eb",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0003494725708285129,
+      "peak_abs": 0.053720066335220085,
+      "curve_l1_per_dose": 0.033340270127716905,
+      "outlet_linf": 0.054785761658895815,
+      "final_occupancy_abs": 0.000258843359311145,
+      "remaining_age20_abs": 0.0003494725708285129,
+      "t50_abs": 0.032362844123422274
+    },
+    {
+      "coarse": "9a46cee3ae4e8415",
+      "fine": "a9077b1d89ca6cfe",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00031735079108197173,
+      "peak_abs": 0.024250340947279125,
+      "curve_l1_per_dose": 0.024202843763845867,
+      "outlet_linf": 0.02460700790522935,
+      "final_occupancy_abs": 0.000258964790735311,
+      "remaining_age20_abs": 0.00031735079108197173
+    },
+    {
+      "coarse": "726956d78dce0fe7",
+      "fine": "2578d58218c3821c",
+      "protocol": "loading",
+      "principal_absolute_change": 2.917518489159443e-05,
+      "peak_abs": 3.65507738079307e-05,
+      "curve_l1_per_dose": 0.0006386560009721493,
+      "outlet_linf": 0.024872757845092533,
+      "final_occupancy_abs": 2.917518489159443e-05,
+      "t50_abs": 0.030877298755179083
+    },
+    {
+      "coarse": "b7fffd881ba2eea8",
+      "fine": "e29688f4231d9534",
+      "protocol": "pulse",
+      "principal_absolute_change": 7.1067784904566e-05,
+      "peak_abs": 0.01377011263047323,
+      "curve_l1_per_dose": 0.03064051267772509,
+      "outlet_linf": 0.02745824253464535,
+      "final_occupancy_abs": 6.437037964235684e-06,
+      "remaining_age20_abs": 7.1067784904566e-05,
+      "t50_abs": 0.030880271676311688
+    },
+    {
+      "coarse": "036d4fc086b60423",
+      "fine": "673837f0446cb66a",
+      "protocol": "repeated",
+      "principal_absolute_change": 5.419062052028356e-05,
+      "peak_abs": 0.04203852408266384,
+      "curve_l1_per_dose": 0.0696371989653134,
+      "outlet_linf": 0.04228270096971576,
+      "final_occupancy_abs": 5.2870005619928134e-06,
+      "remaining_age20_abs": 5.419062052028356e-05
+    },
+    {
+      "coarse": "35b4cb3c0f959a40",
+      "fine": "5a45619661175ad0",
+      "protocol": "loading",
+      "principal_absolute_change": 6.942779684493416e-13,
+      "peak_abs": 8.49820214199326e-12,
+      "curve_l1_per_dose": 0.0006994975129474767,
+      "outlet_linf": 0.00416496459119331,
+      "final_occupancy_abs": 6.942779684493416e-13,
+      "t50_abs": 0.007556977658918385
+    },
+    {
+      "coarse": "2d054bef9d5780ec",
+      "fine": "b3690d1f703bfde5",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.001475828159006487,
+      "peak_abs": 0.00036417367178340904,
+      "curve_l1_per_dose": 0.0017933017432212343,
+      "outlet_linf": 0.00076390450240248,
+      "final_occupancy_abs": 0.00013203291835689468,
+      "remaining_age20_abs": 0.001475828159006487
+    },
+    {
+      "coarse": "895c0ae71027f23d",
+      "fine": "ea1dc1fe9c9a2099",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0014187780774225223,
+      "peak_abs": 0.00022624758001807584,
+      "curve_l1_per_dose": 0.001765326329884463,
+      "outlet_linf": 0.0005993563743115458,
+      "final_occupancy_abs": 0.00013131417655389,
+      "remaining_age20_abs": 0.0014187780774225223
+    },
+    {
+      "coarse": "719437b9393aeac4",
+      "fine": "e6e9b0e7b8e77a20",
+      "protocol": "loading",
+      "principal_absolute_change": 5.917488721252084e-14,
+      "peak_abs": 1.4618306565239436e-12,
+      "curve_l1_per_dose": 0.0005719774297469582,
+      "outlet_linf": 0.024355040261200167,
+      "final_occupancy_abs": 5.917488721252084e-14,
+      "t50_abs": 0.006014004142407714
+    },
+    {
+      "coarse": "d84da602021f1ac6",
+      "fine": "c558fa0a63223344",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.54400736429983e-09,
+      "peak_abs": 6.883054037218838e-09,
+      "curve_l1_per_dose": 3.856602272744658e-08,
+      "outlet_linf": 6.883054037218838e-09,
+      "final_occupancy_abs": 8.646577127069399e-07,
+      "remaining_age20_abs": 5.54400736429983e-09
+    },
+    {
+      "coarse": "e94bb13d94e73aae",
+      "fine": "bb3585d532d15acc",
+      "protocol": "repeated",
+      "principal_absolute_change": 5.911991673990258e-09,
+      "peak_abs": 4.293915483311387e-09,
+      "curve_l1_per_dose": 2.1394476217137266e-08,
+      "outlet_linf": 4.293915483311387e-09,
+      "final_occupancy_abs": 1.0610449176495784e-06,
+      "remaining_age20_abs": 5.911991673990258e-09
+    },
+    {
+      "coarse": "c26ae442e835b63b",
+      "fine": "dba741231b79f0aa",
+      "protocol": "loading",
+      "principal_absolute_change": 6.619204566404857e-06,
+      "peak_abs": 1.0059261501549344e-07,
+      "curve_l1_per_dose": 0.0009582442818041897,
+      "outlet_linf": 0.04274946260804857,
+      "final_occupancy_abs": 6.619204566404857e-06,
+      "t50_abs": 0.002206911176827586
+    },
+    {
+      "coarse": "67644d79448448cd",
+      "fine": "a03a2e39279dc181",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.940721063061975e-08,
+      "peak_abs": 0.01633124471162828,
+      "curve_l1_per_dose": 0.05733977718567667,
+      "outlet_linf": 0.04416469841154924,
+      "final_occupancy_abs": 1.4067102337119233e-06,
+      "remaining_age20_abs": 5.940721063061975e-08,
+      "t50_abs": 0.002206911176827586
+    },
+    {
+      "coarse": "1a17338c59115f33",
+      "fine": "3eabc04165c3a0d1",
+      "protocol": "repeated",
+      "principal_absolute_change": 3.617793266537123e-08,
+      "peak_abs": 0.08166303029404742,
+      "curve_l1_per_dose": 0.13512281616201552,
+      "outlet_linf": 0.08266285044351507,
+      "final_occupancy_abs": 4.7335171661153086e-07,
+      "remaining_age20_abs": 3.617793266537123e-08,
+      "t50_abs": 0.030766267421976634
+    },
+    {
+      "coarse": "12673e609f8e3366",
+      "fine": "7bd283984b8471e0",
+      "protocol": "loading",
+      "principal_absolute_change": 1.404432126150823e-14,
+      "peak_abs": 1.6286971771251046e-13,
+      "curve_l1_per_dose": 0.0009242866945008674,
+      "outlet_linf": 0.04059825688681294,
+      "final_occupancy_abs": 1.404432126150823e-14,
+      "t50_abs": 0.004021348005245784
+    },
+    {
+      "coarse": "0402b94ec0937d7b",
+      "fine": "96972664cec798bd",
+      "protocol": "pulse",
+      "principal_absolute_change": 8.706676722541537e-06,
+      "peak_abs": 0.01722111977989904,
+      "curve_l1_per_dose": 0.05509401107864353,
+      "outlet_linf": 0.043640709268837674,
+      "final_occupancy_abs": 7.68773323482283e-05,
+      "remaining_age20_abs": 8.706676722541537e-06,
+      "t50_abs": 0.004021348005247116
+    },
+    {
+      "coarse": "14bee0268f0056bd",
+      "fine": "cddf76aa4bd4c4c1",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.458466122929036e-06,
+      "peak_abs": 0.0777091512920347,
+      "curve_l1_per_dose": 0.12802792288023487,
+      "outlet_linf": 0.07849461830654147,
+      "final_occupancy_abs": 4.438083524353764e-05,
+      "remaining_age20_abs": 4.458466122929036e-06,
+      "t50_abs": 0.0456170091096999
+    },
+    {
+      "coarse": "e5d554858cf182d1",
+      "fine": "9daf62682f375802",
+      "protocol": "loading",
+      "principal_absolute_change": 2.220446049250313e-16,
+      "peak_abs": 1.3322676295501878e-15,
+      "curve_l1_per_dose": 0.0008293494130541648,
+      "outlet_linf": 0.03535328706244967,
+      "final_occupancy_abs": 2.220446049250313e-16,
+      "t50_abs": 0.003833729206986325
+    },
+    {
+      "coarse": "c22472d0002a6f98",
+      "fine": "99d110185bf4e026",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.3530249180250531e-05,
+      "peak_abs": 0.023153152083829176,
+      "curve_l1_per_dose": 0.05305684926133261,
+      "outlet_linf": 0.04460778412188149,
+      "final_occupancy_abs": 6.86826360664361e-05,
+      "remaining_age20_abs": 1.3530249180250531e-05,
+      "t50_abs": 0.0038337292128196587
+    },
+    {
+      "coarse": "e3e028b3a44297a2",
+      "fine": "c38617c4e8636d74",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.100610599177182e-05,
+      "peak_abs": 0.07155059508792005,
+      "curve_l1_per_dose": 0.11329863469172234,
+      "outlet_linf": 0.07212318100964044,
+      "final_occupancy_abs": 6.74075067989971e-05,
+      "remaining_age20_abs": 1.100610599177182e-05,
+      "t50_abs": 4.01293963766801
+    },
+    {
+      "coarse": "158bec11e37e1de2",
+      "fine": "fa487ce08185f92b",
+      "protocol": "loading",
+      "principal_absolute_change": 7.011026874115256e-06,
+      "peak_abs": 1.057479531940686e-06,
+      "curve_l1_per_dose": 0.0009194181547562155,
+      "outlet_linf": 0.040433125619039695,
+      "final_occupancy_abs": 7.011026874115256e-06,
+      "t50_abs": 0.0044886386098546005
+    },
+    {
+      "coarse": "d1c11ad39f3bdbba",
+      "fine": "2928a0b35812e090",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.138558366969733e-07,
+      "peak_abs": 0.016330594037341495,
+      "curve_l1_per_dose": 0.05397424067717703,
+      "outlet_linf": 0.042330320494530005,
+      "final_occupancy_abs": 1.2661140951436903e-06,
+      "remaining_age20_abs": 4.138558366969733e-07,
+      "t50_abs": 0.004488638609856377
+    },
+    {
+      "coarse": "8eefd27ebda23dcc",
+      "fine": "e4198b845500ab15",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.857618055948906e-07,
+      "peak_abs": 0.07620494154244295,
+      "curve_l1_per_dose": 0.12615556209553955,
+      "outlet_linf": 0.07704380132743172,
+      "final_occupancy_abs": 3.6834245845628055e-07,
+      "remaining_age20_abs": 4.857618055948906e-07,
+      "t50_abs": 0.048715717093753774
+    },
+    {
+      "coarse": "cbe12fa0fccd4681",
+      "fine": "ab6dcc82be33e190",
+      "protocol": "loading",
+      "principal_absolute_change": 5.16309217601929e-13,
+      "peak_abs": 6.868838831053381e-12,
+      "curve_l1_per_dose": 0.0006562750702697591,
+      "outlet_linf": 0.024325682643950908,
+      "final_occupancy_abs": 5.16309217601929e-13,
+      "t50_abs": 0.01977913576346091
+    },
+    {
+      "coarse": "37cd73f2107a91c6",
+      "fine": "12c2aa444971f8f6",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.362429006413455e-05,
+      "peak_abs": 0.023196397824731152,
+      "curve_l1_per_dose": 0.03451444587306327,
+      "outlet_linf": 0.03478168442266916,
+      "final_occupancy_abs": 5.122037892208581e-05,
+      "remaining_age20_abs": 5.362429006413455e-05,
+      "t50_abs": 0.01977966946023546
+    },
+    {
+      "coarse": "7c2917bcfad7d7ec",
+      "fine": "c317cf2d46173b9a",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.147254289660422e-05,
+      "peak_abs": 0.04479753918803575,
+      "curve_l1_per_dose": 0.07172873398645753,
+      "outlet_linf": 0.04521825837268506,
+      "final_occupancy_abs": 2.5229306328339307e-05,
+      "remaining_age20_abs": 2.147254289660422e-05
+    },
+    {
+      "coarse": "e25e1d6c07358530",
+      "fine": "0accbb5336aa6f6c",
+      "protocol": "loading",
+      "principal_absolute_change": 3.3306690738754696e-16,
+      "peak_abs": 2.4424906541753444e-15,
+      "curve_l1_per_dose": 0.0005505677014201154,
+      "outlet_linf": 0.02542716734441075,
+      "final_occupancy_abs": 3.3306690738754696e-16,
+      "t50_abs": 0.004082240195608433
+    },
+    {
+      "coarse": "a5fb35093051bee8",
+      "fine": "dad901d34f4f9c8a",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0005107530713922559,
+      "peak_abs": 0.04317107176806495,
+      "curve_l1_per_dose": 0.028442335438714175,
+      "outlet_linf": 0.04562694291066954,
+      "final_occupancy_abs": 0.0003311282721461667,
+      "remaining_age20_abs": 0.0005107530713922559
+    },
+    {
+      "coarse": "e44a3551b7207f79",
+      "fine": "dad3892a979db34f",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00046769579155034324,
+      "peak_abs": 0.0113710300722204,
+      "curve_l1_per_dose": 0.015724471613237354,
+      "outlet_linf": 0.011815197397646582,
+      "final_occupancy_abs": 0.000350135161049675,
+      "remaining_age20_abs": 0.00046769579155034324
+    },
+    {
+      "coarse": "d25a073cf1d9874c",
+      "fine": "f3adca00ea47f88c",
+      "protocol": "loading",
+      "principal_absolute_change": 1.1771167411273042e-05,
+      "peak_abs": 1.667555125461906e-05,
+      "curve_l1_per_dose": 0.0006248858338327918,
+      "outlet_linf": 0.02341233320487593,
+      "final_occupancy_abs": 1.1771167411273042e-05,
+      "t50_abs": 0.028265409038071176
+    },
+    {
+      "coarse": "5175dd0a6b2ae55b",
+      "fine": "02247a8212cff78f",
+      "protocol": "pulse",
+      "principal_absolute_change": 7.146324582638086e-06,
+      "peak_abs": 0.015495375741409467,
+      "curve_l1_per_dose": 0.028292711672223955,
+      "outlet_linf": 0.026376060929108935,
+      "final_occupancy_abs": 2.7110306863829814e-07,
+      "remaining_age20_abs": 7.146324582638086e-06,
+      "t50_abs": 0.028284014258433743
+    },
+    {
+      "coarse": "336fd60be42d29e5",
+      "fine": "7076002c0b8a3ba8",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.2369154264696425e-05,
+      "peak_abs": 0.03762706683374267,
+      "curve_l1_per_dose": 0.06275623311893543,
+      "outlet_linf": 0.03785544732041207,
+      "final_occupancy_abs": 3.4491056857301194e-07,
+      "remaining_age20_abs": 1.2369154264696425e-05
+    },
+    {
+      "coarse": "d950b160dfceb157",
+      "fine": "8f7c10ecd58db6bc",
+      "protocol": "loading",
+      "principal_absolute_change": 7.037703753098867e-13,
+      "peak_abs": 8.521183758603001e-12,
+      "curve_l1_per_dose": 0.0007915888430368216,
+      "outlet_linf": 0.004610754786486648,
+      "final_occupancy_abs": 7.037703753098867e-13,
+      "t50_abs": 0.00670856834625333
+    },
+    {
+      "coarse": "efdd24e1145d6253",
+      "fine": "2c9235ee9fc3adc4",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0006183957716092703,
+      "peak_abs": 3.722907842011389e-05,
+      "curve_l1_per_dose": 0.0036858063098123093,
+      "outlet_linf": 0.0007239341399931445,
+      "final_occupancy_abs": 2.1973928381706365e-05,
+      "remaining_age20_abs": 0.0006183957716092703
+    },
+    {
+      "coarse": "a5fc734eb9ad618c",
+      "fine": "f6ed0b598c72541d",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0005360623397102637,
+      "peak_abs": 4.425883581250095e-05,
+      "curve_l1_per_dose": 0.003650928435510941,
+      "outlet_linf": 0.0005163393425759201,
+      "final_occupancy_abs": 2.7585242419102263e-05,
+      "remaining_age20_abs": 0.0005360623397102637
+    },
+    {
+      "coarse": "10d7401c0cc7c07f",
+      "fine": "3937fce7e6fc9895",
+      "protocol": "loading",
+      "principal_absolute_change": 1.0313971898767704e-13,
+      "peak_abs": 2.1710411246544936e-12,
+      "curve_l1_per_dose": 0.0006192907648068316,
+      "outlet_linf": 0.025036904859569664,
+      "final_occupancy_abs": 1.0313971898767704e-13,
+      "t50_abs": 0.006138068660298757
+    },
+    {
+      "coarse": "6c7bfd438fbd3a32",
+      "fine": "270aa9ce7652145d",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.733562558063454e-08,
+      "peak_abs": 2.49272776498664e-07,
+      "curve_l1_per_dose": 9.686510591688454e-07,
+      "outlet_linf": 2.49272776498664e-07,
+      "final_occupancy_abs": 2.779618522213978e-06,
+      "remaining_age20_abs": 5.733562558063454e-08
+    },
+    {
+      "coarse": "eafefcd91c0e66a5",
+      "fine": "ed2d6e765b0e9caf",
+      "protocol": "repeated",
+      "principal_absolute_change": 6.589907675103035e-08,
+      "peak_abs": 1.231605333132593e-07,
+      "curve_l1_per_dose": 4.249161872993475e-07,
+      "outlet_linf": 1.231605333132593e-07,
+      "final_occupancy_abs": 3.31282310560288e-06,
+      "remaining_age20_abs": 6.589907675103035e-08
+    },
+    {
+      "coarse": "ad28875d65695701",
+      "fine": "efccafea6b616430",
+      "protocol": "loading",
+      "principal_absolute_change": 1.8115776401483874e-06,
+      "peak_abs": 2.991026548659903e-08,
+      "curve_l1_per_dose": 0.0009578417467930756,
+      "outlet_linf": 0.04272394311959368,
+      "final_occupancy_abs": 1.8115776401483874e-06,
+      "t50_abs": 0.002228168406997244
+    },
+    {
+      "coarse": "4cb68058d2030413",
+      "fine": "1f60ed79636e77fb",
+      "protocol": "pulse",
+      "principal_absolute_change": 3.586490478790804e-08,
+      "peak_abs": 0.0163458129334898,
+      "curve_l1_per_dose": 0.05729695123019351,
+      "outlet_linf": 0.04415327976818084,
+      "final_occupancy_abs": 1.934190085785964e-07,
+      "remaining_age20_abs": 3.586490478790804e-08,
+      "t50_abs": 0.002228168406997244
+    },
+    {
+      "coarse": "b360c33a7fecae63",
+      "fine": "56b19de9c1340037",
+      "protocol": "repeated",
+      "principal_absolute_change": 5.4769787889908566e-08,
+      "peak_abs": 0.08158183850691958,
+      "curve_l1_per_dose": 0.13498714011534385,
+      "outlet_linf": 0.08257996530570322,
+      "final_occupancy_abs": 7.262295984131369e-08,
+      "remaining_age20_abs": 5.4769787889908566e-08,
+      "t50_abs": 0.030881008348355277
+    },
+    {
+      "coarse": "f48153815b43b826",
+      "fine": "205eb5171506df1d",
+      "protocol": "loading",
+      "principal_absolute_change": 2.525757381022231e-14,
+      "peak_abs": 2.55351295663786e-13,
+      "curve_l1_per_dose": 0.0009206350813264941,
+      "outlet_linf": 0.040372995621937996,
+      "final_occupancy_abs": 2.525757381022231e-14,
+      "t50_abs": 0.004204787864358739
+    },
+    {
+      "coarse": "da67f3c34eec4a22",
+      "fine": "b03f909e47c66931",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.977655650642297e-06,
+      "peak_abs": 0.0174364206796761,
+      "curve_l1_per_dose": 0.05479453954251569,
+      "outlet_linf": 0.04359288942862127,
+      "final_occupancy_abs": 1.8014654999858395e-05,
+      "remaining_age20_abs": 1.977655650642297e-06,
+      "t50_abs": 0.004204787864360293
+    },
+    {
+      "coarse": "9e72152d4767e878",
+      "fine": "bc90f4b69bc06feb",
+      "protocol": "repeated",
+      "principal_absolute_change": 8.404674644707771e-07,
+      "peak_abs": 0.07680151388268142,
+      "curve_l1_per_dose": 0.12669909436494878,
+      "outlet_linf": 0.07757099129513145,
+      "final_occupancy_abs": 9.711675617236556e-06,
+      "remaining_age20_abs": 8.404674644707771e-07,
+      "t50_abs": 0.04779973754244371
+    },
+    {
+      "coarse": "d6277c40413e82f4",
+      "fine": "2b1cdab255cde6a2",
+      "protocol": "loading",
+      "principal_absolute_change": 0.0,
+      "peak_abs": 4.440892098500626e-16,
+      "curve_l1_per_dose": 0.000818338452544157,
+      "outlet_linf": 0.034850245861088536,
+      "final_occupancy_abs": 0.0,
+      "t50_abs": 0.0038949870937370346
+    },
+    {
+      "coarse": "e96838f00534b683",
+      "fine": "55be885137b5b0ba",
+      "protocol": "pulse",
+      "principal_absolute_change": 6.712825621177192e-06,
+      "peak_abs": 0.023790605428301026,
+      "curve_l1_per_dose": 0.05260416630931643,
+      "outlet_linf": 0.044678756628132144,
+      "final_occupancy_abs": 2.719631971529954e-05,
+      "remaining_age20_abs": 6.712825621177192e-06,
+      "t50_abs": 0.003894987107648573
+    },
+    {
+      "coarse": "8efc4bbd08104d1a",
+      "fine": "bb131786649af6c6",
+      "protocol": "repeated",
+      "principal_absolute_change": 5.551848152362485e-06,
+      "peak_abs": 0.06861216800919284,
+      "curve_l1_per_dose": 0.10832225508102834,
+      "outlet_linf": 0.0688676871999972,
+      "final_occupancy_abs": 2.8806975700842313e-05,
+      "remaining_age20_abs": 5.551848152362485e-06
+    },
+    {
+      "coarse": "c7e6eb53bea320e3",
+      "fine": "b70a9ccf54b28c7d",
+      "protocol": "loading",
+      "principal_absolute_change": 1.897798881489443e-06,
+      "peak_abs": 3.122519028897486e-07,
+      "curve_l1_per_dose": 0.0009156324431722881,
+      "outlet_linf": 0.04019296037147255,
+      "final_occupancy_abs": 1.897798881489443e-06,
+      "t50_abs": 0.004712661907744442
+    },
+    {
+      "coarse": "f10057b1847b33aa",
+      "fine": "04b1d1f389afa9a7",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.828178971337006e-07,
+      "peak_abs": 0.016472215680235824,
+      "curve_l1_per_dose": 0.05356271713262306,
+      "outlet_linf": 0.04221136280761728,
+      "final_occupancy_abs": 1.304213373149593e-07,
+      "remaining_age20_abs": 4.828178971337006e-07,
+      "t50_abs": 0.004712661907746218
+    },
+    {
+      "coarse": "7e94660cc749a181",
+      "fine": "1e54c06a31663c7f",
+      "protocol": "repeated",
+      "principal_absolute_change": 6.441772576037258e-07,
+      "peak_abs": 0.07545031134873315,
+      "curve_l1_per_dose": 0.12488865562699984,
+      "outlet_linf": 0.07627281435980049,
+      "final_occupancy_abs": 1.318349488984346e-07,
+      "remaining_age20_abs": 6.441772576037258e-07,
+      "t50_abs": 0.05121352614930763
+    },
+    {
+      "coarse": "8c1e0ceac282ba9c",
+      "fine": "a57a1ae2798d94d2",
+      "protocol": "loading",
+      "principal_absolute_change": 9.728884364790247e-13,
+      "peak_abs": 9.657052935096999e-12,
+      "curve_l1_per_dose": 0.0006347801853776369,
+      "outlet_linf": 0.023012019414585264,
+      "final_occupancy_abs": 9.728884364790247e-13,
+      "t50_abs": 0.018531357678123417
+    },
+    {
+      "coarse": "520b71231b14db9d",
+      "fine": "807191909933efe7",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.625347167004634e-06,
+      "peak_abs": 0.024024384208964356,
+      "curve_l1_per_dose": 0.03223429347426175,
+      "outlet_linf": 0.03374710352810972,
+      "final_occupancy_abs": 9.479634276643098e-06,
+      "remaining_age20_abs": 4.625347167004634e-06,
+      "t50_abs": 0.01853369106038616
+    },
+    {
+      "coarse": "b0f18257a6857ad5",
+      "fine": "568746ea3003bfdc",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.8827803516574824e-06,
+      "peak_abs": 0.039765604380573916,
+      "curve_l1_per_dose": 0.06429646988577778,
+      "outlet_linf": 0.04011154965870506,
+      "final_occupancy_abs": 2.352283231208188e-06,
+      "remaining_age20_abs": 2.8827803516574824e-06
+    },
+    {
+      "coarse": "d54405cd527a64be",
+      "fine": "68d32146ed4dea61",
+      "protocol": "loading",
+      "principal_absolute_change": 2.220446049250313e-16,
+      "peak_abs": 4.3298697960381105e-15,
+      "curve_l1_per_dose": 0.0005403829226987464,
+      "outlet_linf": 0.025154604980562545,
+      "final_occupancy_abs": 2.220446049250313e-16,
+      "t50_abs": 0.004171169007227027
+    },
+    {
+      "coarse": "ee85bc6aec61f045",
+      "fine": "c760b52df76fa558",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0005629857593939594,
+      "peak_abs": 0.032355211870566836,
+      "curve_l1_per_dose": 0.023714957626340183,
+      "outlet_linf": 0.03658023391709836,
+      "final_occupancy_abs": 0.00026140968055256633,
+      "remaining_age20_abs": 0.0005629857593939594
+    },
+    {
+      "coarse": "911140b27a902c35",
+      "fine": "ad16a263be7e5aa5",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0005221630405989053,
+      "peak_abs": 0.005229434907774333,
+      "curve_l1_per_dose": 0.011644777284451483,
+      "outlet_linf": 0.00568976105555935,
+      "final_occupancy_abs": 0.00031518147274267605,
+      "remaining_age20_abs": 0.0005221630405989053
+    },
+    {
+      "coarse": "e951dadd0a0f60e6",
+      "fine": "625d64df62dc582a",
+      "protocol": "loading",
+      "principal_absolute_change": 2.9459594318437254e-06,
+      "peak_abs": 4.7173408417311435e-06,
+      "curve_l1_per_dose": 0.000606338612242562,
+      "outlet_linf": 0.022079135039117015,
+      "final_occupancy_abs": 2.9459594318437254e-06,
+      "t50_abs": 0.02375833098786595
+    },
+    {
+      "coarse": "f880bd9e18f46ab1",
+      "fine": "a8e0c6dfd51707eb",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.7273448386138923e-05,
+      "peak_abs": 0.016550181517315465,
+      "curve_l1_per_dose": 0.025739143220784962,
+      "outlet_linf": 0.025124102535542536,
+      "final_occupancy_abs": 4.695725925865299e-07,
+      "remaining_age20_abs": 1.7273448386138923e-05,
+      "t50_abs": 0.023861554873271018
+    },
+    {
+      "coarse": "acb5e56e7753601b",
+      "fine": "c0b8949dcff7993b",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.6373665364038253e-05,
+      "peak_abs": 0.033910675540135604,
+      "curve_l1_per_dose": 0.05643841603497689,
+      "outlet_linf": 0.0340847823989785,
+      "final_occupancy_abs": 7.251189688532462e-07,
+      "remaining_age20_abs": 1.6373665364038253e-05
+    },
+    {
+      "coarse": "0dbf7f4840ae234e",
+      "fine": "1a2ed466f053fc39",
+      "protocol": "loading",
+      "principal_absolute_change": 4.687916721479723e-13,
+      "peak_abs": 5.7379656581701965e-12,
+      "curve_l1_per_dose": 0.0009020132999094138,
+      "outlet_linf": 0.005176897039550155,
+      "final_occupancy_abs": 4.687916721479723e-13,
+      "t50_abs": 0.005320621288309013
+    },
+    {
+      "coarse": "e6e4953ed3599bd2",
+      "fine": "d139a5aac2fc9ff2",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0009624539562076428,
+      "peak_abs": 0.0004451510889884533,
+      "curve_l1_per_dose": 0.006579088176217776,
+      "outlet_linf": 0.0008348339047742296,
+      "final_occupancy_abs": 6.900718086871871e-05,
+      "remaining_age20_abs": 0.0009624539562076428
+    },
+    {
+      "coarse": "8c3bb0ec2316794a",
+      "fine": "8888d01c98c43da6",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0008966912340984123,
+      "peak_abs": 0.0003976419133811804,
+      "curve_l1_per_dose": 0.006187218318117795,
+      "outlet_linf": 0.0005732544427891409,
+      "final_occupancy_abs": 7.316532121791341e-05,
+      "remaining_age20_abs": 0.0008966912340984123
+    },
+    {
+      "coarse": "917995bf28b1f175",
+      "fine": "c2effc763d279544",
+      "protocol": "loading",
+      "principal_absolute_change": 3.885780586188048e-14,
+      "peak_abs": 8.301137555122295e-13,
+      "curve_l1_per_dose": 0.0006393451079921176,
+      "outlet_linf": 0.02548848905141976,
+      "final_occupancy_abs": 3.885780586188048e-14,
+      "t50_abs": 0.0063879045360426545
+    },
+    {
+      "coarse": "5067e81a58f20612",
+      "fine": "8ae5dc2aa11ee336",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.6055304580552274e-07,
+      "peak_abs": 3.313888781705689e-06,
+      "curve_l1_per_dose": 1.0092461261552214e-05,
+      "outlet_linf": 3.313888781705689e-06,
+      "final_occupancy_abs": 5.201788954412034e-06,
+      "remaining_age20_abs": 2.6055304580552274e-07
+    },
+    {
+      "coarse": "92a6ecfeff16a63a",
+      "fine": "057003bb72a56027",
+      "protocol": "repeated",
+      "principal_absolute_change": 3.364411276240986e-07,
+      "peak_abs": 1.3617182784950493e-06,
+      "curve_l1_per_dose": 3.6754949192852507e-06,
+      "outlet_linf": 1.3617182784950493e-06,
+      "final_occupancy_abs": 6.525612901819855e-06,
+      "remaining_age20_abs": 3.364411276240986e-07
+    },
+    {
+      "coarse": "94d529a736ae8119",
+      "fine": "3c2237b55e00f97a",
+      "protocol": "loading",
+      "principal_absolute_change": 1.3877787807814457e-16,
+      "peak_abs": 0.0,
+      "curve_l1_per_dose": 0.0009574369746166096,
+      "outlet_linf": 0.04270227739383603,
+      "final_occupancy_abs": 1.3877787807814457e-16,
+      "t50_abs": 0.002251274816022608
+    },
+    {
+      "coarse": "e8507ef428d92660",
+      "fine": "f792145b967881de",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.635859369481246e-12,
+      "peak_abs": 0.01634316629985766,
+      "curve_l1_per_dose": 0.05724899113689241,
+      "outlet_linf": 0.044137085934050635,
+      "final_occupancy_abs": 5.552400138639479e-15,
+      "remaining_age20_abs": 4.635859369481246e-12,
+      "t50_abs": 0.002251274816022608
+    },
+    {
+      "coarse": "18be99dbd5c188e5",
+      "fine": "d3f337de590f2221",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.4513631029761703e-12,
+      "peak_abs": 0.08151751750899983,
+      "curve_l1_per_dose": 0.1348650154496045,
+      "outlet_linf": 0.08251898962199511,
+      "final_occupancy_abs": 7.085660145308686e-14,
+      "remaining_age20_abs": 2.4513631029761703e-12,
+      "t50_abs": 0.030992789093484685
+    },
+    {
+      "coarse": "e234a09cc0ec645f",
+      "fine": "f21465ed81126dd6",
+      "protocol": "loading",
+      "principal_absolute_change": 3.9246383920499284e-14,
+      "peak_abs": 3.268496584496461e-13,
+      "curve_l1_per_dose": 0.0009171474462246683,
+      "outlet_linf": 0.04018372220002325,
+      "final_occupancy_abs": 3.9246383920499284e-14,
+      "t50_abs": 0.004405170023578764
+    },
+    {
+      "coarse": "9ce397b9eb8da7e7",
+      "fine": "dc817ca6b2ef605f",
+      "protocol": "pulse",
+      "principal_absolute_change": 7.003039003506573e-11,
+      "peak_abs": 0.01758434982496304,
+      "curve_l1_per_dose": 0.0544904077035694,
+      "outlet_linf": 0.04355109710438276,
+      "final_occupancy_abs": 1.2963385271964124e-13,
+      "remaining_age20_abs": 7.003039003506573e-11,
+      "t50_abs": 0.00440517002358054
+    },
+    {
+      "coarse": "421d4b136ed8561c",
+      "fine": "68932c26e4d3033b",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.2759911563682716e-11,
+      "peak_abs": 0.07597885837905072,
+      "curve_l1_per_dose": 0.12548452898448956,
+      "outlet_linf": 0.07677270979638728,
+      "final_occupancy_abs": 1.6835180228246686e-12,
+      "remaining_age20_abs": 4.2759911563682716e-11,
+      "t50_abs": 0.04989787932078915
+    },
+    {
+      "coarse": "5f488bb0591a2e71",
+      "fine": "0186630409b741e2",
+      "protocol": "loading",
+      "principal_absolute_change": 2.3955282202337003e-12,
+      "peak_abs": 5.7485127769041355e-11,
+      "curve_l1_per_dose": 0.0008081110881414833,
+      "outlet_linf": 0.03436993826427737,
+      "final_occupancy_abs": 2.3955282202337003e-12,
+      "t50_abs": 0.003972534562869612
+    },
+    {
+      "coarse": "9dafe21392a04d27",
+      "fine": "d522d971e50a2292",
+      "protocol": "pulse",
+      "principal_absolute_change": 7.694220111451722e-09,
+      "peak_abs": 0.024247872313049146,
+      "curve_l1_per_dose": 0.052252606794585356,
+      "outlet_linf": 0.04489332053314821,
+      "final_occupancy_abs": 6.586000324044062e-11,
+      "remaining_age20_abs": 7.694220111451722e-09,
+      "t50_abs": 0.003972534586768051
+    },
+    {
+      "coarse": "7768d8f2186050a4",
+      "fine": "466bec80447850f7",
+      "protocol": "repeated",
+      "principal_absolute_change": 7.225959682694273e-09,
+      "peak_abs": 0.06597428728069604,
+      "curve_l1_per_dose": 0.10398471440383152,
+      "outlet_linf": 0.06612255569673647,
+      "final_occupancy_abs": 8.24004050704538e-10,
+      "remaining_age20_abs": 7.225959682694273e-09
+    },
+    {
+      "coarse": "bc834b2f64083b61",
+      "fine": "2b25b9efd913f37a",
+      "protocol": "loading",
+      "principal_absolute_change": 1.0547118733938987e-15,
+      "peak_abs": 7.993605777301127e-15,
+      "curve_l1_per_dose": 0.0009118352217605157,
+      "outlet_linf": 0.039990020649517954,
+      "final_occupancy_abs": 1.0547118733938987e-15,
+      "t50_abs": 0.00494712029187605
+    },
+    {
+      "coarse": "a3d6f1c4007a58c2",
+      "fine": "e22e6a4bd423fe97",
+      "protocol": "pulse",
+      "principal_absolute_change": 9.523417433255694e-11,
+      "peak_abs": 0.016488100494089775,
+      "curve_l1_per_dose": 0.05310624932947562,
+      "outlet_linf": 0.04204583635313375,
+      "final_occupancy_abs": 1.793470114626039e-14,
+      "remaining_age20_abs": 9.523417433255694e-11,
+      "t50_abs": 0.004947120291878049
+    },
+    {
+      "coarse": "ac8e6b579530a94f",
+      "fine": "b0644d5c9139d5c8",
+      "protocol": "repeated",
+      "principal_absolute_change": 5.050280591247417e-11,
+      "peak_abs": 0.07480385338576945,
+      "curve_l1_per_dose": 0.12376211900458066,
+      "outlet_linf": 0.07570802489814787,
+      "final_occupancy_abs": 1.990579294974365e-13,
+      "remaining_age20_abs": 5.050280591247417e-11,
+      "t50_abs": 0.05399765081992158
+    },
+    {
+      "coarse": "afd670bd8acf5b4b",
+      "fine": "46ecf900010e5550",
+      "protocol": "loading",
+      "principal_absolute_change": 1.41797684705125e-12,
+      "peak_abs": 1.1243894704193735e-11,
+      "curve_l1_per_dose": 0.0006139080280171903,
+      "outlet_linf": 0.021920143933420455,
+      "final_occupancy_abs": 1.41797684705125e-12,
+      "t50_abs": 0.017113364525066066
+    },
+    {
+      "coarse": "b70cf53c51a9f009",
+      "fine": "04554ec6d931626f",
+      "protocol": "pulse",
+      "principal_absolute_change": 3.3400292059723044e-08,
+      "peak_abs": 0.02436402426713702,
+      "curve_l1_per_dose": 0.029928866752971142,
+      "outlet_linf": 0.03265150938788097,
+      "final_occupancy_abs": 2.9608860301550246e-11,
+      "remaining_age20_abs": 3.3400292059723044e-08,
+      "t50_abs": 0.017122198961164514
+    },
+    {
+      "coarse": "a37dbf4a25bdb98d",
+      "fine": "ce090fd2db0c7e95",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.076631366630522e-08,
+      "peak_abs": 0.03594023575870353,
+      "curve_l1_per_dose": 0.05815728564253263,
+      "outlet_linf": 0.036163287814412415,
+      "final_occupancy_abs": 2.409112066763072e-10,
+      "remaining_age20_abs": 2.076631366630522e-08
+    },
+    {
+      "coarse": "bdbdbc5172b3755f",
+      "fine": "74ba532d5f6e1701",
+      "protocol": "loading",
+      "principal_absolute_change": 4.440892098500626e-16,
+      "peak_abs": 1.3322676295501878e-15,
+      "curve_l1_per_dose": 0.0005256560023652624,
+      "outlet_linf": 0.02482766581516005,
+      "final_occupancy_abs": 4.440892098500626e-16,
+      "t50_abs": 0.004253755653313762
+    },
+    {
+      "coarse": "c04c042716f4288c",
+      "fine": "8be910b1678dc72d",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0003902670235054941,
+      "peak_abs": 0.022794425536772023,
+      "curve_l1_per_dose": 0.01968725358762883,
+      "outlet_linf": 0.02868536927107762,
+      "final_occupancy_abs": 3.186003503505836e-05,
+      "remaining_age20_abs": 0.0003902670235054941
+    },
+    {
+      "coarse": "5f4c040daff7dec7",
+      "fine": "8f29033b802ca520",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00036919251287881056,
+      "peak_abs": 0.002636537943328493,
+      "curve_l1_per_dose": 0.009968513599230532,
+      "outlet_linf": 0.0033259242355259677,
+      "final_occupancy_abs": 8.326988675538079e-05,
+      "remaining_age20_abs": 0.00036919251287881056
+    },
+    {
+      "coarse": "17dc3f003845cc0b",
+      "fine": "a32448aaa27b0f69",
+      "protocol": "loading",
+      "principal_absolute_change": 3.214650767802141e-13,
+      "peak_abs": 4.590772206825022e-12,
+      "curve_l1_per_dose": 0.000586064862030505,
+      "outlet_linf": 0.02096346041009048,
+      "final_occupancy_abs": 3.214650767802141e-13,
+      "t50_abs": 0.017648739389374946
+    },
+    {
+      "coarse": "06297e63c6729697",
+      "fine": "35c12bb1a84c1f8a",
+      "protocol": "pulse",
+      "principal_absolute_change": 4.625631111876546e-08,
+      "peak_abs": 0.016732135473837007,
+      "curve_l1_per_dose": 0.02305288547586373,
+      "outlet_linf": 0.02359070004879149,
+      "final_occupancy_abs": 4.129223754705836e-12,
+      "remaining_age20_abs": 4.625631111876546e-08,
+      "t50_abs": 0.018230426318063264
+    },
+    {
+      "coarse": "43b0d7fcec16c24e",
+      "fine": "258051447dcaaac8",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.5128177304223125e-08,
+      "peak_abs": 0.03130800729060773,
+      "curve_l1_per_dose": 0.05138891201989867,
+      "outlet_linf": 0.03142290505145495,
+      "final_occupancy_abs": 2.914186643754178e-11,
+      "remaining_age20_abs": 2.5128177304223125e-08
+    },
+    {
+      "coarse": "ccc3ad2cb9e26f46",
+      "fine": "9dc140b0984bdf78",
+      "protocol": "loading",
+      "principal_absolute_change": 2.6367796834847468e-14,
+      "peak_abs": 4.1444625509257094e-13,
+      "curve_l1_per_dose": 0.0010349952349479527,
+      "outlet_linf": 0.005914702871492539,
+      "final_occupancy_abs": 2.6367796834847468e-14,
+      "t50_abs": 0.0030489717316113385
+    },
+    {
+      "coarse": "5ebb12a0b2ebad0e",
+      "fine": "2b89d22d21a8cc55",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0016372277994467395,
+      "peak_abs": 0.0013085176981582208,
+      "curve_l1_per_dose": 0.013934798892191073,
+      "outlet_linf": 0.0013522602939958356,
+      "final_occupancy_abs": 1.5355023499520463e-05,
+      "remaining_age20_abs": 0.0016372277994467395
+    },
+    {
+      "coarse": "1974cdab1289ac8c",
+      "fine": "35ab3ebbc60dd217",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0012480483626947612,
+      "peak_abs": 0.001045151418866186,
+      "curve_l1_per_dose": 0.012051585885838614,
+      "outlet_linf": 0.0011041876143089713,
+      "final_occupancy_abs": 2.970971995689515e-05,
+      "remaining_age20_abs": 0.0012480483626947612
+    },
+    {
+      "coarse": "1b5775bb86da1580",
+      "fine": "58cf270794881d0a",
+      "protocol": "loading",
+      "principal_absolute_change": 5.329070518200751e-15,
+      "peak_abs": 1.297850715786808e-13,
+      "curve_l1_per_dose": 0.0006387203437978965,
+      "outlet_linf": 0.025724908721543205,
+      "final_occupancy_abs": 5.329070518200751e-15,
+      "t50_abs": 0.00667919613214174
+    },
+    {
+      "coarse": "99442c71e65faa33",
+      "fine": "85878b3da81b07aa",
+      "protocol": "pulse",
+      "principal_absolute_change": 6.691850140683187e-07,
+      "peak_abs": 2.22661033596278e-05,
+      "curve_l1_per_dose": 5.670451303037867e-05,
+      "outlet_linf": 2.22661033596278e-05,
+      "final_occupancy_abs": 3.1195731722694076e-06,
+      "remaining_age20_abs": 6.691850140683187e-07
+    },
+    {
+      "coarse": "977357ab9345a05c",
+      "fine": "36f8eb6dae1a0810",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.0190136313648068e-06,
+      "peak_abs": 7.98135807792815e-06,
+      "curve_l1_per_dose": 1.799873746066674e-05,
+      "outlet_linf": 7.98135807792815e-06,
+      "final_occupancy_abs": 7.607822577568313e-06,
+      "remaining_age20_abs": 1.0190136313648068e-06
+    },
+    {
+      "coarse": "a45be1a00109de4f",
+      "fine": "aadf98b5ce792228",
+      "protocol": "loading",
+      "principal_absolute_change": 2.0400348077487251e-13,
+      "peak_abs": 4.354738791789714e-12,
+      "curve_l1_per_dose": 0.00036588780450281524,
+      "outlet_linf": 0.007637822553189247,
+      "final_occupancy_abs": 2.0400348077487251e-13,
+      "t50_abs": 0.005531515089702843
+    },
+    {
+      "coarse": "1d509062a27fad00",
+      "fine": "b5e3c9b595b6dece",
+      "protocol": "pulse",
+      "principal_absolute_change": 6.447246220251529e-05,
+      "peak_abs": 0.01258742533317525,
+      "curve_l1_per_dose": 0.015441500335904001,
+      "outlet_linf": 0.013500130979262726,
+      "final_occupancy_abs": 5.9709834462393085e-05,
+      "remaining_age20_abs": 6.447246220251529e-05,
+      "t50_abs": 0.005535647849154612
+    },
+    {
+      "coarse": "dfc9a3a507494f61",
+      "fine": "9cf060b606c6ae1c",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.8936196736169262e-05,
+      "peak_abs": 0.008765434583501597,
+      "curve_l1_per_dose": 0.023077663656727754,
+      "outlet_linf": 0.008771343191949665,
+      "final_occupancy_abs": 2.9398580558614995e-05,
+      "remaining_age20_abs": 2.8936196736169262e-05
+    },
+    {
+      "coarse": "4aafe85e52493a48",
+      "fine": "75505e0faf854e63",
+      "protocol": "loading",
+      "principal_absolute_change": 1.794120407794253e-13,
+      "peak_abs": 3.2240876635114546e-12,
+      "curve_l1_per_dose": 0.0003376188416881813,
+      "outlet_linf": 0.006597702363225953,
+      "final_occupancy_abs": 1.794120407794253e-13,
+      "t50_abs": 0.006917851236571293
+    },
+    {
+      "coarse": "3fc594b932eb3d2c",
+      "fine": "886e4c9bed434da3",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00014214611277461875,
+      "peak_abs": 0.01058351761491394,
+      "curve_l1_per_dose": 0.0125590618296848,
+      "outlet_linf": 0.011391456345619333,
+      "final_occupancy_abs": 0.0001297863248674591,
+      "remaining_age20_abs": 0.00014214611277461875,
+      "t50_abs": 0.007909905536527262
+    },
+    {
+      "coarse": "a686247a67ad59ec",
+      "fine": "97c139311aff3e04",
+      "protocol": "repeated",
+      "principal_absolute_change": 7.036120642978094e-05,
+      "peak_abs": 0.007840167907482154,
+      "curve_l1_per_dose": 0.019608880500104224,
+      "outlet_linf": 0.007931817054944446,
+      "final_occupancy_abs": 6.89467998382931e-05,
+      "remaining_age20_abs": 7.036120642978094e-05
+    },
+    {
+      "coarse": "6af40975f7932676",
+      "fine": "cb359d3bb3857aba",
+      "protocol": "loading",
+      "principal_absolute_change": 9.012790513907021e-13,
+      "peak_abs": 1.8623325104272226e-11,
+      "curve_l1_per_dose": 0.00031562397614384854,
+      "outlet_linf": 0.005884643523192838,
+      "final_occupancy_abs": 9.012790513907021e-13,
+      "t50_abs": 0.007553003027898297
+    },
+    {
+      "coarse": "f63cc25bdc68c75d",
+      "fine": "39cdf0bb1ada9d91",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00030769369587646533,
+      "peak_abs": 0.008896470738892992,
+      "curve_l1_per_dose": 0.010736823914815891,
+      "outlet_linf": 0.009906665607206377,
+      "final_occupancy_abs": 0.0002783026798656718,
+      "remaining_age20_abs": 0.00030769369587646533
+    },
+    {
+      "coarse": "6dd56fd472e06955",
+      "fine": "05d550c66b8343eb",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00017925053514711298,
+      "peak_abs": 0.00762506899765264,
+      "curve_l1_per_dose": 0.017878369330072995,
+      "outlet_linf": 0.007729970529333191,
+      "final_occupancy_abs": 0.0001691558099185808,
+      "remaining_age20_abs": 0.00017925053514711298
+    },
+    {
+      "coarse": "ba4e63c3d2a901c7",
+      "fine": "0e2bb484e0b0cd2d",
+      "protocol": "loading",
+      "principal_absolute_change": 1.7619239400801234e-13,
+      "peak_abs": 4.352851412647851e-12,
+      "curve_l1_per_dose": 0.0007756579249563414,
+      "outlet_linf": 0.031120497362424615,
+      "final_occupancy_abs": 1.7619239400801234e-13,
+      "t50_abs": 0.012928353623409716
+    },
+    {
+      "coarse": "605661d9256f47f3",
+      "fine": "33c0ac92fcbdce5e",
+      "protocol": "pulse",
+      "principal_absolute_change": 8.364581852011999e-05,
+      "peak_abs": 0.022007756452008698,
+      "curve_l1_per_dose": 0.04433983673898397,
+      "outlet_linf": 0.03933515280674771,
+      "final_occupancy_abs": 7.670497234707474e-05,
+      "remaining_age20_abs": 8.364581852011999e-05,
+      "t50_abs": 0.012928353801507475
+    },
+    {
+      "coarse": "8cf172a875b62eca",
+      "fine": "98b4c60ff3fb3298",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.546592730893251e-05,
+      "peak_abs": 0.058651763964026604,
+      "curve_l1_per_dose": 0.09614314022444033,
+      "outlet_linf": 0.05922909292555778,
+      "final_occupancy_abs": 4.473726740039652e-05,
+      "remaining_age20_abs": 4.546592730893251e-05
+    },
+    {
+      "coarse": "ee134818743af356",
+      "fine": "de54f523775b1ff1",
+      "protocol": "loading",
+      "principal_absolute_change": 7.767120280277595e-13,
+      "peak_abs": 1.8666623802232607e-11,
+      "curve_l1_per_dose": 0.0006064441551356329,
+      "outlet_linf": 0.022256047724484626,
+      "final_occupancy_abs": 7.767120280277595e-13,
+      "t50_abs": 0.024843243310437302
+    },
+    {
+      "coarse": "5b5bd9b42d68620e",
+      "fine": "f1ac79228c216cfe",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00039238532160285056,
+      "peak_abs": 0.019585926613006732,
+      "curve_l1_per_dose": 0.03156634913938125,
+      "outlet_linf": 0.03269981463711058,
+      "final_occupancy_abs": 0.00035480504178242445,
+      "remaining_age20_abs": 0.00039238532160285056,
+      "t50_abs": 0.02487071501356386
+    },
+    {
+      "coarse": "49b2b7e141d9a715",
+      "fine": "f45f443412322d04",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0002533691514919889,
+      "peak_abs": 0.047616018083316225,
+      "curve_l1_per_dose": 0.07126047234014884,
+      "outlet_linf": 0.04795931075781157,
+      "final_occupancy_abs": 0.00023888725718970716,
+      "remaining_age20_abs": 0.0002533691514919889
+    },
+    {
+      "coarse": "2f9262dea43d81df",
+      "fine": "4fa69c3d2538dbe8",
+      "protocol": "loading",
+      "principal_absolute_change": 1.7319479184152442e-13,
+      "peak_abs": 4.3550718586971016e-12,
+      "curve_l1_per_dose": 0.0009972993215471154,
+      "outlet_linf": 0.051878056209741494,
+      "final_occupancy_abs": 1.7319479184152442e-13,
+      "t50_abs": 0.01938667713667952
+    },
+    {
+      "coarse": "7cc8f027790f4f65",
+      "fine": "29cc00c82a690cb1",
+      "protocol": "pulse",
+      "principal_absolute_change": 8.684983272200242e-05,
+      "peak_abs": 0.021271283215207104,
+      "curve_l1_per_dose": 0.05899085548701427,
+      "outlet_linf": 0.062197251093707884,
+      "final_occupancy_abs": 7.951452383922475e-05,
+      "remaining_age20_abs": 8.684983272200242e-05,
+      "t50_abs": 0.019386677137234187
+    },
+    {
+      "coarse": "da3ba0ac2868a73b",
+      "fine": "a5fc3a38da58ac9d",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.9140501073872966e-05,
+      "peak_abs": 0.10604094853186874,
+      "curve_l1_per_dose": 0.14709305277320495,
+      "outlet_linf": 0.10678575225001607,
+      "final_occupancy_abs": 4.812492105252253e-05,
+      "remaining_age20_abs": 4.9140501073872966e-05,
+      "t50_abs": 4.035366946803624
+    },
+    {
+      "coarse": "1a157610c03f3ace",
+      "fine": "959385251ffe8f93",
+      "protocol": "loading",
+      "principal_absolute_change": 1.5193402091995267e-13,
+      "peak_abs": 3.2126523663578155e-12,
+      "curve_l1_per_dose": 0.0008554819521169894,
+      "outlet_linf": 0.04261459220808965,
+      "final_occupancy_abs": 1.5193402091995267e-13,
+      "t50_abs": 0.03223444074346915
+    },
+    {
+      "coarse": "600d41595afc7016",
+      "fine": "f32ce2662afc895d",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0001896635194990337,
+      "peak_abs": 0.024800676004001376,
+      "curve_l1_per_dose": 0.049263305629326154,
+      "outlet_linf": 0.05690612020899366,
+      "final_occupancy_abs": 0.0001723197709639912,
+      "remaining_age20_abs": 0.0001896635194990337,
+      "t50_abs": 0.03223444128950881
+    },
+    {
+      "coarse": "91d17ad6b44a8e1b",
+      "fine": "37184217930e1f56",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00011257068873263276,
+      "peak_abs": 0.09156136222138117,
+      "curve_l1_per_dose": 0.12252581481353461,
+      "outlet_linf": 0.0924292954856809,
+      "final_occupancy_abs": 0.00010843247788475119,
+      "remaining_age20_abs": 0.00011257068873263276
+    },
+    {
+      "coarse": "dec9080ab8706361",
+      "fine": "d358da8cb6d91927",
+      "protocol": "loading",
+      "principal_absolute_change": 7.643885524544203e-13,
+      "peak_abs": 1.8690715641866973e-11,
+      "curve_l1_per_dose": 0.0007588601634497587,
+      "outlet_linf": 0.03666950036675155,
+      "final_occupancy_abs": 7.643885524544203e-13,
+      "t50_abs": 0.037318974926614734
+    },
+    {
+      "coarse": "7a28fbd83d2a6139",
+      "fine": "09f8dbc83223bb58",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0004061682292351154,
+      "peak_abs": 0.0244290424924688,
+      "curve_l1_per_dose": 0.04278770906422856,
+      "outlet_linf": 0.052918293129694094,
+      "final_occupancy_abs": 0.00036723975331173775,
+      "remaining_age20_abs": 0.0004061682292351154,
+      "t50_abs": 0.03731935233866457
+    },
+    {
+      "coarse": "beaa7920dcc16509",
+      "fine": "66e9e9b1f9fa37a4",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00026859369121148835,
+      "peak_abs": 0.08603967881078894,
+      "curve_l1_per_dose": 0.10976466229059341,
+      "outlet_linf": 0.08656586903832963,
+      "final_occupancy_abs": 0.00025322394832585915,
+      "remaining_age20_abs": 0.00026859369121148835
+    },
+    {
+      "coarse": "a8f8d66f470f0f63",
+      "fine": "0f9741c76493e9e8",
+      "protocol": "loading",
+      "principal_absolute_change": 7.250033906558428e-13,
+      "peak_abs": 1.290345608140342e-11,
+      "curve_l1_per_dose": 0.0003783740185522665,
+      "outlet_linf": 0.007912059758824488,
+      "final_occupancy_abs": 7.250033906558428e-13,
+      "t50_abs": 0.004485264394647803
+    },
+    {
+      "coarse": "93b8eeca494ba984",
+      "fine": "f49a3209766a3f84",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.3505821128911855e-05,
+      "peak_abs": 0.013274147653337232,
+      "curve_l1_per_dose": 0.016522564910568256,
+      "outlet_linf": 0.014167342042478825,
+      "final_occupancy_abs": 1.2729714067493889e-05,
+      "remaining_age20_abs": 1.3505821128911855e-05,
+      "t50_abs": 0.004485832485210617
+    },
+    {
+      "coarse": "364f8e97bc26c492",
+      "fine": "41d6e2912d5a2b27",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.551607820839007e-06,
+      "peak_abs": 0.00834438933275905,
+      "curve_l1_per_dose": 0.023579756303286417,
+      "outlet_linf": 0.008773771142735864,
+      "final_occupancy_abs": 5.448566237813493e-06,
+      "remaining_age20_abs": 4.551607820839007e-06
+    },
+    {
+      "coarse": "9533cb0433cddc70",
+      "fine": "93288027f4a267d9",
+      "protocol": "loading",
+      "principal_absolute_change": 5.968558980384842e-13,
+      "peak_abs": 6.845635169838715e-12,
+      "curve_l1_per_dose": 0.0003340841707500172,
+      "outlet_linf": 0.0063163730815676625,
+      "final_occupancy_abs": 5.968558980384842e-13,
+      "t50_abs": 0.00620703462145844
+    },
+    {
+      "coarse": "ca7df2a308ef9b7d",
+      "fine": "87602e81431d4715",
+      "protocol": "pulse",
+      "principal_absolute_change": 3.839775388999461e-05,
+      "peak_abs": 0.010063449083044573,
+      "curve_l1_per_dose": 0.011736297433773921,
+      "outlet_linf": 0.010828069908352056,
+      "final_occupancy_abs": 3.8471809018732206e-05,
+      "remaining_age20_abs": 3.839775388999461e-05,
+      "t50_abs": 0.008236526381627973
+    },
+    {
+      "coarse": "d561a088a0396ab8",
+      "fine": "f37f3df3cc9e61d5",
+      "protocol": "repeated",
+      "principal_absolute_change": 9.348317336184409e-06,
+      "peak_abs": 0.007003530983083817,
+      "curve_l1_per_dose": 0.017782977781963704,
+      "outlet_linf": 0.0070880431828043156,
+      "final_occupancy_abs": 1.4330666101208811e-05,
+      "remaining_age20_abs": 9.348317336184409e-06
+    },
+    {
+      "coarse": "80c24d2e4be8dd7f",
+      "fine": "dc16f6aada9b694e",
+      "protocol": "loading",
+      "principal_absolute_change": 8.105738302788268e-13,
+      "peak_abs": 1.4115708601991628e-11,
+      "curve_l1_per_dose": 0.0003063992278622871,
+      "outlet_linf": 0.0055678209289878045,
+      "final_occupancy_abs": 8.105738302788268e-13,
+      "t50_abs": 0.006888156417746982
+    },
+    {
+      "coarse": "041e8dfed08c6334",
+      "fine": "5f3ceb951f12768a",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00020658360306372026,
+      "peak_abs": 0.008255445431479769,
+      "curve_l1_per_dose": 0.009776718879869554,
+      "outlet_linf": 0.00919322434706421,
+      "final_occupancy_abs": 0.0001684274736684921,
+      "remaining_age20_abs": 0.00020658360306372026
+    },
+    {
+      "coarse": "8bc4a291ada9af2b",
+      "fine": "1648501ea7bed613",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.0001062447536579747,
+      "peak_abs": 0.0073640674318292965,
+      "curve_l1_per_dose": 0.016711052816169747,
+      "outlet_linf": 0.007433041762323678,
+      "final_occupancy_abs": 9.388035542798323e-05,
+      "remaining_age20_abs": 0.0001062447536579747
+    },
+    {
+      "coarse": "ed2beb10a113d8a4",
+      "fine": "8d5114907f934dc7",
+      "protocol": "loading",
+      "principal_absolute_change": 6.262768081910508e-13,
+      "peak_abs": 1.2914447289347208e-11,
+      "curve_l1_per_dose": 0.0008101409759477803,
+      "outlet_linf": 0.0323388925886591,
+      "final_occupancy_abs": 6.262768081910508e-13,
+      "t50_abs": 0.009485061893278468
+    },
+    {
+      "coarse": "a6f6ac6d83a6b2eb",
+      "fine": "2b35ba7f4ddb8a26",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.8289482000430346e-05,
+      "peak_abs": 0.023671090905896808,
+      "curve_l1_per_dose": 0.04680814472366561,
+      "outlet_linf": 0.04012331240428524,
+      "final_occupancy_abs": 1.6645596196220025e-05,
+      "remaining_age20_abs": 1.8289482000430346e-05,
+      "t50_abs": 0.009485061933587113
+    },
+    {
+      "coarse": "afa2fd9bc99f1e98",
+      "fine": "d4383d30a1b1380f",
+      "protocol": "repeated",
+      "principal_absolute_change": 8.541533818656744e-06,
+      "peak_abs": 0.05780437240643749,
+      "curve_l1_per_dose": 0.09811448564459387,
+      "outlet_linf": 0.05802515241780348,
+      "final_occupancy_abs": 8.963056900375757e-06,
+      "remaining_age20_abs": 8.541533818656744e-06
+    },
+    {
+      "coarse": "fbf90dce84da424e",
+      "fine": "3a6ed5b66aaa7f30",
+      "protocol": "loading",
+      "principal_absolute_change": 6.954437026251981e-13,
+      "peak_abs": 1.4145018489841732e-11,
+      "curve_l1_per_dose": 0.0005755779338391441,
+      "outlet_linf": 0.020657742945104002,
+      "final_occupancy_abs": 6.954437026251981e-13,
+      "t50_abs": 0.021100451597019454
+    },
+    {
+      "coarse": "b9c641c79c7cf979",
+      "fine": "675c844372ae0d95",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00025934106967676063,
+      "peak_abs": 0.018929594196508415,
+      "curve_l1_per_dose": 0.02898013130181336,
+      "outlet_linf": 0.03111686660319135,
+      "final_occupancy_abs": 0.00021216661040127094,
+      "remaining_age20_abs": 0.00025934106967676063,
+      "t50_abs": 0.021544628106678676
+    },
+    {
+      "coarse": "3e67568066fcf9ae",
+      "fine": "d53696bf92ae1728",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00015153548729929245,
+      "peak_abs": 0.044576526485320456,
+      "curve_l1_per_dose": 0.06593881379542506,
+      "outlet_linf": 0.04502298533200977,
+      "final_occupancy_abs": 0.00013447995431331572,
+      "remaining_age20_abs": 0.00015153548729929245
+    },
+    {
+      "coarse": "fe14570fcb2d2b8e",
+      "fine": "b1f25a80d2632eab",
+      "protocol": "loading",
+      "principal_absolute_change": 6.162570453938088e-13,
+      "peak_abs": 1.2928103032550098e-11,
+      "curve_l1_per_dose": 0.0010392473625232064,
+      "outlet_linf": 0.0537561929343086,
+      "final_occupancy_abs": 6.162570453938088e-13,
+      "t50_abs": 0.014584763141738177
+    },
+    {
+      "coarse": "35034eb7dd220877",
+      "fine": "ba5a43f84ea788ed",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.9102466797704665e-05,
+      "peak_abs": 0.021379644437123035,
+      "curve_l1_per_dose": 0.061642994514726115,
+      "outlet_linf": 0.06209727172769697,
+      "final_occupancy_abs": 1.7301069011170858e-05,
+      "remaining_age20_abs": 1.9102466797704665e-05,
+      "t50_abs": 0.01458476314187096
+    },
+    {
+      "coarse": "a147c8cf2d05521a",
+      "fine": "4e0d7aeb65fdd29b",
+      "protocol": "repeated",
+      "principal_absolute_change": 9.443144169658454e-06,
+      "peak_abs": 0.10428727763413836,
+      "curve_l1_per_dose": 0.14895065523556472,
+      "outlet_linf": 0.10445877456700448,
+      "final_occupancy_abs": 9.75203519908846e-06,
+      "remaining_age20_abs": 9.443144169658454e-06,
+      "t50_abs": 2.052261740845002
+    },
+    {
+      "coarse": "096b35a7892c9398",
+      "fine": "38021932c5975982",
+      "protocol": "loading",
+      "principal_absolute_change": 5.080380560684716e-13,
+      "peak_abs": 6.872280522429719e-12,
+      "curve_l1_per_dose": 0.0008206942521076511,
+      "outlet_linf": 0.0399688646923482,
+      "final_occupancy_abs": 5.080380560684716e-13,
+      "t50_abs": 0.031211108289589617
+    },
+    {
+      "coarse": "47d74ff46b93595d",
+      "fine": "8ea1f9a58e939e48",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.63906685145249e-05,
+      "peak_abs": 0.027593595460331466,
+      "curve_l1_per_dose": 0.04618665959672661,
+      "outlet_linf": 0.054622405998768,
+      "final_occupancy_abs": 5.345897704428504e-05,
+      "remaining_age20_abs": 5.63906685145249e-05,
+      "t50_abs": 0.031211111512250866
+    },
+    {
+      "coarse": "06361fff80823123",
+      "fine": "5a255e7cd56d47cd",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.4408722337658506e-05,
+      "peak_abs": 0.08144889547847611,
+      "curve_l1_per_dose": 0.10999318273802375,
+      "outlet_linf": 0.08175481047557126,
+      "final_occupancy_abs": 2.780230454024757e-05,
+      "remaining_age20_abs": 2.4408722337658506e-05
+    },
+    {
+      "coarse": "94f1f0e6d9a6a3d7",
+      "fine": "4f15d4d44acdc2df",
+      "protocol": "loading",
+      "principal_absolute_change": 6.84452494681409e-13,
+      "peak_abs": 1.4162893080538197e-11,
+      "curve_l1_per_dose": 0.000715711567627173,
+      "outlet_linf": 0.03395427061541158,
+      "final_occupancy_abs": 6.84452494681409e-13,
+      "t50_abs": 0.025390941985698134
+    },
+    {
+      "coarse": "041945efe40d5d07",
+      "fine": "87d9e3a8b5c8e196",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0002684957574138058,
+      "peak_abs": 0.024575264566976784,
+      "curve_l1_per_dose": 0.039500763785249304,
+      "outlet_linf": 0.05069657827423524,
+      "final_occupancy_abs": 0.00021977184193400223,
+      "remaining_age20_abs": 0.0002684957574138058,
+      "t50_abs": 0.025407471053081387
+    },
+    {
+      "coarse": "2118d152c43a16e8",
+      "fine": "c214d0a524b91193",
+      "protocol": "repeated",
+      "principal_absolute_change": 0.00016179800002935618,
+      "peak_abs": 0.0808541950676247,
+      "curve_l1_per_dose": 0.10181264611185202,
+      "outlet_linf": 0.08123166318274466,
+      "final_occupancy_abs": 0.00014369817074422198,
+      "remaining_age20_abs": 0.00016179800002935618
+    },
+    {
+      "coarse": "b8d4eacc0318ba51",
+      "fine": "f17fca07c7695f51",
+      "protocol": "loading",
+      "principal_absolute_change": 1.4112599977522677e-12,
+      "peak_abs": 2.557698497440697e-11,
+      "curve_l1_per_dose": 0.00039132642443767343,
+      "outlet_linf": 0.008202543312747751,
+      "final_occupancy_abs": 1.4112599977522677e-12,
+      "t50_abs": 0.003644264158552346
+    },
+    {
+      "coarse": "3610e2857a729101",
+      "fine": "d2396166e4c42bd1",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.992052812493667e-06,
+      "peak_abs": 0.014201626775559362,
+      "curve_l1_per_dose": 0.01781789353185327,
+      "outlet_linf": 0.014948494645512622,
+      "final_occupancy_abs": 1.923406886462052e-06,
+      "remaining_age20_abs": 1.992052812493667e-06,
+      "t50_abs": 0.0036443255252149864
+    },
+    {
+      "coarse": "0800aa529961bf5a",
+      "fine": "69bd24557013c765",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.6531699350203445e-07,
+      "peak_abs": 0.0083168835619995,
+      "curve_l1_per_dose": 0.024800358964391582,
+      "outlet_linf": 0.009049427060043871,
+      "final_occupancy_abs": 7.33658435813191e-07,
+      "remaining_age20_abs": 4.6531699350203445e-07
+    },
+    {
+      "coarse": "48035fd9c5c069ac",
+      "fine": "45faa47f41d2d10c",
+      "protocol": "loading",
+      "principal_absolute_change": 1.1254330800625212e-12,
+      "peak_abs": 9.635958697629121e-12,
+      "curve_l1_per_dose": 0.0003296906253444815,
+      "outlet_linf": 0.0060545456077374105,
+      "final_occupancy_abs": 1.1254330800625212e-12,
+      "t50_abs": 0.0055205362440686745
+    },
+    {
+      "coarse": "6c65f519d412931b",
+      "fine": "4f2694b136186756",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.48620730183835e-07,
+      "peak_abs": 0.00969453789103758,
+      "curve_l1_per_dose": 0.010906916449910166,
+      "outlet_linf": 0.010213719549560296,
+      "final_occupancy_abs": 6.210206757976608e-06,
+      "remaining_age20_abs": 2.48620730183835e-07,
+      "t50_abs": 0.009238921696258062
+    },
+    {
+      "coarse": "a6b07302b91002d6",
+      "fine": "ca215d54c59c3e35",
+      "protocol": "repeated",
+      "principal_absolute_change": 6.545810026414162e-06,
+      "peak_abs": 0.006373494282155223,
+      "curve_l1_per_dose": 0.016048065281565153,
+      "outlet_linf": 0.00657314694804112,
+      "final_occupancy_abs": 4.137260781328367e-07,
+      "remaining_age20_abs": 6.545810026414162e-06
+    },
+    {
+      "coarse": "a68060c11e8ae929",
+      "fine": "01505523704702fe",
+      "protocol": "loading",
+      "principal_absolute_change": 3.6415315207705135e-13,
+      "peak_abs": 6.235456595504729e-12,
+      "curve_l1_per_dose": 0.0003006367059244036,
+      "outlet_linf": 0.005405769573862233,
+      "final_occupancy_abs": 3.6415315207705135e-13,
+      "t50_abs": 0.006399018466677342
+    },
+    {
+      "coarse": "6f8dc785660f87d6",
+      "fine": "1bbc9fb81c268e71",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.0001021972840992702,
+      "peak_abs": 0.007898096672620647,
+      "curve_l1_per_dose": 0.009496623979304588,
+      "outlet_linf": 0.008815429863410551,
+      "final_occupancy_abs": 5.692596617300205e-05,
+      "remaining_age20_abs": 0.0001021972840992702
+    },
+    {
+      "coarse": "587d7933abd8312c",
+      "fine": "33728a8b0ddb90cf",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.465723101707784e-05,
+      "peak_abs": 0.007406383256584825,
+      "curve_l1_per_dose": 0.01649569610769215,
+      "outlet_linf": 0.007456283515546891,
+      "final_occupancy_abs": 1.0869670217461547e-05,
+      "remaining_age20_abs": 2.465723101707784e-05
+    },
+    {
+      "coarse": "5c19584e45fa73fa",
+      "fine": "5e18af6897a20c9c",
+      "protocol": "loading",
+      "principal_absolute_change": 1.2199408150337376e-12,
+      "peak_abs": 2.5616619936386087e-11,
+      "curve_l1_per_dose": 0.0008476638129286589,
+      "outlet_linf": 0.03368849017033869,
+      "final_occupancy_abs": 1.2199408150337376e-12,
+      "t50_abs": 0.006493671648908128
+    },
+    {
+      "coarse": "421234adea0561c7",
+      "fine": "dc4e451cf7db19e5",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.8278575248804824e-06,
+      "peak_abs": 0.024908346594795794,
+      "curve_l1_per_dose": 0.04971445400606574,
+      "outlet_linf": 0.04076983089722597,
+      "final_occupancy_abs": 2.557084633954612e-06,
+      "remaining_age20_abs": 2.8278575248804824e-06,
+      "t50_abs": 0.0064936716643169134
+    },
+    {
+      "coarse": "a0c57d85fa08a204",
+      "fine": "9ea66e3668f39041",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.153289505265078e-06,
+      "peak_abs": 0.058506500277262896,
+      "curve_l1_per_dose": 0.10269594421017825,
+      "outlet_linf": 0.058750081369310536,
+      "final_occupancy_abs": 1.309797599579384e-06,
+      "remaining_age20_abs": 1.153289505265078e-06
+    },
+    {
+      "coarse": "98fdc7b14ffb782c",
+      "fine": "4bb29ddd0d06372e",
+      "protocol": "loading",
+      "principal_absolute_change": 3.086420008457935e-13,
+      "peak_abs": 6.2555516322504445e-12,
+      "curve_l1_per_dose": 0.0005582394210112142,
+      "outlet_linf": 0.019887307925860763,
+      "final_occupancy_abs": 3.086420008457935e-13,
+      "t50_abs": 0.016799377700054796
+    },
+    {
+      "coarse": "616303f05356622a",
+      "fine": "e9a7e81421934af5",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00011962178114721667,
+      "peak_abs": 0.018021735036020115,
+      "curve_l1_per_dose": 0.027988748564460392,
+      "outlet_linf": 0.030244540243310858,
+      "final_occupancy_abs": 6.779054649065641e-05,
+      "remaining_age20_abs": 0.00011962178114721667,
+      "t50_abs": 0.019506612177516036
+    },
+    {
+      "coarse": "e44e226ef6a2567c",
+      "fine": "cfb96e1535da2bd0",
+      "protocol": "repeated",
+      "principal_absolute_change": 3.860052755094712e-05,
+      "peak_abs": 0.043895944014736066,
+      "curve_l1_per_dose": 0.064365438369326,
+      "outlet_linf": 0.04446260281489067,
+      "final_occupancy_abs": 2.168010039102497e-05,
+      "remaining_age20_abs": 3.860052755094712e-05
+    },
+    {
+      "coarse": "58f43e7a6ff9afdd",
+      "fine": "b21bda445e8847bd",
+      "protocol": "loading",
+      "principal_absolute_change": 1.2003731342247193e-12,
+      "peak_abs": 2.5639601552995828e-11,
+      "curve_l1_per_dose": 0.0010853784753742696,
+      "outlet_linf": 0.05559654367029325,
+      "final_occupancy_abs": 1.2003731342247193e-12,
+      "t50_abs": 0.010309031128701962
+    },
+    {
+      "coarse": "e61998443debd559",
+      "fine": "01f0ebb77013f656",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.9706804759647813e-06,
+      "peak_abs": 0.02035680400749751,
+      "curve_l1_per_dose": 0.06477669509520509,
+      "outlet_linf": 0.06169216275199696,
+      "final_occupancy_abs": 2.6636937061426304e-06,
+      "remaining_age20_abs": 2.9706804759647813e-06,
+      "t50_abs": 0.010309031128767243
+    },
+    {
+      "coarse": "232b6ad243c3c408",
+      "fine": "328bd4407426e602",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.3081725077799741e-06,
+      "peak_abs": 0.10520603594067046,
+      "curve_l1_per_dose": 0.15408144057770837,
+      "outlet_linf": 0.10553352489738899,
+      "final_occupancy_abs": 1.4391273368452757e-06,
+      "remaining_age20_abs": 1.3081725077799741e-06,
+      "t50_abs": 0.05180600476547026
+    },
+    {
+      "coarse": "b73316dd8f2a5450",
+      "fine": "d8df5c1e62b0db6b",
+      "protocol": "loading",
+      "principal_absolute_change": 9.5679020262196e-13,
+      "peak_abs": 9.659939514961025e-12,
+      "curve_l1_per_dose": 0.0007871186132621613,
+      "outlet_linf": 0.037649436201765515,
+      "final_occupancy_abs": 9.5679020262196e-13,
+      "t50_abs": 0.02938719877347995
+    },
+    {
+      "coarse": "fd38185463f44a00",
+      "fine": "0887acad0440f6fc",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.492695902355876e-06,
+      "peak_abs": 0.03014673573480542,
+      "curve_l1_per_dose": 0.043174150055737104,
+      "outlet_linf": 0.05273397095178867,
+      "final_occupancy_abs": 1.0058580960549054e-05,
+      "remaining_age20_abs": 5.492695902355876e-06,
+      "t50_abs": 0.029387223900803727
+    },
+    {
+      "coarse": "d94148ebf89e1f79",
+      "fine": "af8ca34010833c06",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.0483660591631703e-06,
+      "peak_abs": 0.07263972225441606,
+      "curve_l1_per_dose": 0.09895589215022757,
+      "outlet_linf": 0.07281647858830442,
+      "final_occupancy_abs": 2.9967607375145505e-06,
+      "remaining_age20_abs": 2.0483660591631703e-06
+    },
+    {
+      "coarse": "173603d5f2c0e9ae",
+      "fine": "d36a51d67febfa3d",
+      "protocol": "loading",
+      "principal_absolute_change": 3.034239526300553e-13,
+      "peak_abs": 6.263989327237596e-12,
+      "curve_l1_per_dose": 0.0006929933036220373,
+      "outlet_linf": 0.032633807977198,
+      "final_occupancy_abs": 3.034239526300553e-13,
+      "t50_abs": 0.014761425236800907
+    },
+    {
+      "coarse": "2e71aa9fc0e6b7bf",
+      "fine": "ea683c98085e47f6",
+      "protocol": "pulse",
+      "principal_absolute_change": 0.00012383358581713466,
+      "peak_abs": 0.0239088972638154,
+      "curve_l1_per_dose": 0.038232061760674535,
+      "outlet_linf": 0.04968407549128251,
+      "final_occupancy_abs": 7.075673540429817e-05,
+      "remaining_age20_abs": 0.00012383358581713466,
+      "t50_abs": 0.01496937335886761
+    },
+    {
+      "coarse": "ccbb7adaac306cac",
+      "fine": "c5378b6ed06311bb",
+      "protocol": "repeated",
+      "principal_absolute_change": 4.3884703988833484e-05,
+      "peak_abs": 0.07936371928074609,
+      "curve_l1_per_dose": 0.09936906853475329,
+      "outlet_linf": 0.07994168081363012,
+      "final_occupancy_abs": 2.6048559029989704e-05,
+      "remaining_age20_abs": 4.3884703988833484e-05
+    },
+    {
+      "coarse": "eee19b5211799fd5",
+      "fine": "8c764cee4903c6bd",
+      "protocol": "loading",
+      "principal_absolute_change": 1.942293548218288e-12,
+      "peak_abs": 4.0199732431744906e-11,
+      "curve_l1_per_dose": 0.0004044677279771293,
+      "outlet_linf": 0.008542241185512348,
+      "final_occupancy_abs": 1.942293548218288e-12,
+      "t50_abs": 0.0030146256098282365
+    },
+    {
+      "coarse": "b35c129f2003ad06",
+      "fine": "02c575b3cc28bfb1",
+      "protocol": "pulse",
+      "principal_absolute_change": 5.822779564313941e-45,
+      "peak_abs": 0.014947268356053645,
+      "curve_l1_per_dose": 0.01920470177648828,
+      "outlet_linf": 0.01578182506561243,
+      "final_occupancy_abs": 1.362468666424973e-80,
+      "remaining_age20_abs": 5.822779564313941e-45,
+      "t50_abs": 0.0030146302999964902
+    },
+    {
+      "coarse": "9e47c8fc4669a9e1",
+      "fine": "351f916a10f70f02",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.1671829296482925e-45,
+      "peak_abs": 0.008704453640543508,
+      "curve_l1_per_dose": 0.026844964150864948,
+      "outlet_linf": 0.009516063428404109,
+      "final_occupancy_abs": 4.280401444718068e-68,
+      "remaining_age20_abs": 1.1671829296482925e-45
+    },
+    {
+      "coarse": "fd804031d8d70daa",
+      "fine": "09851e5f06ddbf37",
+      "protocol": "loading",
+      "principal_absolute_change": 1.644906433284632e-12,
+      "peak_abs": 1.1242673458866648e-11,
+      "curve_l1_per_dose": 0.0003245059370750594,
+      "outlet_linf": 0.005828977438192981,
+      "final_occupancy_abs": 1.644906433284632e-12,
+      "t50_abs": 0.004758333274619941
+    },
+    {
+      "coarse": "1f94b2457e23c10e",
+      "fine": "f15cdee0916d8626",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.8012118160131382e-07,
+      "peak_abs": 0.009095043546983761,
+      "curve_l1_per_dose": 0.00999530220605391,
+      "outlet_linf": 0.009571432549186798,
+      "final_occupancy_abs": 4.719976293765337e-10,
+      "remaining_age20_abs": 1.8012118160131382e-07,
+      "t50_abs": 0.011716364739573493
+    },
+    {
+      "coarse": "47c84f125ac6cdb3",
+      "fine": "4064fb9585d4e50a",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.12279800223648e-07,
+      "peak_abs": 0.005845607230881733,
+      "curve_l1_per_dose": 0.01453186380250433,
+      "outlet_linf": 0.006055071761391251,
+      "final_occupancy_abs": 2.444775646881468e-09,
+      "remaining_age20_abs": 1.12279800223648e-07
+    },
+    {
+      "coarse": "456f0b6df204ca15",
+      "fine": "b19cf19e1b5aed11",
+      "protocol": "loading",
+      "principal_absolute_change": 1.247890679678676e-13,
+      "peak_abs": 2.131961274187688e-12,
+      "curve_l1_per_dose": 0.0002974901641176494,
+      "outlet_linf": 0.005330098777813333,
+      "final_occupancy_abs": 1.247890679678676e-13,
+      "t50_abs": 0.006134977356670568
+    },
+    {
+      "coarse": "3b583c3607063050",
+      "fine": "4a45303656954da2",
+      "protocol": "pulse",
+      "principal_absolute_change": 8.97145849532155e-06,
+      "peak_abs": 0.007601594934348699,
+      "curve_l1_per_dose": 0.00968120315803332,
+      "outlet_linf": 0.0086583702415034,
+      "final_occupancy_abs": 6.753827790620393e-05,
+      "remaining_age20_abs": 8.97145849532155e-06
+    },
+    {
+      "coarse": "90c8ec2346817979",
+      "fine": "799618c960061504",
+      "protocol": "repeated",
+      "principal_absolute_change": 6.927227669920044e-05,
+      "peak_abs": 0.007467165608807197,
+      "curve_l1_per_dose": 0.016774765947549154,
+      "outlet_linf": 0.00757490821108317,
+      "final_occupancy_abs": 8.82368884467799e-05,
+      "remaining_age20_abs": 6.927227669920044e-05
+    },
+    {
+      "coarse": "3358a81aab8e6e35",
+      "fine": "d1b1652084c36806",
+      "protocol": "loading",
+      "principal_absolute_change": 1.6774637234817646e-12,
+      "peak_abs": 4.026889932617905e-11,
+      "curve_l1_per_dose": 0.0008888007707912882,
+      "outlet_linf": 0.0352268428672628,
+      "final_occupancy_abs": 1.6774637234817646e-12,
+      "t50_abs": 0.003750678883611913
+    },
+    {
+      "coarse": "4aa91ce38a8e5fb4",
+      "fine": "c3423194985415de",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.5665056046547527e-72,
+      "peak_abs": 0.0256850877505308,
+      "curve_l1_per_dose": 0.05295943926406256,
+      "outlet_linf": 0.04100649478053886,
+      "final_occupancy_abs": 5.995792969014897e-108,
+      "remaining_age20_abs": 2.5665056046547527e-72,
+      "t50_abs": 0.003750678887863179
+    },
+    {
+      "coarse": "b4ef491870bbfe42",
+      "fine": "ce45f6c7ceb1139a",
+      "protocol": "repeated",
+      "principal_absolute_change": 2.332585214499166e-72,
+      "peak_abs": 0.060780888579099634,
+      "curve_l1_per_dose": 0.11047518584378456,
+      "outlet_linf": 0.06116274889073875,
+      "final_occupancy_abs": 8.542368659953023e-95,
+      "remaining_age20_abs": 2.332585214499166e-72
+    },
+    {
+      "coarse": "f7090a46da2feecf",
+      "fine": "4565a444c6b59a13",
+      "protocol": "loading",
+      "principal_absolute_change": 9.836575998178887e-14,
+      "peak_abs": 2.142952482131477e-12,
+      "curve_l1_per_dose": 0.0005496449175731356,
+      "outlet_linf": 0.019539425108143868,
+      "final_occupancy_abs": 9.836575998178887e-14,
+      "t50_abs": 0.013842566797357847
+    },
+    {
+      "coarse": "5d60fc102a9d2458",
+      "fine": "3c02947c135840ca",
+      "protocol": "pulse",
+      "principal_absolute_change": 3.483948085591937e-05,
+      "peak_abs": 0.017285320881804678,
+      "curve_l1_per_dose": 0.028027491478230086,
+      "outlet_linf": 0.029832406647311127,
+      "final_occupancy_abs": 9.438369207448449e-05,
+      "remaining_age20_abs": 3.483948085591937e-05,
+      "t50_abs": 0.021946195484755515
+    },
+    {
+      "coarse": "2bf868be40352ae7",
+      "fine": "fd44c3774c8f38d5",
+      "protocol": "repeated",
+      "principal_absolute_change": 9.449503816212623e-05,
+      "peak_abs": 0.04432379795128305,
+      "curve_l1_per_dose": 0.06459784138799149,
+      "outlet_linf": 0.04485052435793768,
+      "final_occupancy_abs": 0.0001132626211335086,
+      "remaining_age20_abs": 9.449503816212623e-05
+    },
+    {
+      "coarse": "a850884b53ab1986",
+      "fine": "6d803aca722ef30d",
+      "protocol": "loading",
+      "principal_absolute_change": 1.650735104163914e-12,
+      "peak_abs": 4.030453748526952e-11,
+      "curve_l1_per_dose": 0.0011367979966283037,
+      "outlet_linf": 0.05778922467193494,
+      "final_occupancy_abs": 1.650735104163914e-12,
+      "t50_abs": 0.006235405179738862
+    },
+    {
+      "coarse": "0c2503fe8d5a9183",
+      "fine": "70dfa521d86d420b",
+      "protocol": "pulse",
+      "principal_absolute_change": 1.5507608230529012e-73,
+      "peak_abs": 0.01774226072011864,
+      "curve_l1_per_dose": 0.06829197723815918,
+      "outlet_linf": 0.06064356567475948,
+      "final_occupancy_abs": 3.622962891273303e-109,
+      "remaining_age20_abs": 1.5507608230529012e-73,
+      "t50_abs": 0.006235405179754627
+    },
+    {
+      "coarse": "813cead76bb00493",
+      "fine": "da711c046c2a03b8",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.4313807929899443e-73,
+      "peak_abs": 0.10830151279455957,
+      "curve_l1_per_dose": 0.16327575361115718,
+      "outlet_linf": 0.10850555641363324,
+      "final_occupancy_abs": 5.242150772201952e-96,
+      "remaining_age20_abs": 1.4313807929899443e-73,
+      "t50_abs": 0.034954622365394705
+    },
+    {
+      "coarse": "036f378231ccd1d5",
+      "fine": "87f88f40354be0e7",
+      "protocol": "loading",
+      "principal_absolute_change": 1.3946621635341216e-12,
+      "peak_abs": 1.1248557640897161e-11,
+      "curve_l1_per_dose": 0.0007570456366913326,
+      "outlet_linf": 0.03579521352235783,
+      "final_occupancy_abs": 1.3946621635341216e-12,
+      "t50_abs": 0.026189655181448
+    },
+    {
+      "coarse": "3dd5fa6b5412c609",
+      "fine": "ef048b91ec5533fb",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.804934639663514e-08,
+      "peak_abs": 0.03175038088443616,
+      "curve_l1_per_dose": 0.04032051781309871,
+      "outlet_linf": 0.05120185136036126,
+      "final_occupancy_abs": 2.2839155562108574e-11,
+      "remaining_age20_abs": 2.804934639663514e-08,
+      "t50_abs": 0.026189790839305838
+    },
+    {
+      "coarse": "d218263b5a053d08",
+      "fine": "546509d48c6fd7d3",
+      "protocol": "repeated",
+      "principal_absolute_change": 1.7438466748398472e-08,
+      "peak_abs": 0.06564303772970226,
+      "curve_l1_per_dose": 0.09029110584779289,
+      "outlet_linf": 0.06601481763296663,
+      "final_occupancy_abs": 1.9242081707297692e-10,
+      "remaining_age20_abs": 1.7438466748398472e-08
+    },
+    {
+      "coarse": "4d3183ba67332acf",
+      "fine": "962a3436a41be9ec",
+      "protocol": "loading",
+      "principal_absolute_change": 9.614531393253856e-14,
+      "peak_abs": 2.144617816668415e-12,
+      "curve_l1_per_dose": 0.0006822956984060244,
+      "outlet_linf": 0.03208487638002117,
+      "final_occupancy_abs": 9.614531393253856e-14,
+      "t50_abs": 0.009375088125678888
+    },
+    {
+      "coarse": "20a649794fea95bb",
+      "fine": "067fcf004533d34e",
+      "protocol": "pulse",
+      "principal_absolute_change": 3.6623743555341814e-05,
+      "peak_abs": 0.023059696025890752,
+      "curve_l1_per_dose": 0.0382453172168974,
+      "outlet_linf": 0.049294167338073236,
+      "final_occupancy_abs": 9.64683189073473e-05,
+      "remaining_age20_abs": 3.6623743555341814e-05,
+      "t50_abs": 0.010281953186718651
+    },
+    {
+      "coarse": "8c70a317476ddc14",
+      "fine": "1dc76131eec5fa66",
+      "protocol": "repeated",
+      "principal_absolute_change": 9.512028603912703e-05,
+      "peak_abs": 0.07981821614270557,
+      "curve_l1_per_dose": 0.09967189216942324,
+      "outlet_linf": 0.08043440526947604,
+      "final_occupancy_abs": 0.00011430659437708379,
+      "remaining_age20_abs": 9.512028603912703e-05
+    },
+    {
+      "coarse": "62224c01bfa39566",
+      "fine": "be500fdb3b270190",
+      "protocol": "loading",
+      "principal_absolute_change": 7.41073868937292e-13,
+      "peak_abs": 8.417266883498087e-12,
+      "curve_l1_per_dose": 0.0006455175059581978,
+      "outlet_linf": 0.02364516737702331,
+      "final_occupancy_abs": 7.41073868937292e-13,
+      "t50_abs": 0.019231187465128974
+    },
+    {
+      "coarse": "0b271458f8187541",
+      "fine": "6486640d6f2530cf",
+      "protocol": "pulse",
+      "principal_absolute_change": 2.0742998972023835e-05,
+      "peak_abs": 0.023625715360024335,
+      "curve_l1_per_dose": 0.033382326273363,
+      "outlet_linf": 0.034269552828963934,
+      "final_occupancy_abs": 2.3830564738969856e-05,
+      "remaining_age20_abs": 2.0742998972023835e-05,
+      "t50_abs": 0.019232345665685546
+    },
+    {
+      "coarse": "3b7b232a23099a58",
+      "fine": "d2fedaedfb13268a",
+      "protocol": "repeated",
+      "principal_absolute_change": 3.5216979838471885e-06,
+      "peak_abs": 0.04213833311945914,
+      "curve_l1_per_dose": 0.0678935586343712,
+      "outlet_linf": 0.04253079069270704,
+      "final_occupancy_abs": 9.212485472944593e-06,
+      "remaining_age20_abs": 3.5216979838471885e-06
+    }
+  ],
+  "publication_checks": [
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "protocol": "loading",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 2.078337502098293e-13,
+      "curve_l1_per_dose": 0.0002032742598659718,
+      "outlet_linf": 0.010442841963149999,
+      "final_occupancy_abs": 1.0658141036401503e-14,
+      "t50_abs": 0.007458754517339683
+    },
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.006286309542498647,
+      "curve_l1_per_dose": 0.011619512467512711,
+      "outlet_linf": 0.014050802089909942,
+      "final_occupancy_abs": 4.4950788278624865e-05,
+      "remaining_age20_abs": 4.959830052965464e-05,
+      "t50_abs": 0.007458754517341015
+    },
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "protocol": "repeated",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.021526378966402193,
+      "curve_l1_per_dose": 0.028702702590224827,
+      "outlet_linf": 0.021631478003439175,
+      "final_occupancy_abs": 3.179081300139219e-05,
+      "remaining_age20_abs": 3.332906944079894e-05
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "protocol": "loading",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 2.7278179715040096e-13,
+      "curve_l1_per_dose": 0.0001945375925818815,
+      "outlet_linf": 0.009744518307458996,
+      "final_occupancy_abs": 2.0539125955565396e-14,
+      "t50_abs": 0.007079724681237964
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.006964552331999996,
+      "curve_l1_per_dose": 0.010836911441361613,
+      "outlet_linf": 0.013447716644658492,
+      "final_occupancy_abs": 1.4086071401797629e-05,
+      "remaining_age20_abs": 1.504870330435587e-05,
+      "t50_abs": 0.00707972468123752
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "protocol": "repeated",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.018992141042828092,
+      "curve_l1_per_dose": 0.02564725158777155,
+      "outlet_linf": 0.01906603749490343,
+      "final_occupancy_abs": 8.743288931793713e-06,
+      "remaining_age20_abs": 8.25989800183613e-06
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "protocol": "loading",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 3.596012376760882e-13,
+      "curve_l1_per_dose": 0.00018623943005100714,
+      "outlet_linf": 0.00916338194331344,
+      "final_occupancy_abs": 3.341771304121721e-14,
+      "t50_abs": 0.006479630499817368
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.0075487688993131075,
+      "curve_l1_per_dose": 0.010086945732330732,
+      "outlet_linf": 0.01298501157830656,
+      "final_occupancy_abs": 2.686682478865096e-06,
+      "remaining_age20_abs": 1.6222344754387996e-06,
+      "t50_abs": 0.006479630499875766
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "protocol": "repeated",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.016910213539060637,
+      "curve_l1_per_dose": 0.023009307087301964,
+      "outlet_linf": 0.01697408459803701,
+      "final_occupancy_abs": 1.1904351929631352e-06,
+      "remaining_age20_abs": 6.459843095163453e-08
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "protocol": "loading",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 3.8757885789664215e-13,
+      "curve_l1_per_dose": 0.00017903498164244624,
+      "outlet_linf": 0.0087283113495117,
+      "final_occupancy_abs": 3.774758283725532e-14,
+      "t50_abs": 0.005685991327058826
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.007948316944175082,
+      "curve_l1_per_dose": 0.009391461767056542,
+      "outlet_linf": 0.012630166420822597,
+      "final_occupancy_abs": 6.217654960075846e-12,
+      "remaining_age20_abs": 7.477610745716025e-09,
+      "t50_abs": 0.005685991330687479
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "protocol": "repeated",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.015372812384936818,
+      "curve_l1_per_dose": 0.02099614954566121,
+      "outlet_linf": 0.015426454670200762,
+      "final_occupancy_abs": 5.186996270214695e-11,
+      "remaining_age20_abs": 4.6446242263929665e-09
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "protocol": "loading",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 2.6290081223123707e-13,
+      "curve_l1_per_dose": 0.0001902903882582408,
+      "outlet_linf": 0.009437052912359314,
+      "final_occupancy_abs": 2.2426505097428162e-14,
+      "t50_abs": 0.006808909705842359
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.0072745902435190635,
+      "curve_l1_per_dose": 0.010457277107820831,
+      "outlet_linf": 0.013199894856531835,
+      "final_occupancy_abs": 6.644888025451878e-06,
+      "remaining_age20_abs": 6.125908575585481e-06,
+      "t50_abs": 0.006808909705850352
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "protocol": "repeated",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.017895150192491716,
+      "curve_l1_per_dose": 0.024262080482256684,
+      "outlet_linf": 0.017953340183289812,
+      "final_occupancy_abs": 3.6102415362469775e-06,
+      "remaining_age20_abs": 2.503958144401547e-06
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta0.4",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.002446465534876485,
+      "curve_l1_per_dose": 0.016040028125136507,
+      "outlet_linf": 0.016412777119433675,
+      "final_occupancy_abs": 7.172891041129503e-06,
+      "remaining_age20_abs": 7.560844890099061e-06,
+      "t50_abs": 0.002605685056364493
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta0.4",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.0014158989957683277,
+      "curve_l1_per_dose": 0.018207198793488203,
+      "outlet_linf": 0.018067470227608018,
+      "final_occupancy_abs": 1.0405640179893261e-07,
+      "remaining_age20_abs": 2.161778526067054e-08,
+      "t50_abs": 0.0008222989548664073
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta0.6",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.0029362129114240965,
+      "curve_l1_per_dose": 0.015755389492415048,
+      "outlet_linf": 0.01621753654284408,
+      "final_occupancy_abs": 2.2702916119398536e-06,
+      "remaining_age20_abs": 2.146878663435159e-06,
+      "t50_abs": 0.0028036731985952024
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta0.6",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.001887284322423688,
+      "curve_l1_per_dose": 0.017340625485387534,
+      "outlet_linf": 0.017381805117521187,
+      "final_occupancy_abs": 3.5192423143443757e-07,
+      "remaining_age20_abs": 1.5142243810738198e-07,
+      "t50_abs": 0.001452272777833441
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta1.0",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.003798266977203868,
+      "curve_l1_per_dose": 0.015160888008824668,
+      "outlet_linf": 0.015929393579830586,
+      "final_occupancy_abs": 3.5123142393844e-14,
+      "remaining_age20_abs": 1.2915289674178665e-10,
+      "t50_abs": 0.0032819188408528266
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta1.0",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.003798266977203868,
+      "curve_l1_per_dose": 0.015160888008824668,
+      "outlet_linf": 0.015929393579830586,
+      "final_occupancy_abs": 3.5123142393844e-14,
+      "remaining_age20_abs": 1.2915289674178665e-10,
+      "t50_abs": 0.0032819188408528266
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_D_factor0.5",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.007503605927115298,
+      "curve_l1_per_dose": 0.006773345608367238,
+      "outlet_linf": 0.008412908550031073,
+      "final_occupancy_abs": 4.189573793004359e-06,
+      "remaining_age20_abs": 2.2920115038717326e-06,
+      "t50_abs": 0.00211698862085985
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_Pe_factor0.5",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.010084321925307949,
+      "curve_l1_per_dose": 0.00877009316132257,
+      "outlet_linf": 0.0126963864981261,
+      "final_occupancy_abs": 4.5795952747160196e-06,
+      "remaining_age20_abs": 2.8369417603910096e-06,
+      "t50_abs": 0.0027277497814193197
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_D_factor2.0",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.005456409334823831,
+      "curve_l1_per_dose": 0.016557651142943722,
+      "outlet_linf": 0.022621498742629087,
+      "final_occupancy_abs": 5.156374752842557e-06,
+      "remaining_age20_abs": 4.8009750230823545e-06,
+      "t50_abs": 0.008505795519732073
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_Pe_factor2.0",
+      "protocol": "pulse",
+      "cells_a": 400,
+      "cells_b": 800,
+      "peak_abs": 0.004555072986737518,
+      "curve_l1_per_dose": 0.012885386064317642,
+      "outlet_linf": 0.014418736046037717,
+      "final_occupancy_abs": 4.971505594919545e-06,
+      "remaining_age20_abs": 4.558395872225618e-06,
+      "t50_abs": 0.006162720802538324
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "baseline",
+      "protocol": "pulse",
+      "cells_a": 800,
+      "cells_b": 1600,
+      "peak_abs": 0.003856926483891354,
+      "curve_l1_per_dose": 0.005504042864955324,
+      "outlet_linf": 0.007340225616810692,
+      "final_occupancy_abs": 3.3915734586435764e-06,
+      "remaining_age20_abs": 3.157475976057339e-06,
+      "t50_abs": 0.003663200382851839
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "repeated",
+      "protocol": "repeated",
+      "cells_a": 800,
+      "cells_b": 1600,
+      "peak_abs": 0.009952887379643671,
+      "curve_l1_per_dose": 0.013071880352538633,
+      "outlet_linf": 0.00999379605373163,
+      "final_occupancy_abs": 1.9582764640667383e-06,
+      "remaining_age20_abs": 1.4418420955959743e-06
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "high_Pe",
+      "protocol": "pulse",
+      "cells_a": 800,
+      "cells_b": 1600,
+      "peak_abs": 0.006953271197093991,
+      "curve_l1_per_dose": 0.012876857757170537,
+      "outlet_linf": 0.03246231140053735,
+      "final_occupancy_abs": 2.4230785370948915e-05,
+      "remaining_age20_abs": 2.67983195017113e-05,
+      "t50_abs": 0.012230620003169879
+    }
+  ],
+  "order_comparison": [
+    {
+      "beta": 0.4,
+      "pulse_peak": 0.7368427965113916,
+      "pulse_remaining_age20": 0.11369358479770365,
+      "pulse_retained_age20": 0.11269238185270952,
+      "loading_t50": 1.1621030535749024,
+      "loading_t90": 2.632438774691086,
+      "loading_final_occupancy": 0.4999999999999571,
+      "repeated_peak": 0.5009328831209243,
+      "repeated_remaining_age20": 0.11136584241061499
+    },
+    {
+      "beta": 0.6,
+      "pulse_peak": 0.7301687888559031,
+      "pulse_remaining_age20": 0.05249678924371842,
+      "pulse_retained_age20": 0.05166380261449472,
+      "loading_t50": 1.1940038166127616,
+      "loading_t90": 2.5601995319528474,
+      "loading_final_occupancy": 0.4999999999999796,
+      "repeated_peak": 0.4692334342054848,
+      "repeated_remaining_age20": 0.05053523816663298
+    },
+    {
+      "beta": 0.7,
+      "pulse_peak": 0.7254722606852098,
+      "pulse_remaining_age20": 0.031082639026092575,
+      "pulse_retained_age20": 0.030467669842867418,
+      "loading_t50": 1.2105411034867142,
+      "loading_t90": 2.52782232887937,
+      "loading_final_occupancy": 0.49999999999998296,
+      "repeated_peak": 0.4546818392952844,
+      "repeated_remaining_age20": 0.029631838121149487
+    },
+    {
+      "beta": 0.8,
+      "pulse_peak": 0.7197600068786598,
+      "pulse_remaining_age20": 0.01570072291895175,
+      "pulse_retained_age20": 0.015329019683050995,
+      "loading_t50": 1.2274051294284327,
+      "loading_t90": 2.4990531895070935,
+      "loading_final_occupancy": 0.4999999999999928,
+      "repeated_peak": 0.44131881660526584,
+      "repeated_remaining_age20": 0.01482541821597045
+    },
+    {
+      "beta": 1.0,
+      "pulse_peak": 0.705237208691622,
+      "pulse_remaining_age20": 2.639556605986953e-07,
+      "pulse_retained_age20": 2.2003150807763325e-07,
+      "loading_t50": 1.2618176484054007,
+      "loading_t90": 2.455777282111212,
+      "loading_final_occupancy": 0.4999999999999849,
+      "repeated_peak": 0.4191465007778401,
+      "repeated_remaining_age20": 1.6577202541971223e-07
+    }
+  ],
+  "controls": [
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.4",
+      "case_id": "2795bed061725abb",
+      "peak": 0.8924588385699089,
+      "remaining_age20": 0.0397310149507674,
+      "recovery_age20": 0.9602689850492333
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.4",
+      "case_id": "887e8337c6a7b0c6",
+      "peak": 0.9819347443262405,
+      "remaining_age20": 0.005581148362683125,
+      "recovery_age20": 0.994418851628019
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.6",
+      "case_id": "d8b8e7f667a2a815",
+      "peak": 0.8904006503348021,
+      "remaining_age20": 0.017737591453037493,
+      "recovery_age20": 0.9822624085469608
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.6",
+      "case_id": "68f62885b592a2ff",
+      "peak": 0.949701377669419,
+      "remaining_age20": 0.007541458112999388,
+      "recovery_age20": 0.9924585418154515
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.8",
+      "case_id": "c1d94b23f7054228",
+      "peak": 0.8866942696998812,
+      "remaining_age20": 0.005166018577024653,
+      "recovery_age20": 0.9948339813490378
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.8",
+      "case_id": "36d46944d005b2ca",
+      "peak": 0.9145693927122033,
+      "remaining_age20": 0.003763431391318951,
+      "recovery_age20": 0.9962365685406428
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta1.0",
+      "case_id": "b66f13b1f7ca81f2",
+      "peak": 0.8808713858064355,
+      "remaining_age20": 4.9892733400321406e-09,
+      "recovery_age20": 0.9999999950018815
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta1.0",
+      "case_id": "b66f13b1f7ca81f2",
+      "peak": 0.8808713858064355,
+      "remaining_age20": 4.9892733400321406e-09,
+      "recovery_age20": 0.9999999950018815
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.7",
+      "case_id": "0b9ccc8a7fc397d7",
+      "peak": 0.8887909708386899,
+      "remaining_age20": 0.010342202121417192,
+      "recovery_age20": 0.9896577978298491
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.7",
+      "case_id": "64ed5b9bfec8ed75",
+      "peak": 0.9320235944544406,
+      "remaining_age20": 0.005989249331497597,
+      "recovery_age20": 0.9940107505922668
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor0.5",
+      "case_id": "ff95f76c11e82c80",
+      "peak": 0.6611224887294942,
+      "remaining_age20": 0.026043478472089546,
+      "recovery_age20": 0.9739565215123454
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor0.5",
+      "case_id": "93929e172eea7695",
+      "peak": 0.7064903169896192,
+      "remaining_age20": 0.025954928720662764,
+      "recovery_age20": 0.9740450712620582
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor1.0",
+      "case_id": "44d74579bc8e2b1d",
+      "peak": 0.7181976704416907,
+      "remaining_age20": 0.03107651311751699,
+      "recovery_age20": 0.9689234868820055
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor1.0",
+      "case_id": "44d74579bc8e2b1d",
+      "peak": 0.7181976704416907,
+      "remaining_age20": 0.03107651311751699,
+      "recovery_age20": 0.9689234868820055
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor2.0",
+      "case_id": "009cbe6cc3a057cc",
+      "peak": 0.7848126272642788,
+      "remaining_age20": 0.03231099319906141,
+      "recovery_age20": 0.9676890068009233
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor2.0",
+      "case_id": "e703c6941feb0b61",
+      "peak": 0.7733756121363609,
+      "remaining_age20": 0.03233897655556415,
+      "recovery_age20": 0.9676610234444204
+    }
+  ],
+  "long_time": [
+    {
+      "beta": 0.4,
+      "remaining_age100": 0.14128910048059656,
+      "retained_age100": 0.1410562242518072,
+      "mode_comparison": {
+        "peak_abs": 6.683542608243442e-14,
+        "curve_l1_per_dose": 1.2172675907306395e-12,
+        "outlet_linf": 8.819056596109931e-13,
+        "final_occupancy_abs": 3.65152352799214e-13,
+        "remaining_age20_abs": 6.350475700855895e-14,
+        "t50_abs": 7.673861546209082e-13
+      },
+      "mode_final_inventory_abs": 3.631261957792731e-13,
+      "grid_final_inventory_abs": 0.00012188140040969575
+    },
+    {
+      "beta": 0.7,
+      "remaining_age100": 0.05336090765170674,
+      "retained_age100": 0.053146303387564674,
+      "mode_comparison": {
+        "peak_abs": 3.9975112109402744e-10,
+        "curve_l1_per_dose": 8.84439456535545e-09,
+        "outlet_linf": 6.2430208225272565e-09,
+        "final_occupancy_abs": 2.8937007234830503e-09,
+        "remaining_age20_abs": 4.556394983534773e-10,
+        "t50_abs": 5.733744146141362e-09
+      },
+      "mode_final_inventory_abs": 2.8772393634302063e-09,
+      "grid_final_inventory_abs": 2.6285888310335903e-05
+    },
+    {
+      "beta": 1.0,
+      "remaining_age100": 0.0004029177078464311,
+      "retained_age100": 0.0003933180538763828,
+      "mode_comparison": {
+        "peak_abs": 0.0,
+        "curve_l1_per_dose": 0.0,
+        "outlet_linf": 0.0,
+        "final_occupancy_abs": 0.0,
+        "remaining_age20_abs": 0.0,
+        "t50_abs": 0.0
+      },
+      "mode_final_inventory_abs": 0.0,
+      "grid_final_inventory_abs": 2.963455062504584e-06
+    }
+  ],
+  "kernel_checks": [
+    {
+      "beta": 0.4,
+      "release_time": 0.1,
+      "max_absolute_64": 1.7838691407368046e-06,
+      "late_max_relative_64": 1.7000864437326506e-09,
+      "max_absolute_256": 2.5868196473766147e-14,
+      "late_max_relative_256": 9.156195586496346e-14
+    },
+    {
+      "beta": 0.4,
+      "release_time": 1.0,
+      "max_absolute_64": 1.3226760889217815e-05,
+      "late_max_relative_64": 7.017674731221329e-11,
+      "max_absolute_256": 4.0804803980165616e-11,
+      "late_max_relative_256": 3.467271712323332e-15
+    },
+    {
+      "beta": 0.4,
+      "release_time": 10.0,
+      "max_absolute_64": 4.4357546246431845e-05,
+      "late_max_relative_64": 3.0935344932682404e-12,
+      "max_absolute_256": 5.510005895992265e-09,
+      "late_max_relative_256": 5.487476699951132e-16
+    },
+    {
+      "beta": 0.6,
+      "release_time": 0.1,
+      "max_absolute_64": 1.9610191383967468e-05,
+      "late_max_relative_64": 7.433172874056864e-06,
+      "max_absolute_256": 3.6918226253845887e-09,
+      "late_max_relative_256": 4.747949128027633e-09
+    },
+    {
+      "beta": 0.6,
+      "release_time": 1.0,
+      "max_absolute_64": 8.643754604575893e-05,
+      "late_max_relative_64": 1.8499911795191154e-07,
+      "max_absolute_256": 2.148809271629304e-07,
+      "late_max_relative_256": 1.1739492540788233e-10
+    },
+    {
+      "beta": 0.6,
+      "release_time": 10.0,
+      "max_absolute_64": 8.667333958711776e-05,
+      "late_max_relative_64": 4.481837181330864e-09,
+      "max_absolute_256": 1.2512209865978008e-06,
+      "late_max_relative_256": 2.8429824631464985e-12
+    },
+    {
+      "beta": 0.7,
+      "release_time": 0.1,
+      "max_absolute_64": 6.332732697311716e-05,
+      "late_max_relative_64": 0.00020601159121050303,
+      "max_absolute_256": 7.996177375790836e-08,
+      "late_max_relative_256": 2.4910692120897e-07
+    },
+    {
+      "beta": 0.7,
+      "release_time": 1.0,
+      "max_absolute_64": 7.303034744132741e-05,
+      "late_max_relative_64": 3.968451788173516e-06,
+      "max_absolute_256": 1.6516192498094995e-06,
+      "late_max_relative_256": 4.844456711414825e-09
+    },
+    {
+      "beta": 0.7,
+      "release_time": 10.0,
+      "max_absolute_64": 7.49088628673178e-05,
+      "late_max_relative_64": 7.040391978515797e-08,
+      "max_absolute_256": 4.014036674493404e-06,
+      "late_max_relative_256": 8.608886275062852e-11
+    },
+    {
+      "beta": 0.8,
+      "release_time": 0.1,
+      "max_absolute_64": 5.5863775931253024e-05,
+      "late_max_relative_64": 0.004541270811099926,
+      "max_absolute_256": 8.568387026564039e-07,
+      "late_max_relative_256": 5.817345529333606e-06
+    },
+    {
+      "beta": 0.8,
+      "release_time": 1.0,
+      "max_absolute_64": 6.666080673978225e-05,
+      "late_max_relative_64": 4.571077021720225e-05,
+      "max_absolute_256": 2.994547378065704e-06,
+      "late_max_relative_256": 8.908829598799358e-08
+    },
+    {
+      "beta": 0.8,
+      "release_time": 10.0,
+      "max_absolute_64": 6.664380265919423e-05,
+      "late_max_relative_64": 5.870694899016736e-07,
+      "max_absolute_256": 4.2166197650184145e-06,
+      "late_max_relative_256": 1.1717675531595241e-09
+    },
+    {
+      "beta": 0.5,
+      "release_time": 1.0,
+      "max_absolute_64": 3.7864209364135704e-05,
+      "late_max_relative_64": 1.1675559890649436e-14,
+      "max_absolute_256": 8.458554634493964e-09,
+      "late_max_relative_256": 8.3219416241863e-15
+    }
+  ],
+  "stress": [
+    {
+      "beta": 0.4,
+      "mean_occupancy": 0.9406490568972364,
+      "equilibrium": 0.9406490568972324,
+      "max_site_occupancy": 0.9999999999999957,
+      "max_mass_defect": 5.329070518200751e-15
+    },
+    {
+      "beta": 0.7,
+      "mean_occupancy": 0.9921193154949671,
+      "equilibrium": 0.9921193161496697,
+      "max_site_occupancy": 0.9999999990752907,
+      "max_mass_defect": 5.329070518200751e-15
+    },
+    {
+      "beta": 1.0,
+      "mean_occupancy": 0.9990009990009991,
+      "equilibrium": 0.999000999000999,
+      "max_site_occupancy": 0.999000999000999,
+      "max_mass_defect": 2.55351295663786e-14
+    }
+  ],
+  "interaction": [
+    {
+      "beta": 0.4,
+      "endpoint_mixed_difference": 0.8201974037074472
+    },
+    {
+      "beta": 0.6,
+      "endpoint_mixed_difference": 0.9151179718142712
+    },
+    {
+      "beta": 0.8,
+      "endpoint_mixed_difference": 0.9742689692227768
+    },
+    {
+      "beta": 1.0,
+      "endpoint_mixed_difference": 0.9999991916797366
+    }
+  ],
+  "kernel_window": [
+    1e-05,
+    101.0
+  ],
+  "kernel_sample_count": 100
+}

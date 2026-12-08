@@ -1,0 +1,22 @@
+{
+  "stage": "long_refined",
+  "entries": [
+    {
+      "group": "long_refined",
+      "label": "beta0.4",
+      "case_id": "83abfbd39e46e96d"
+    },
+    {
+      "group": "long_refined",
+      "label": "beta0.7",
+      "case_id": "bf5051135be36430"
+    },
+    {
+      "group": "long_refined",
+      "label": "beta1.0",
+      "case_id": "6510ed672c37e01d"
+    }
+  ],
+  "unique_cases": 3,
+  "elapsed_seconds": 97.51657540001906
+}

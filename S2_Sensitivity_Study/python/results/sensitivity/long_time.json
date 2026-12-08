@@ -1,0 +1,37 @@
+{
+  "stage": "long_time",
+  "entries": [
+    {
+      "group": "long_time",
+      "label": "beta0.4",
+      "case_id": "359f50b296a9cac9"
+    },
+    {
+      "group": "long_time",
+      "label": "beta0.4",
+      "case_id": "d1e3e477e0f0aaf4"
+    },
+    {
+      "group": "long_time",
+      "label": "beta0.7",
+      "case_id": "409ba1a4f2332a60"
+    },
+    {
+      "group": "long_time",
+      "label": "beta0.7",
+      "case_id": "39c50c54a62b1674"
+    },
+    {
+      "group": "long_time",
+      "label": "beta1.0",
+      "case_id": "cf5ad201572b6126"
+    },
+    {
+      "group": "long_time",
+      "label": "beta1.0",
+      "case_id": "708519a59a78dfeb"
+    }
+  ],
+  "unique_cases": 6,
+  "elapsed_seconds": 71.83337480016053
+}

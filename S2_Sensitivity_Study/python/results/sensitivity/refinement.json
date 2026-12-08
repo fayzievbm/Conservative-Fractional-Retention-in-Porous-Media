@@ -1,0 +1,362 @@
+{
+  "stage": "refinement",
+  "entries": [
+    {
+      "group": "joint_refinement",
+      "label": "baseline",
+      "case_id": "0b271458f8187541"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "baseline",
+      "case_id": "6486640d6f2530cf"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "baseline",
+      "case_id": "44d74579bc8e2b1d"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "baseline",
+      "case_id": "f76f347fec4af013"
+    },
+    {
+      "group": "time_refinement",
+      "label": "baseline",
+      "case_id": "ec8f7bf35fedced3"
+    },
+    {
+      "group": "space_refinement",
+      "label": "baseline",
+      "case_id": "8c5a11d7150cbc48"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "baseline",
+      "case_id": "44aba2a3448413d2"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "classical",
+      "case_id": "b70cf53c51a9f009"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "classical",
+      "case_id": "04554ec6d931626f"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "classical",
+      "case_id": "4d31927c215b5ef2"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "classical",
+      "case_id": "dc9a84eab95812ce"
+    },
+    {
+      "group": "time_refinement",
+      "label": "classical",
+      "case_id": "85872e9fb1e45357"
+    },
+    {
+      "group": "space_refinement",
+      "label": "classical",
+      "case_id": "568fde0173578425"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "classical",
+      "case_id": "e6bc37c9d1564aa2"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "broad",
+      "case_id": "a72182d863e409ec"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "broad",
+      "case_id": "a3da2f86d4af2938"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "broad",
+      "case_id": "c9924e31a726addd"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "broad",
+      "case_id": "2339593d7e66cd31"
+    },
+    {
+      "group": "time_refinement",
+      "label": "broad",
+      "case_id": "8e064acac2f28d82"
+    },
+    {
+      "group": "space_refinement",
+      "label": "broad",
+      "case_id": "711e060da6399639"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "broad",
+      "case_id": "ad76f296e94321d9"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_Pe",
+      "case_id": "600d41595afc7016"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_Pe",
+      "case_id": "f32ce2662afc895d"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_Pe",
+      "case_id": "6a30d9210c65061c"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_Pe",
+      "case_id": "7e128c25f37d51f6"
+    },
+    {
+      "group": "time_refinement",
+      "label": "high_Pe",
+      "case_id": "20c252510e73cc2f"
+    },
+    {
+      "group": "space_refinement",
+      "label": "high_Pe",
+      "case_id": "801eaffae3c75372"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "high_Pe",
+      "case_id": "df7498b3836efafa"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_capacity",
+      "case_id": "d84da602021f1ac6"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_capacity",
+      "case_id": "c558fa0a63223344"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_capacity",
+      "case_id": "58d7a9874f0c8051"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "high_capacity",
+      "case_id": "2148e7a2fcfdd656"
+    },
+    {
+      "group": "time_refinement",
+      "label": "high_capacity",
+      "case_id": "738041fb6f2771d9"
+    },
+    {
+      "group": "space_refinement",
+      "label": "high_capacity",
+      "case_id": "cb06c05c25556394"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "high_capacity",
+      "case_id": "cdf594df72e99edc"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "slow_release",
+      "case_id": "5b5bd9b42d68620e"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "slow_release",
+      "case_id": "f1ac79228c216cfe"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "slow_release",
+      "case_id": "0ad53cdade2d5dc4"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "slow_release",
+      "case_id": "c9c723e872e2ea2d"
+    },
+    {
+      "group": "time_refinement",
+      "label": "slow_release",
+      "case_id": "23121d4a80e7b03e"
+    },
+    {
+      "group": "space_refinement",
+      "label": "slow_release",
+      "case_id": "18faf93e4a633221"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "slow_release",
+      "case_id": "bc903cdef791a130"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "repeated",
+      "case_id": "3b7b232a23099a58"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "repeated",
+      "case_id": "d2fedaedfb13268a"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "repeated",
+      "case_id": "3a1c180205aa7fe3"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "repeated",
+      "case_id": "9988d2f4ab343553"
+    },
+    {
+      "group": "time_refinement",
+      "label": "repeated",
+      "case_id": "4ffa49904524d3c3"
+    },
+    {
+      "group": "space_refinement",
+      "label": "repeated",
+      "case_id": "fa6d0e25adbae6f9"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "repeated",
+      "case_id": "93543a44d4fda541"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "loading",
+      "case_id": "719437b9393aeac4"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "loading",
+      "case_id": "e6e9b0e7b8e77a20"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "loading",
+      "case_id": "20558169aaaf8285"
+    },
+    {
+      "group": "joint_refinement",
+      "label": "loading",
+      "case_id": "84db2fa4faee8354"
+    },
+    {
+      "group": "time_refinement",
+      "label": "loading",
+      "case_id": "305759970ed86a0f"
+    },
+    {
+      "group": "space_refinement",
+      "label": "loading",
+      "case_id": "080c35d482e6165b"
+    },
+    {
+      "group": "rate_refinement",
+      "label": "loading",
+      "case_id": "3b97f7e0dc634b11"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.4",
+      "case_id": "d0e64e1d134159d5"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.4",
+      "case_id": "c9924e31a726addd"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.4",
+      "case_id": "e9e3b3b1bdeecbdc"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.6",
+      "case_id": "4d509344446e484b"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.6",
+      "case_id": "b1d327672b91794a"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.6",
+      "case_id": "7471ebfac63b8ff9"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.8",
+      "case_id": "fd18d0abb1c14db7"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.8",
+      "case_id": "39ee73843dd66ff8"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.8",
+      "case_id": "325286d129791c99"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta1.0",
+      "case_id": "eaca0d6c6d90556b"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta1.0",
+      "case_id": "4d31927c215b5ef2"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta1.0",
+      "case_id": "dce979509ac212a2"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.7",
+      "case_id": "633ab3b1b1449ed9"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.7",
+      "case_id": "44d74579bc8e2b1d"
+    },
+    {
+      "group": "order_curves",
+      "label": "beta0.7",
+      "case_id": "3a1c180205aa7fe3"
+    }
+  ],
+  "unique_cases": 67,
+  "elapsed_seconds": 567.4551281000022
+}

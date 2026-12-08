@@ -1,0 +1,147 @@
+{
+  "stage": "publication",
+  "entries": [
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "case_id": "ce4b5d10b65bf600"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "case_id": "2339593d7e66cd31"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.4",
+      "case_id": "d5fff4d48d7a6d76"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "case_id": "3aff4ef7b0b21da6"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "case_id": "56c9cedf5712d528"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.6",
+      "case_id": "9219bbef5d266caf"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "case_id": "31f0162b37c26224"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "case_id": "39e1b80377117320"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.8",
+      "case_id": "d6f092f76d0eefc7"
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "case_id": "2705008770fded7a"
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "case_id": "dc9a84eab95812ce"
+    },
+    {
+      "group": "publication",
+      "label": "beta1.0",
+      "case_id": "bd5b3a5955412756"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "case_id": "3d1f077c25f56983"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "case_id": "f76f347fec4af013"
+    },
+    {
+      "group": "publication",
+      "label": "beta0.7",
+      "case_id": "9988d2f4ab343553"
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta0.4",
+      "case_id": "4b35a14d99eecafe"
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta0.4",
+      "case_id": "997dc8353ca100f6"
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta0.6",
+      "case_id": "5ebd786c3412cfcf"
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta0.6",
+      "case_id": "742a176625d27d78"
+    },
+    {
+      "group": "control_check",
+      "label": "fixed_beta1.0",
+      "case_id": "94e9d34c21ebfe7b"
+    },
+    {
+      "group": "control_check",
+      "label": "matched_beta1.0",
+      "case_id": "94e9d34c21ebfe7b"
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_D_factor0.5",
+      "case_id": "ec9731dc86afb5c4"
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_Pe_factor0.5",
+      "case_id": "739259b70c164f5b"
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_D_factor2.0",
+      "case_id": "41e3a03b70610376"
+    },
+    {
+      "group": "velocity_check",
+      "label": "fixed_Pe_factor2.0",
+      "case_id": "55405b9817e5775f"
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "baseline",
+      "case_id": "91f1a9075968c4cd"
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "repeated",
+      "case_id": "c594ffd068599cce"
+    },
+    {
+      "group": "fine_curve_check",
+      "label": "high_Pe",
+      "case_id": "a27648c08f2caf97"
+    }
+  ],
+  "unique_cases": 27,
+  "elapsed_seconds": 46.63153040013276
+}

@@ -1,0 +1,87 @@
+{
+  "stage": "controls",
+  "entries": [
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.4",
+      "case_id": "2795bed061725abb"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.4",
+      "case_id": "887e8337c6a7b0c6"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.6",
+      "case_id": "d8b8e7f667a2a815"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.6",
+      "case_id": "68f62885b592a2ff"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.8",
+      "case_id": "c1d94b23f7054228"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.8",
+      "case_id": "36d46944d005b2ca"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta1.0",
+      "case_id": "b66f13b1f7ca81f2"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta1.0",
+      "case_id": "b66f13b1f7ca81f2"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "fixed_beta0.7",
+      "case_id": "0b9ccc8a7fc397d7"
+    },
+    {
+      "group": "equilibrium_control",
+      "label": "matched_beta0.7",
+      "case_id": "64ed5b9bfec8ed75"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor0.5",
+      "case_id": "ff95f76c11e82c80"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor0.5",
+      "case_id": "93929e172eea7695"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor1.0",
+      "case_id": "44d74579bc8e2b1d"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor1.0",
+      "case_id": "44d74579bc8e2b1d"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_D_factor2.0",
+      "case_id": "009cbe6cc3a057cc"
+    },
+    {
+      "group": "velocity",
+      "label": "fixed_Pe_factor2.0",
+      "case_id": "e703c6941feb0b61"
+    }
+  ],
+  "unique_cases": 14,
+  "elapsed_seconds": 82.50371730001643
+}

@@ -1,0 +1,1042 @@
+{
+  "stage": "exploratory",
+  "entries": [
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5490100e79b11d55"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "b786ee13d4d1d85c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5ccb3fc2fb4ca447"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "c8777f5d27e28d1c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d7fba08208db58c8"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "84c30ee7f8ed273d"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "41a6d0b3b3773258"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "b4c3a7958eb529ea"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "2b7169a50165d487"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "9408549642e85132"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "34cf44ad44eb96e8"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "6d3e0384aabf1925"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "7b3aef240598cc9b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "a72182d863e409ec"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "f2f4017803f12a41"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "40d0a722644f5cd2"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "dd08cbde875a182e"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "9a46cee3ae4e8415"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "726956d78dce0fe7"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "b7fffd881ba2eea8"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "036d4fc086b60423"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "35b4cb3c0f959a40"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "2d054bef9d5780ec"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "895c0ae71027f23d"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "719437b9393aeac4"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d84da602021f1ac6"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e94bb13d94e73aae"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "c26ae442e835b63b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "67644d79448448cd"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "1a17338c59115f33"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "12673e609f8e3366"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "0402b94ec0937d7b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "14bee0268f0056bd"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e5d554858cf182d1"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "c22472d0002a6f98"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e3e028b3a44297a2"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "158bec11e37e1de2"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d1c11ad39f3bdbba"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "8eefd27ebda23dcc"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "cbe12fa0fccd4681"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "37cd73f2107a91c6"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "7c2917bcfad7d7ec"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e25e1d6c07358530"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "a5fb35093051bee8"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e44a3551b7207f79"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d25a073cf1d9874c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5175dd0a6b2ae55b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "336fd60be42d29e5"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d950b160dfceb157"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "efdd24e1145d6253"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "a5fc734eb9ad618c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "10d7401c0cc7c07f"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "6c7bfd438fbd3a32"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "eafefcd91c0e66a5"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "ad28875d65695701"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "4cb68058d2030413"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "b360c33a7fecae63"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "f48153815b43b826"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "da67f3c34eec4a22"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "9e72152d4767e878"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d6277c40413e82f4"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e96838f00534b683"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "8efc4bbd08104d1a"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "c7e6eb53bea320e3"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "f10057b1847b33aa"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "7e94660cc749a181"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "8c1e0ceac282ba9c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "520b71231b14db9d"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "b0f18257a6857ad5"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "d54405cd527a64be"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "ee85bc6aec61f045"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "911140b27a902c35"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e951dadd0a0f60e6"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "f880bd9e18f46ab1"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "acb5e56e7753601b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "0dbf7f4840ae234e"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e6e4953ed3599bd2"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "8c3bb0ec2316794a"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "917995bf28b1f175"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5067e81a58f20612"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "92a6ecfeff16a63a"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "94d529a736ae8119"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e8507ef428d92660"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "18be99dbd5c188e5"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "e234a09cc0ec645f"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "9ce397b9eb8da7e7"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "421d4b136ed8561c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5f488bb0591a2e71"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "9dafe21392a04d27"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "7768d8f2186050a4"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "bc834b2f64083b61"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "a3d6f1c4007a58c2"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "ac8e6b579530a94f"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "afd670bd8acf5b4b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "b70cf53c51a9f009"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment+dispersion_release",
+      "case_id": "a37dbf4a25bdb98d"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "bdbdbc5172b3755f"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "c04c042716f4288c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5f4c040daff7dec7"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "17dc3f003845cc0b"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "06297e63c6729697"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "43b0d7fcec16c24e"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "ccc3ad2cb9e26f46"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "5ebb12a0b2ebad0e"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "1974cdab1289ac8c"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "1b5775bb86da1580"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "99442c71e65faa33"
+    },
+    {
+      "group": "exploratory",
+      "label": "capacity_attachment",
+      "case_id": "977357ab9345a05c"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a45be1a00109de4f"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "1d509062a27fad00"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "dfc9a3a507494f61"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "4aafe85e52493a48"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3fc594b932eb3d2c"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a686247a67ad59ec"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "6af40975f7932676"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "f63cc25bdc68c75d"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "6dd56fd472e06955"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "ba4e63c3d2a901c7"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "605661d9256f47f3"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "8cf172a875b62eca"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "ee134818743af356"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "5b5bd9b42d68620e"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "49b2b7e141d9a715"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "2f9262dea43d81df"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "7cc8f027790f4f65"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "da3ba0ac2868a73b"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "1a157610c03f3ace"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "600d41595afc7016"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "91d17ad6b44a8e1b"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "dec9080ab8706361"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "7a28fbd83d2a6139"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "beaa7920dcc16509"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a8f8d66f470f0f63"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "93b8eeca494ba984"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "364f8e97bc26c492"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "9533cb0433cddc70"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "ca7df2a308ef9b7d"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "d561a088a0396ab8"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "80c24d2e4be8dd7f"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "041e8dfed08c6334"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "8bc4a291ada9af2b"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "ed2beb10a113d8a4"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a6f6ac6d83a6b2eb"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "afa2fd9bc99f1e98"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "fbf90dce84da424e"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "b9c641c79c7cf979"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3e67568066fcf9ae"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "fe14570fcb2d2b8e"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "35034eb7dd220877"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a147c8cf2d05521a"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "096b35a7892c9398"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "47d74ff46b93595d"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "06361fff80823123"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "94f1f0e6d9a6a3d7"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "041945efe40d5d07"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "2118d152c43a16e8"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "b8d4eacc0318ba51"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3610e2857a729101"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "0800aa529961bf5a"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "48035fd9c5c069ac"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "6c65f519d412931b"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a6b07302b91002d6"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a68060c11e8ae929"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "6f8dc785660f87d6"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "587d7933abd8312c"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "5c19584e45fa73fa"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "421234adea0561c7"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a0c57d85fa08a204"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "98fdc7b14ffb782c"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "616303f05356622a"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "e44e226ef6a2567c"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "58f43e7a6ff9afdd"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "e61998443debd559"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "232b6ad243c3c408"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "b73316dd8f2a5450"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "fd38185463f44a00"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "d94148ebf89e1f79"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "173603d5f2c0e9ae"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "2e71aa9fc0e6b7bf"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "ccbb7adaac306cac"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "eee19b5211799fd5"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "b35c129f2003ad06"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "9e47c8fc4669a9e1"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "fd804031d8d70daa"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "1f94b2457e23c10e"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "47c84f125ac6cdb3"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "456f0b6df204ca15"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3b583c3607063050"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "90c8ec2346817979"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3358a81aab8e6e35"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "4aa91ce38a8e5fb4"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "b4ef491870bbfe42"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "f7090a46da2feecf"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "5d60fc102a9d2458"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "2bf868be40352ae7"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "a850884b53ab1986"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "0c2503fe8d5a9183"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "813cead76bb00493"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "036f378231ccd1d5"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "3dd5fa6b5412c609"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "d218263b5a053d08"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "4d3183ba67332acf"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "20a649794fea95bb"
+    },
+    {
+      "group": "exploratory",
+      "label": "dispersion_release",
+      "case_id": "8c70a317476ddc14"
+    },
+    {
+      "group": "exploratory",
+      "label": "baseline",
+      "case_id": "62224c01bfa39566"
+    },
+    {
+      "group": "exploratory",
+      "label": "baseline",
+      "case_id": "0b271458f8187541"
+    },
+    {
+      "group": "exploratory",
+      "label": "baseline",
+      "case_id": "3b7b232a23099a58"
+    }
+  ],
+  "unique_cases": 207,
+  "elapsed_seconds": 89.49109819997102
+}

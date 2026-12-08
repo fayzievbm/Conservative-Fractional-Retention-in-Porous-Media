@@ -1,0 +1,37 @@
+{
+  "stage": "stress",
+  "entries": [
+    {
+      "group": "capacity_stress",
+      "label": "beta0.4",
+      "case_id": "c2fa3d77ceec1074"
+    },
+    {
+      "group": "capacity_stress",
+      "label": "beta0.4",
+      "case_id": "106dc05270b4c0b4"
+    },
+    {
+      "group": "capacity_stress",
+      "label": "beta0.7",
+      "case_id": "b6e34c14717f9dc9"
+    },
+    {
+      "group": "capacity_stress",
+      "label": "beta0.7",
+      "case_id": "fa98606be84e987c"
+    },
+    {
+      "group": "capacity_stress",
+      "label": "beta1.0",
+      "case_id": "dab11320cdac6d6f"
+    },
+    {
+      "group": "capacity_stress",
+      "label": "beta1.0",
+      "case_id": "83406c094e07a301"
+    }
+  ],
+  "unique_cases": 6,
+  "elapsed_seconds": 47.66009350004606
+}
