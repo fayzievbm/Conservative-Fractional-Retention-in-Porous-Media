@@ -1,0 +1,39 @@
+VERIFICATION SUMMARY - 8 December 2026
+
+All ten verification groups passed on the recorded environment.
+Full numeric data and tolerances: results/verification/verification.json
+
+PASS  check_flux_and_validation
+PASS  check_closed_exact
+PASS  check_manufactured_time
+PASS  check_manufactured_space
+PASS  check_independent_mol
+PASS  check_kernel_and_equilibrium
+PASS  check_loading_integral
+PASS  check_l1_contraction
+PASS  check_physical_bounds
+PASS  check_coupled_rate_refinement
+
+Observed finest-level convergence orders:
+  Exact closed-system time test: 0.998827
+  Manufactured time test:       0.985268
+  Manufactured space test:      0.991067
+
+Nine physical capacity/positivity stress cases passed.
+Maximum absolute mass-budget defect in those cases: 2.780886632081092e-12.
+The defect agrees with accumulated nonlinear residuals to floating-point accuracy.
+Manufactured and closed-system defects can reach about 1.3e-11 with the
+selected stopping tolerance; conservation is not claimed exact in floating point.
+
+The three illustrative protocols also completed:
+  loading: maximum absolute mass defect 3.197442e-14
+  pulse: maximum absolute mass defect 2.006173e-13
+  repeated: maximum absolute mass defect 1.427081e-12
+
+The tests verify the implementation and numerical properties. They do not
+constitute calibration or experimental validation.
+The continuum proof assumes initially empty sites. Smooth first-order
+estimates are for a fixed finite rate distribution; no universal first-order
+rate is claimed for discontinuous input or simultaneous rate refinement.
+
+Recorded environment: {"numpy": "2.5.5", "python": "3.12.16", "scipy": "1.18.1"}
