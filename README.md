@@ -2,7 +2,7 @@
 
 Computational materials for **Conservative Fractional Retention in Porous Media: Mathematical Analysis and Numerical Simulations**.
 
-Authors: Tulkin Begmatov, Shokhrukh Umarzoda, Rakhmon Safarov, Shamsiddin Yuldashev, Bakhodir Khusanov, Manzura Irisbayeva, Akmal Diyarov, Manzura Burkhanova, and Bekzodjon Fayziev.
+Authors: Tulkin Begmatov, etc.
 
 This repository accompanies the manuscript version corrected on 9 December 2026. It contains the numerical programs and saved results for a conservative transport model with finite-capacity retention and a positive distribution of release rates. These are mathematical and numerical investigations; the model has not been calibrated or validated against experimental retention data.
 
